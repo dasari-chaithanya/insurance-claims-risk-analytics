@@ -1,0 +1,31 @@
+# Power BI
+*.pbix
+!Dashboard/*.pbix
+*.pbit
+*.pbip
+*.Report/
+*.SemanticModel/
+
+# Temporary and Cache files
+*~
+*.swp
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Zips
+*.zip
+!Releases/*.zip
+
+# Data (Ignore raw/processed large files if needed, but since this is a portfolio we want them, so we just ignore SQLite/temp DBs)
+*.db
+*.sqlite
+*.sqlite3
+
+# Python/Environment (If any scripts are added later)
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/

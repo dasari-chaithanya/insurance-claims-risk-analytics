@@ -1,0 +1,1000 @@
+CustomerKey,age,insured_sex,insured_education_level,insured_occupation,insured_hobbies,insured_relationship,insured_zip,AgeGroup,AgeGroupSort
+CUST_00001,48,MALE,MD,craft-repair,sleeping,husband,466132,40-49,3
+CUST_00002,42,MALE,MD,machine-op-inspct,reading,other-relative,468176,40-49,3
+CUST_00003,29,FEMALE,PhD,sales,board-games,own-child,430632,Under 30,1
+CUST_00004,41,FEMALE,PhD,armed-forces,board-games,unmarried,608117,40-49,3
+CUST_00005,44,MALE,Associate,sales,board-games,unmarried,610706,40-49,3
+CUST_00006,39,FEMALE,PhD,tech-support,bungie-jumping,unmarried,478456,30-39,2
+CUST_00007,34,MALE,PhD,prof-specialty,board-games,husband,441716,30-39,2
+CUST_00008,37,MALE,Associate,tech-support,base-jumping,unmarried,603195,30-39,2
+CUST_00009,33,FEMALE,PhD,other-service,golf,own-child,601734,30-39,2
+CUST_00010,42,MALE,PhD,priv-house-serv,camping,wife,600983,40-49,3
+CUST_00011,42,FEMALE,Masters,exec-managerial,dancing,other-relative,462283,40-49,3
+CUST_00012,61,FEMALE,High School,exec-managerial,skydiving,other-relative,615561,50+,4
+CUST_00013,23,MALE,MD,protective-serv,reading,wife,432220,Under 30,1
+CUST_00014,34,FEMALE,MD,armed-forces,bungie-jumping,wife,464652,30-39,2
+CUST_00015,38,FEMALE,College,machine-op-inspct,board-games,not-in-family,476685,30-39,2
+CUST_00016,58,FEMALE,MD,transport-moving,movies,other-relative,458733,50+,4
+CUST_00017,26,MALE,College,machine-op-inspct,hiking,own-child,619884,Under 30,1
+CUST_00018,31,MALE,High School,machine-op-inspct,reading,unmarried,470610,30-39,2
+CUST_00019,37,FEMALE,MD,craft-repair,yachting,other-relative,472135,30-39,2
+CUST_00020,39,FEMALE,High School,handlers-cleaners,camping,own-child,477670,30-39,2
+CUST_00021,62,MALE,JD,other-service,bungie-jumping,own-child,618845,50+,4
+CUST_00022,41,FEMALE,Associate,machine-op-inspct,skydiving,own-child,442479,40-49,3
+CUST_00023,55,MALE,High School,prof-specialty,paintball,other-relative,443920,50+,4
+CUST_00024,55,MALE,MD,priv-house-serv,chess,own-child,453148,50+,4
+CUST_00025,40,MALE,College,craft-repair,kayaking,husband,434733,40-49,3
+CUST_00026,35,MALE,Masters,sales,polo,own-child,613982,30-39,2
+CUST_00027,43,MALE,High School,prof-specialty,golf,own-child,436984,40-49,3
+CUST_00028,34,MALE,JD,exec-managerial,chess,not-in-family,607730,30-39,2
+CUST_00029,40,FEMALE,JD,sales,kayaking,not-in-family,609837,40-49,3
+CUST_00030,45,FEMALE,PhD,machine-op-inspct,basketball,unmarried,432211,40-49,3
+CUST_00031,25,MALE,Masters,prof-specialty,video-games,husband,473328,Under 30,1
+CUST_00032,37,MALE,JD,craft-repair,reading,husband,610393,30-39,2
+CUST_00033,35,FEMALE,Associate,adm-clerical,yachting,other-relative,614780,30-39,2
+CUST_00034,30,MALE,High School,farming-fishing,video-games,wife,472248,30-39,2
+CUST_00035,37,MALE,PhD,prof-specialty,yachting,own-child,603381,30-39,2
+CUST_00036,33,MALE,High School,craft-repair,reading,not-in-family,479224,30-39,2
+CUST_00037,28,FEMALE,Masters,protective-serv,camping,unmarried,430141,Under 30,1
+CUST_00038,49,FEMALE,JD,priv-house-serv,golf,unmarried,620757,40-49,3
+CUST_00039,54,FEMALE,MD,craft-repair,bungie-jumping,unmarried,615901,50+,4
+CUST_00040,37,MALE,JD,tech-support,video-games,wife,474615,30-39,2
+CUST_00041,26,MALE,Associate,tech-support,kayaking,not-in-family,456446,Under 30,1
+CUST_00042,34,MALE,Associate,transport-moving,chess,unmarried,470577,30-39,2
+CUST_00043,23,FEMALE,College,prof-specialty,hiking,husband,441648,Under 30,1
+CUST_00044,30,FEMALE,PhD,transport-moving,reading,own-child,433782,30-39,2
+CUST_00045,44,MALE,JD,priv-house-serv,reading,unmarried,468104,40-49,3
+CUST_00046,40,FEMALE,MD,protective-serv,yachting,husband,459407,40-49,3
+CUST_00047,33,FEMALE,Associate,other-service,polo,husband,472573,30-39,2
+CUST_00048,47,MALE,College,other-service,kayaking,husband,433473,40-49,3
+CUST_00049,34,FEMALE,PhD,protective-serv,dancing,other-relative,446326,30-39,2
+CUST_00050,35,FEMALE,Masters,exec-managerial,movies,wife,435481,30-39,2
+CUST_00051,59,MALE,MD,other-service,bungie-jumping,own-child,477310,50+,4
+CUST_00052,27,FEMALE,JD,farming-fishing,polo,husband,609930,Under 30,1
+CUST_00053,39,MALE,College,armed-forces,basketball,not-in-family,603993,30-39,2
+CUST_00054,40,FEMALE,JD,priv-house-serv,movies,husband,437818,40-49,3
+CUST_00055,39,MALE,PhD,machine-op-inspct,movies,not-in-family,478423,30-39,2
+CUST_00056,26,MALE,PhD,craft-repair,skydiving,not-in-family,467784,Under 30,1
+CUST_00057,56,FEMALE,PhD,prof-specialty,chess,unmarried,606714,50+,4
+CUST_00058,32,FEMALE,Masters,adm-clerical,hiking,own-child,464691,30-39,2
+CUST_00059,39,MALE,PhD,other-service,yachting,husband,431683,30-39,2
+CUST_00060,36,FEMALE,MD,adm-clerical,kayaking,own-child,431725,30-39,2
+CUST_00061,34,MALE,PhD,machine-op-inspct,base-jumping,other-relative,609216,30-39,2
+CUST_00062,44,MALE,JD,handlers-cleaners,basketball,husband,452787,40-49,3
+CUST_00063,32,MALE,High School,armed-forces,bungie-jumping,unmarried,468767,30-39,2
+CUST_00064,42,MALE,JD,transport-moving,video-games,own-child,435489,40-49,3
+CUST_00065,42,MALE,PhD,sales,chess,not-in-family,450149,40-49,3
+CUST_00066,39,FEMALE,MD,exec-managerial,chess,other-relative,458364,30-39,2
+CUST_00067,31,FEMALE,High School,tech-support,paintball,not-in-family,476458,30-39,2
+CUST_00068,64,FEMALE,Associate,adm-clerical,reading,unmarried,602433,50+,4
+CUST_00069,30,MALE,MD,machine-op-inspct,movies,own-child,478575,30-39,2
+CUST_00070,49,MALE,MD,other-service,kayaking,own-child,449718,40-49,3
+CUST_00071,42,FEMALE,Associate,prof-specialty,sleeping,own-child,463181,40-49,3
+CUST_00072,41,FEMALE,MD,armed-forces,cross-fit,not-in-family,441992,40-49,3
+CUST_00073,41,FEMALE,Associate,sales,paintball,husband,452597,40-49,3
+CUST_00074,37,FEMALE,College,transport-moving,golf,not-in-family,614417,30-39,2
+CUST_00075,40,FEMALE,Associate,sales,yachting,wife,472895,40-49,3
+CUST_00076,35,FEMALE,High School,transport-moving,bungie-jumping,other-relative,475847,30-39,2
+CUST_00077,45,FEMALE,College,handlers-cleaners,golf,husband,476978,40-49,3
+CUST_00078,47,MALE,College,transport-moving,dancing,not-in-family,600648,40-49,3
+CUST_00079,39,FEMALE,JD,other-service,kayaking,wife,608335,30-39,2
+CUST_00080,38,FEMALE,PhD,handlers-cleaners,polo,unmarried,471600,30-39,2
+CUST_00081,31,MALE,High School,exec-managerial,paintball,husband,441175,30-39,2
+CUST_00082,40,FEMALE,Masters,exec-managerial,video-games,wife,603123,40-49,3
+CUST_00083,29,MALE,Masters,other-service,bungie-jumping,other-relative,457767,Under 30,1
+CUST_00084,35,MALE,High School,exec-managerial,video-games,wife,618498,30-39,2
+CUST_00085,48,MALE,Masters,prof-specialty,movies,not-in-family,605486,40-49,3
+CUST_00086,41,MALE,High School,transport-moving,board-games,own-child,617970,40-49,3
+CUST_00087,34,FEMALE,Associate,priv-house-serv,yachting,husband,432934,30-39,2
+CUST_00088,32,FEMALE,MD,other-service,yachting,own-child,456762,30-39,2
+CUST_00089,36,FEMALE,College,prof-specialty,kayaking,not-in-family,601748,30-39,2
+CUST_00090,25,FEMALE,College,exec-managerial,exercise,not-in-family,607763,Under 30,1
+CUST_00091,29,FEMALE,High School,sales,board-games,own-child,436973,Under 30,1
+CUST_00092,23,FEMALE,Associate,tech-support,exercise,own-child,471300,Under 30,1
+CUST_00093,42,MALE,PhD,farming-fishing,yachting,own-child,453277,40-49,3
+CUST_00094,43,FEMALE,MD,exec-managerial,exercise,not-in-family,465100,40-49,3
+CUST_00095,42,FEMALE,High School,machine-op-inspct,hiking,not-in-family,603248,40-49,3
+CUST_00096,25,FEMALE,PhD,armed-forces,exercise,husband,601112,Under 30,1
+CUST_00097,47,FEMALE,Associate,protective-serv,hiking,not-in-family,438830,40-49,3
+CUST_00098,25,MALE,Masters,farming-fishing,skydiving,own-child,464959,Under 30,1
+CUST_00099,48,FEMALE,College,machine-op-inspct,kayaking,wife,439787,40-49,3
+CUST_00100,42,MALE,College,exec-managerial,reading,not-in-family,464839,40-49,3
+CUST_00101,41,FEMALE,College,protective-serv,yachting,not-in-family,448984,40-49,3
+CUST_00102,27,FEMALE,College,tech-support,exercise,unmarried,440327,Under 30,1
+CUST_00103,41,FEMALE,JD,prof-specialty,bungie-jumping,husband,460742,40-49,3
+CUST_00104,33,FEMALE,Associate,tech-support,kayaking,other-relative,446895,30-39,2
+CUST_00105,54,MALE,College,other-service,basketball,wife,609374,50+,4
+CUST_00106,49,MALE,College,prof-specialty,kayaking,husband,451672,40-49,3
+CUST_00107,61,FEMALE,Associate,prof-specialty,basketball,husband,604450,50+,4
+CUST_00108,28,FEMALE,High School,handlers-cleaners,camping,own-child,432896,Under 30,1
+CUST_00109,47,FEMALE,PhD,machine-op-inspct,basketball,other-relative,618929,40-49,3
+CUST_00110,31,FEMALE,Masters,sales,chess,husband,451312,30-39,2
+CUST_00111,42,FEMALE,College,prof-specialty,video-games,unmarried,605141,40-49,3
+CUST_00112,60,MALE,PhD,craft-repair,dancing,unmarried,459504,50+,4
+CUST_00113,41,MALE,High School,exec-managerial,polo,other-relative,432781,40-49,3
+CUST_00114,32,MALE,MD,protective-serv,camping,own-child,452748,30-39,2
+CUST_00115,51,MALE,Associate,armed-forces,reading,other-relative,618316,50+,4
+CUST_00116,46,MALE,MD,machine-op-inspct,hiking,other-relative,455365,40-49,3
+CUST_00117,31,FEMALE,PhD,machine-op-inspct,bungie-jumping,other-relative,470603,30-39,2
+CUST_00118,41,MALE,High School,exec-managerial,exercise,unmarried,475292,40-49,3
+CUST_00119,38,FEMALE,PhD,transport-moving,yachting,not-in-family,467743,30-39,2
+CUST_00120,39,FEMALE,Associate,adm-clerical,camping,husband,460675,30-39,2
+CUST_00121,41,MALE,High School,priv-house-serv,board-games,other-relative,618123,40-49,3
+CUST_00122,36,FEMALE,MD,other-service,video-games,other-relative,607452,30-39,2
+CUST_00123,38,FEMALE,Masters,other-service,skydiving,not-in-family,606352,30-39,2
+CUST_00124,25,FEMALE,College,prof-specialty,movies,other-relative,603527,Under 30,1
+CUST_00125,35,FEMALE,JD,prof-specialty,paintball,not-in-family,445601,30-39,2
+CUST_00126,39,MALE,JD,craft-repair,dancing,unmarried,603948,30-39,2
+CUST_00127,38,MALE,MD,protective-serv,video-games,unmarried,435758,30-39,2
+CUST_00128,32,FEMALE,High School,tech-support,exercise,own-child,611586,30-39,2
+CUST_00129,43,MALE,College,farming-fishing,basketball,wife,465263,40-49,3
+CUST_00130,28,FEMALE,Masters,sales,sleeping,husband,617858,Under 30,1
+CUST_00131,45,MALE,JD,machine-op-inspct,camping,wife,607889,40-49,3
+CUST_00132,39,MALE,Masters,adm-clerical,paintball,own-child,455689,30-39,2
+CUST_00133,27,FEMALE,Masters,tech-support,exercise,unmarried,450341,Under 30,1
+CUST_00134,33,FEMALE,High School,machine-op-inspct,skydiving,wife,431277,30-39,2
+CUST_00135,32,MALE,PhD,exec-managerial,basketball,unmarried,454656,30-39,2
+CUST_00136,34,FEMALE,College,exec-managerial,yachting,other-relative,605169,30-39,2
+CUST_00137,40,FEMALE,High School,sales,exercise,other-relative,444822,40-49,3
+CUST_00138,28,FEMALE,PhD,tech-support,golf,not-in-family,447442,Under 30,1
+CUST_00139,46,FEMALE,High School,prof-specialty,basketball,wife,474360,40-49,3
+CUST_00140,32,FEMALE,MD,other-service,hiking,not-in-family,447925,30-39,2
+CUST_00141,35,MALE,Masters,machine-op-inspct,camping,other-relative,451586,30-39,2
+CUST_00142,41,MALE,Masters,transport-moving,video-games,wife,477519,40-49,3
+CUST_00143,34,MALE,PhD,machine-op-inspct,video-games,own-child,603639,30-39,2
+CUST_00144,29,MALE,MD,exec-managerial,yachting,other-relative,463993,Under 30,1
+CUST_00145,31,FEMALE,JD,farming-fishing,video-games,wife,441491,30-39,2
+CUST_00146,58,FEMALE,Associate,exec-managerial,cross-fit,wife,469429,50+,4
+CUST_00147,41,MALE,Masters,tech-support,polo,not-in-family,472214,40-49,3
+CUST_00148,38,FEMALE,MD,other-service,golf,other-relative,614945,30-39,2
+CUST_00149,27,MALE,PhD,adm-clerical,reading,not-in-family,476727,Under 30,1
+CUST_00150,41,FEMALE,JD,craft-repair,skydiving,not-in-family,438555,40-49,3
+CUST_00151,32,FEMALE,PhD,farming-fishing,base-jumping,wife,440961,30-39,2
+CUST_00152,45,MALE,Masters,priv-house-serv,polo,husband,616714,40-49,3
+CUST_00153,32,MALE,High School,exec-managerial,kayaking,own-child,434247,30-39,2
+CUST_00154,54,FEMALE,Masters,craft-repair,paintball,own-child,436547,50+,4
+CUST_00155,33,FEMALE,Masters,other-service,reading,own-child,619540,30-39,2
+CUST_00156,50,MALE,Associate,sales,bungie-jumping,other-relative,466283,50+,4
+CUST_00157,61,MALE,JD,exec-managerial,exercise,husband,449557,50+,4
+CUST_00158,59,FEMALE,JD,prof-specialty,hiking,other-relative,473329,50+,4
+CUST_00159,38,MALE,Masters,machine-op-inspct,movies,not-in-family,470117,30-39,2
+CUST_00160,29,FEMALE,JD,transport-moving,video-games,other-relative,600702,Under 30,1
+CUST_00161,36,FEMALE,Associate,priv-house-serv,reading,unmarried,615921,30-39,2
+CUST_00162,48,FEMALE,MD,farming-fishing,dancing,not-in-family,475588,40-49,3
+CUST_00163,48,FEMALE,MD,exec-managerial,polo,unmarried,609409,40-49,3
+CUST_00164,30,FEMALE,Masters,prof-specialty,sleeping,not-in-family,479852,30-39,2
+CUST_00165,34,FEMALE,Masters,prof-specialty,polo,unmarried,452249,30-39,2
+CUST_00166,29,FEMALE,PhD,armed-forces,bungie-jumping,not-in-family,441536,Under 30,1
+CUST_00167,28,FEMALE,Associate,craft-repair,board-games,unmarried,601617,Under 30,1
+CUST_00168,45,MALE,High School,farming-fishing,yachting,unmarried,442598,40-49,3
+CUST_00169,46,FEMALE,Masters,machine-op-inspct,bungie-jumping,husband,430987,40-49,3
+CUST_00170,37,MALE,High School,other-service,movies,not-in-family,430104,30-39,2
+CUST_00171,42,MALE,Associate,armed-forces,hiking,not-in-family,612904,40-49,3
+CUST_00172,28,MALE,High School,machine-op-inspct,hiking,husband,430886,Under 30,1
+CUST_00173,29,MALE,College,protective-serv,board-games,wife,467947,Under 30,1
+CUST_00174,31,FEMALE,MD,transport-moving,kayaking,wife,604804,30-39,2
+CUST_00175,44,FEMALE,PhD,farming-fishing,kayaking,unmarried,460308,40-49,3
+CUST_00176,46,MALE,MD,tech-support,board-games,wife,618862,40-49,3
+CUST_00177,34,MALE,Masters,protective-serv,dancing,other-relative,462479,30-39,2
+CUST_00178,45,FEMALE,PhD,prof-specialty,kayaking,other-relative,457555,40-49,3
+CUST_00179,40,FEMALE,Masters,armed-forces,skydiving,other-relative,459984,40-49,3
+CUST_00180,39,MALE,MD,tech-support,exercise,wife,434982,30-39,2
+CUST_00181,36,MALE,Associate,handlers-cleaners,basketball,not-in-family,614233,30-39,2
+CUST_00182,54,FEMALE,Masters,adm-clerical,reading,not-in-family,605258,50+,4
+CUST_00183,27,FEMALE,Masters,tech-support,exercise,husband,604377,Under 30,1
+CUST_00184,26,MALE,JD,tech-support,cross-fit,other-relative,434923,Under 30,1
+CUST_00185,46,MALE,Masters,craft-repair,sleeping,not-in-family,476456,40-49,3
+CUST_00186,35,MALE,JD,tech-support,cross-fit,husband,446788,30-39,2
+CUST_00187,34,FEMALE,JD,tech-support,bungie-jumping,unmarried,477382,30-39,2
+CUST_00188,39,FEMALE,JD,protective-serv,exercise,other-relative,600275,30-39,2
+CUST_00189,25,FEMALE,High School,tech-support,hiking,own-child,461958,Under 30,1
+CUST_00190,28,FEMALE,High School,adm-clerical,polo,other-relative,472720,Under 30,1
+CUST_00191,57,MALE,Associate,tech-support,movies,own-child,442395,50+,4
+CUST_00192,39,MALE,JD,farming-fishing,hiking,unmarried,455340,30-39,2
+CUST_00193,47,FEMALE,MD,handlers-cleaners,basketball,unmarried,613247,40-49,3
+CUST_00194,32,MALE,High School,other-service,hiking,husband,454985,30-39,2
+CUST_00195,26,MALE,MD,farming-fishing,basketball,not-in-family,468813,Under 30,1
+CUST_00196,44,MALE,High School,handlers-cleaners,bungie-jumping,husband,452747,40-49,3
+CUST_00197,36,MALE,MD,armed-forces,skydiving,own-child,615611,30-39,2
+CUST_00198,43,FEMALE,MD,adm-clerical,camping,not-in-family,451400,40-49,3
+CUST_00199,48,MALE,Masters,armed-forces,bungie-jumping,own-child,464874,40-49,3
+CUST_00200,43,FEMALE,College,sales,paintball,other-relative,452496,40-49,3
+CUST_00201,31,MALE,PhD,craft-repair,golf,not-in-family,430714,30-39,2
+CUST_00202,49,MALE,PhD,transport-moving,base-jumping,not-in-family,472634,40-49,3
+CUST_00203,39,FEMALE,High School,protective-serv,board-games,unmarried,608371,30-39,2
+CUST_00204,62,MALE,PhD,machine-op-inspct,paintball,wife,468168,50+,4
+CUST_00205,39,MALE,JD,sales,kayaking,husband,464107,30-39,2
+CUST_00206,43,FEMALE,Masters,tech-support,exercise,not-in-family,466959,40-49,3
+CUST_00207,32,FEMALE,College,sales,chess,other-relative,443522,30-39,2
+CUST_00208,29,MALE,Masters,handlers-cleaners,golf,husband,441726,Under 30,1
+CUST_00209,48,MALE,JD,adm-clerical,hiking,husband,473412,40-49,3
+CUST_00210,53,MALE,Associate,sales,reading,not-in-family,466201,50+,4
+CUST_00211,24,FEMALE,High School,handlers-cleaners,movies,other-relative,469621,Under 30,1
+CUST_00212,37,MALE,High School,priv-house-serv,skydiving,not-in-family,466676,30-39,2
+CUST_00213,50,MALE,High School,sales,yachting,other-relative,615346,50+,4
+CUST_00214,40,FEMALE,MD,prof-specialty,reading,wife,440106,40-49,3
+CUST_00215,33,FEMALE,JD,exec-managerial,cross-fit,wife,450332,30-39,2
+CUST_00216,43,MALE,PhD,craft-repair,bungie-jumping,other-relative,615226,40-49,3
+CUST_00217,26,FEMALE,High School,machine-op-inspct,base-jumping,unmarried,437688,Under 30,1
+CUST_00218,28,MALE,Masters,transport-moving,yachting,not-in-family,437387,Under 30,1
+CUST_00219,46,FEMALE,MD,prof-specialty,exercise,not-in-family,458139,40-49,3
+CUST_00220,43,MALE,College,priv-house-serv,camping,other-relative,443191,40-49,3
+CUST_00221,44,MALE,College,farming-fishing,base-jumping,other-relative,613647,40-49,3
+CUST_00222,49,FEMALE,College,other-service,exercise,own-child,460820,40-49,3
+CUST_00223,50,FEMALE,High School,sales,yachting,husband,431121,50+,4
+CUST_00224,50,MALE,Associate,sales,board-games,wife,619735,50+,4
+CUST_00225,38,FEMALE,Associate,tech-support,kayaking,not-in-family,470485,30-39,2
+CUST_00226,41,MALE,Masters,exec-managerial,basketball,unmarried,620473,40-49,3
+CUST_00227,52,FEMALE,High School,other-service,paintball,own-child,449800,50+,4
+CUST_00228,52,FEMALE,Associate,prof-specialty,bungie-jumping,not-in-family,602402,50+,4
+CUST_00229,53,FEMALE,MD,craft-repair,kayaking,unmarried,452456,50+,4
+CUST_00230,37,FEMALE,MD,farming-fishing,dancing,other-relative,439269,30-39,2
+CUST_00231,34,FEMALE,High School,machine-op-inspct,base-jumping,wife,617774,30-39,2
+CUST_00232,46,MALE,JD,prof-specialty,dancing,own-child,477678,40-49,3
+CUST_00233,42,FEMALE,Masters,machine-op-inspct,exercise,husband,444913,40-49,3
+CUST_00234,35,MALE,MD,handlers-cleaners,paintball,own-child,456602,30-39,2
+CUST_00235,28,MALE,JD,farming-fishing,polo,other-relative,451560,Under 30,1
+CUST_00236,54,MALE,Masters,transport-moving,kayaking,unmarried,453407,50+,4
+CUST_00237,32,MALE,JD,craft-repair,golf,unmarried,618655,30-39,2
+CUST_00238,26,MALE,MD,sales,cross-fit,own-child,612550,Under 30,1
+CUST_00239,41,FEMALE,Associate,farming-fishing,reading,own-child,466718,40-49,3
+CUST_00240,37,FEMALE,Masters,farming-fishing,dancing,own-child,617947,30-39,2
+CUST_00241,43,FEMALE,MD,armed-forces,cross-fit,own-child,606238,40-49,3
+CUST_00242,38,FEMALE,College,adm-clerical,skydiving,other-relative,463842,30-39,2
+CUST_00243,40,FEMALE,JD,exec-managerial,camping,other-relative,610354,40-49,3
+CUST_00244,36,FEMALE,College,tech-support,paintball,own-child,461328,30-39,2
+CUST_00245,28,MALE,Associate,armed-forces,board-games,other-relative,458727,Under 30,1
+CUST_00246,51,FEMALE,Associate,tech-support,golf,other-relative,452587,50+,4
+CUST_00247,28,FEMALE,JD,machine-op-inspct,golf,not-in-family,433184,Under 30,1
+CUST_00248,44,FEMALE,JD,other-service,chess,own-child,451280,40-49,3
+CUST_00249,27,MALE,Masters,machine-op-inspct,golf,other-relative,603269,Under 30,1
+CUST_00250,30,FEMALE,High School,armed-forces,paintball,other-relative,442632,30-39,2
+CUST_00251,28,FEMALE,Associate,transport-moving,yachting,unmarried,447300,Under 30,1
+CUST_00252,27,MALE,MD,sales,yachting,other-relative,441783,Under 30,1
+CUST_00253,40,FEMALE,High School,transport-moving,bungie-jumping,husband,468702,40-49,3
+CUST_00254,61,MALE,PhD,transport-moving,movies,wife,467942,50+,4
+CUST_00255,23,FEMALE,JD,tech-support,base-jumping,wife,463678,Under 30,1
+CUST_00256,57,FEMALE,High School,farming-fishing,golf,own-child,615220,50+,4
+CUST_00257,36,MALE,Associate,craft-repair,base-jumping,other-relative,432711,30-39,2
+CUST_00258,43,MALE,Associate,machine-op-inspct,cross-fit,other-relative,463583,40-49,3
+CUST_00259,40,FEMALE,MD,sales,base-jumping,husband,439502,40-49,3
+CUST_00260,30,FEMALE,PhD,exec-managerial,dancing,unmarried,613287,30-39,2
+CUST_00261,29,FEMALE,Masters,priv-house-serv,skydiving,other-relative,620104,Under 30,1
+CUST_00262,31,MALE,PhD,other-service,reading,husband,446895,30-39,2
+CUST_00263,43,MALE,College,machine-op-inspct,golf,husband,431531,40-49,3
+CUST_00264,40,MALE,Masters,armed-forces,base-jumping,other-relative,605408,40-49,3
+CUST_00265,30,FEMALE,MD,protective-serv,kayaking,wife,457551,30-39,2
+CUST_00266,57,FEMALE,High School,craft-repair,movies,own-child,619892,50+,4
+CUST_00267,45,MALE,JD,machine-op-inspct,hiking,wife,445853,40-49,3
+CUST_00268,29,FEMALE,JD,handlers-cleaners,video-games,unmarried,475483,Under 30,1
+CUST_00269,37,MALE,Associate,protective-serv,reading,other-relative,606290,30-39,2
+CUST_00270,36,FEMALE,Associate,machine-op-inspct,camping,wife,611852,30-39,2
+CUST_00271,55,MALE,College,handlers-cleaners,camping,husband,444734,50+,4
+CUST_00272,40,FEMALE,Associate,other-service,camping,wife,433683,40-49,3
+CUST_00273,47,MALE,MD,craft-repair,paintball,other-relative,448882,40-49,3
+CUST_00274,26,FEMALE,JD,armed-forces,skydiving,wife,466838,Under 30,1
+CUST_00275,39,FEMALE,Masters,other-service,skydiving,other-relative,605490,30-39,2
+CUST_00276,43,FEMALE,Associate,machine-op-inspct,board-games,own-child,466137,40-49,3
+CUST_00277,42,MALE,Associate,tech-support,paintball,husband,466970,40-49,3
+CUST_00278,41,MALE,PhD,prof-specialty,cross-fit,unmarried,474801,40-49,3
+CUST_00279,33,FEMALE,JD,armed-forces,exercise,not-in-family,450703,30-39,2
+CUST_00280,38,FEMALE,College,other-service,sleeping,own-child,478172,30-39,2
+CUST_00281,39,FEMALE,JD,craft-repair,movies,unmarried,604668,30-39,2
+CUST_00282,33,FEMALE,Associate,craft-repair,cross-fit,wife,469429,30-39,2
+CUST_00283,40,FEMALE,PhD,transport-moving,video-games,not-in-family,471806,40-49,3
+CUST_00284,58,MALE,PhD,tech-support,sleeping,other-relative,475705,50+,4
+CUST_00285,36,FEMALE,MD,priv-house-serv,basketball,own-child,459122,30-39,2
+CUST_00286,33,FEMALE,High School,adm-clerical,kayaking,not-in-family,476737,30-39,2
+CUST_00287,31,MALE,JD,priv-house-serv,hiking,not-in-family,460359,30-39,2
+CUST_00288,40,FEMALE,Associate,transport-moving,golf,not-in-family,452735,40-49,3
+CUST_00289,25,FEMALE,JD,handlers-cleaners,movies,husband,613583,Under 30,1
+CUST_00290,39,FEMALE,College,sales,hiking,own-child,605692,30-39,2
+CUST_00291,42,MALE,Associate,machine-op-inspct,kayaking,wife,438178,40-49,3
+CUST_00292,40,MALE,College,protective-serv,golf,other-relative,449221,40-49,3
+CUST_00293,31,FEMALE,High School,handlers-cleaners,polo,husband,459322,30-39,2
+CUST_00294,34,MALE,High School,sales,dancing,wife,472657,30-39,2
+CUST_00295,37,MALE,High School,exec-managerial,golf,unmarried,608331,30-39,2
+CUST_00296,31,FEMALE,Associate,prof-specialty,basketball,wife,438546,30-39,2
+CUST_00297,43,MALE,College,protective-serv,reading,wife,441981,40-49,3
+CUST_00298,39,FEMALE,College,handlers-cleaners,dancing,wife,602177,30-39,2
+CUST_00299,35,FEMALE,MD,adm-clerical,golf,not-in-family,441659,30-39,2
+CUST_00300,27,MALE,High School,transport-moving,video-games,other-relative,614812,Under 30,1
+CUST_00301,43,FEMALE,Masters,farming-fishing,base-jumping,not-in-family,458470,40-49,3
+CUST_00302,31,MALE,Associate,handlers-cleaners,yachting,own-child,469646,30-39,2
+CUST_00303,44,MALE,College,sales,base-jumping,other-relative,611118,40-49,3
+CUST_00304,40,MALE,JD,transport-moving,camping,wife,465158,40-49,3
+CUST_00305,47,MALE,High School,priv-house-serv,bungie-jumping,husband,457130,40-49,3
+CUST_00306,34,FEMALE,JD,handlers-cleaners,base-jumping,wife,607893,30-39,2
+CUST_00307,29,FEMALE,PhD,farming-fishing,kayaking,own-child,464736,Under 30,1
+CUST_00308,37,FEMALE,Associate,protective-serv,cross-fit,unmarried,476198,30-39,2
+CUST_00309,37,MALE,Associate,machine-op-inspct,hiking,unmarried,444903,30-39,2
+CUST_00310,36,MALE,Masters,armed-forces,golf,husband,464336,30-39,2
+CUST_00311,41,FEMALE,PhD,sales,dancing,other-relative,471453,40-49,3
+CUST_00312,26,MALE,MD,sales,base-jumping,not-in-family,466191,Under 30,1
+CUST_00313,33,FEMALE,Associate,handlers-cleaners,skydiving,other-relative,440930,30-39,2
+CUST_00314,59,MALE,PhD,protective-serv,board-games,own-child,430380,50+,4
+CUST_00315,30,FEMALE,Masters,machine-op-inspct,golf,unmarried,613178,30-39,2
+CUST_00316,42,FEMALE,MD,transport-moving,bungie-jumping,wife,460564,40-49,3
+CUST_00317,46,MALE,High School,exec-managerial,bungie-jumping,not-in-family,439929,40-49,3
+CUST_00318,45,FEMALE,Associate,adm-clerical,camping,wife,605756,40-49,3
+CUST_00319,33,FEMALE,High School,transport-moving,yachting,not-in-family,451184,30-39,2
+CUST_00320,30,MALE,Associate,protective-serv,reading,other-relative,459588,30-39,2
+CUST_00321,37,FEMALE,High School,sales,video-games,wife,616637,30-39,2
+CUST_00322,30,MALE,JD,adm-clerical,polo,husband,447979,30-39,2
+CUST_00323,44,MALE,High School,handlers-cleaners,movies,husband,460176,40-49,3
+CUST_00324,50,FEMALE,Masters,priv-house-serv,board-games,other-relative,459429,50+,4
+CUST_00325,26,MALE,College,exec-managerial,sleeping,not-in-family,465456,Under 30,1
+CUST_00326,55,MALE,JD,tech-support,sleeping,not-in-family,464665,50+,4
+CUST_00327,49,FEMALE,High School,farming-fishing,bungie-jumping,own-child,430853,40-49,3
+CUST_00328,47,MALE,PhD,craft-repair,yachting,own-child,615712,40-49,3
+CUST_00329,40,MALE,MD,armed-forces,base-jumping,husband,608228,40-49,3
+CUST_00330,31,MALE,PhD,protective-serv,board-games,own-child,457535,30-39,2
+CUST_00331,28,MALE,Masters,machine-op-inspct,base-jumping,not-in-family,442540,Under 30,1
+CUST_00332,46,FEMALE,PhD,transport-moving,reading,husband,455332,40-49,3
+CUST_00333,25,FEMALE,JD,tech-support,base-jumping,unmarried,439534,Under 30,1
+CUST_00334,26,FEMALE,MD,prof-specialty,reading,husband,462420,Under 30,1
+CUST_00335,30,MALE,College,prof-specialty,hiking,wife,448913,30-39,2
+CUST_00336,31,FEMALE,JD,armed-forces,camping,unmarried,440837,30-39,2
+CUST_00337,39,MALE,College,armed-forces,sleeping,unmarried,466634,30-39,2
+CUST_00338,37,MALE,Associate,tech-support,camping,wife,446435,30-39,2
+CUST_00339,30,FEMALE,Associate,priv-house-serv,movies,husband,438237,30-39,2
+CUST_00340,35,MALE,MD,priv-house-serv,video-games,unmarried,468313,30-39,2
+CUST_00341,45,FEMALE,JD,sales,cross-fit,wife,476303,40-49,3
+CUST_00342,42,FEMALE,Associate,craft-repair,movies,wife,450339,40-49,3
+CUST_00343,26,MALE,College,armed-forces,skydiving,own-child,476502,Under 30,1
+CUST_00344,47,MALE,Masters,protective-serv,sleeping,other-relative,600561,40-49,3
+CUST_00345,38,FEMALE,Associate,tech-support,board-games,unmarried,600754,30-39,2
+CUST_00346,28,MALE,PhD,transport-moving,hiking,unmarried,439304,Under 30,1
+CUST_00347,56,MALE,Associate,machine-op-inspct,skydiving,own-child,460722,50+,4
+CUST_00348,43,FEMALE,PhD,handlers-cleaners,base-jumping,husband,618632,40-49,3
+CUST_00349,34,MALE,JD,tech-support,cross-fit,not-in-family,452204,30-39,2
+CUST_00350,39,FEMALE,MD,craft-repair,bungie-jumping,unmarried,454530,30-39,2
+CUST_00351,43,FEMALE,JD,tech-support,polo,own-child,474848,40-49,3
+CUST_00352,44,FEMALE,Associate,machine-op-inspct,paintball,other-relative,435985,40-49,3
+CUST_00353,26,FEMALE,High School,craft-repair,camping,unmarried,457942,Under 30,1
+CUST_00354,57,MALE,Masters,adm-clerical,skydiving,own-child,436522,50+,4
+CUST_00355,27,FEMALE,High School,adm-clerical,base-jumping,own-child,471704,Under 30,1
+CUST_00356,43,FEMALE,MD,prof-specialty,golf,unmarried,455810,40-49,3
+CUST_00357,37,FEMALE,MD,craft-repair,paintball,not-in-family,446544,30-39,2
+CUST_00358,28,MALE,College,other-service,movies,other-relative,461919,Under 30,1
+CUST_00359,33,MALE,College,adm-clerical,yachting,wife,470128,30-39,2
+CUST_00360,44,MALE,PhD,priv-house-serv,basketball,unmarried,462836,40-49,3
+CUST_00361,61,FEMALE,Associate,transport-moving,polo,unmarried,475407,50+,4
+CUST_00362,24,FEMALE,College,priv-house-serv,paintball,other-relative,473611,Under 30,1
+CUST_00363,30,MALE,MD,prof-specialty,polo,own-child,608425,30-39,2
+CUST_00364,41,FEMALE,Associate,sales,reading,own-child,476227,40-49,3
+CUST_00365,46,FEMALE,High School,adm-clerical,polo,own-child,452701,40-49,3
+CUST_00366,31,FEMALE,Masters,adm-clerical,chess,wife,456789,30-39,2
+CUST_00367,36,FEMALE,Masters,exec-managerial,dancing,own-child,600904,30-39,2
+CUST_00368,47,FEMALE,Associate,adm-clerical,hiking,own-child,450889,40-49,3
+CUST_00369,19,FEMALE,JD,craft-repair,yachting,wife,478837,Under 30,1
+CUST_00370,47,MALE,PhD,exec-managerial,hiking,other-relative,611322,40-49,3
+CUST_00371,57,MALE,High School,protective-serv,exercise,other-relative,438180,50+,4
+CUST_00372,41,FEMALE,PhD,farming-fishing,dancing,own-child,449793,40-49,3
+CUST_00373,30,FEMALE,PhD,sales,video-games,husband,450730,30-39,2
+CUST_00374,31,FEMALE,JD,armed-forces,base-jumping,wife,608758,30-39,2
+CUST_00375,53,MALE,College,transport-moving,chess,unmarried,445339,50+,4
+CUST_00376,44,FEMALE,Masters,sales,reading,other-relative,438328,40-49,3
+CUST_00377,29,FEMALE,Associate,craft-repair,exercise,own-child,479913,Under 30,1
+CUST_00378,26,MALE,JD,other-service,polo,not-in-family,460760,Under 30,1
+CUST_00379,41,MALE,JD,transport-moving,sleeping,own-child,444797,40-49,3
+CUST_00380,32,MALE,College,other-service,reading,other-relative,436711,30-39,2
+CUST_00381,41,FEMALE,Associate,craft-repair,sleeping,own-child,432491,40-49,3
+CUST_00382,34,FEMALE,PhD,exec-managerial,base-jumping,other-relative,617527,30-39,2
+CUST_00383,29,MALE,PhD,exec-managerial,golf,not-in-family,601213,Under 30,1
+CUST_00384,46,MALE,JD,armed-forces,chess,unmarried,604138,40-49,3
+CUST_00385,41,FEMALE,Masters,protective-serv,board-games,own-child,431361,40-49,3
+CUST_00386,30,MALE,High School,prof-specialty,base-jumping,wife,477695,30-39,2
+CUST_00387,38,FEMALE,College,other-service,paintball,not-in-family,612597,30-39,2
+CUST_00388,21,MALE,Associate,machine-op-inspct,camping,wife,445638,Under 30,1
+CUST_00389,36,MALE,JD,machine-op-inspct,base-jumping,wife,476185,30-39,2
+CUST_00390,33,FEMALE,JD,priv-house-serv,sleeping,own-child,435995,30-39,2
+CUST_00391,35,FEMALE,JD,exec-managerial,golf,unmarried,430232,30-39,2
+CUST_00392,48,MALE,PhD,exec-managerial,golf,other-relative,443861,40-49,3
+CUST_00393,36,FEMALE,High School,prof-specialty,board-games,husband,460801,30-39,2
+CUST_00394,58,MALE,MD,exec-managerial,video-games,own-child,605121,50+,4
+CUST_00395,31,MALE,High School,farming-fishing,reading,own-child,458622,30-39,2
+CUST_00396,31,FEMALE,PhD,machine-op-inspct,video-games,not-in-family,478661,30-39,2
+CUST_00397,57,MALE,High School,protective-serv,exercise,unmarried,435299,50+,4
+CUST_00398,46,MALE,Masters,adm-clerical,dancing,wife,601961,40-49,3
+CUST_00399,27,FEMALE,High School,prof-specialty,dancing,unmarried,604328,Under 30,1
+CUST_00400,33,MALE,MD,armed-forces,exercise,own-child,614385,30-39,2
+CUST_00401,53,FEMALE,Masters,priv-house-serv,video-games,not-in-family,438584,50+,4
+CUST_00402,46,MALE,MD,transport-moving,base-jumping,own-child,478703,40-49,3
+CUST_00403,33,FEMALE,College,craft-repair,skydiving,husband,615683,30-39,2
+CUST_00404,51,MALE,Associate,sales,skydiving,other-relative,455672,50+,4
+CUST_00405,60,FEMALE,College,armed-forces,cross-fit,unmarried,602942,50+,4
+CUST_00406,30,FEMALE,College,transport-moving,skydiving,wife,616706,30-39,2
+CUST_00407,41,MALE,MD,adm-clerical,exercise,husband,473243,40-49,3
+CUST_00408,45,FEMALE,High School,machine-op-inspct,sleeping,wife,435552,40-49,3
+CUST_00409,40,MALE,Masters,exec-managerial,camping,unmarried,434206,40-49,3
+CUST_00410,45,FEMALE,College,exec-managerial,cross-fit,unmarried,469895,40-49,3
+CUST_00411,43,FEMALE,Associate,adm-clerical,polo,not-in-family,457722,40-49,3
+CUST_00412,29,FEMALE,High School,machine-op-inspct,video-games,not-in-family,473645,Under 30,1
+CUST_00413,44,FEMALE,College,farming-fishing,camping,not-in-family,619108,40-49,3
+CUST_00414,29,MALE,Masters,prof-specialty,movies,own-child,610479,Under 30,1
+CUST_00415,39,MALE,Associate,armed-forces,paintball,unmarried,474998,30-39,2
+CUST_00416,32,FEMALE,High School,machine-op-inspct,basketball,unmarried,616341,30-39,2
+CUST_00417,49,FEMALE,Masters,transport-moving,bungie-jumping,wife,460535,40-49,3
+CUST_00418,37,FEMALE,JD,priv-house-serv,exercise,unmarried,606487,30-39,2
+CUST_00419,44,MALE,High School,priv-house-serv,board-games,unmarried,620737,40-49,3
+CUST_00420,33,FEMALE,JD,exec-managerial,paintball,own-child,445904,30-39,2
+CUST_00421,41,FEMALE,College,tech-support,chess,husband,464145,40-49,3
+CUST_00422,37,MALE,MD,prof-specialty,video-games,other-relative,466818,30-39,2
+CUST_00423,21,MALE,High School,handlers-cleaners,hiking,husband,464237,Under 30,1
+CUST_00424,48,FEMALE,MD,other-service,kayaking,wife,618455,40-49,3
+CUST_00425,31,MALE,Masters,machine-op-inspct,base-jumping,husband,456602,30-39,2
+CUST_00426,34,FEMALE,College,exec-managerial,basketball,other-relative,616126,30-39,2
+CUST_00427,35,MALE,Masters,farming-fishing,cross-fit,not-in-family,468508,30-39,2
+CUST_00428,31,FEMALE,High School,priv-house-serv,polo,own-child,431937,30-39,2
+CUST_00429,36,FEMALE,Masters,exec-managerial,camping,other-relative,448603,30-39,2
+CUST_00430,58,MALE,Masters,transport-moving,bungie-jumping,own-child,444500,50+,4
+CUST_00431,47,FEMALE,JD,transport-moving,sleeping,other-relative,601117,40-49,3
+CUST_00432,45,FEMALE,PhD,priv-house-serv,yachting,not-in-family,615383,40-49,3
+CUST_00433,48,FEMALE,Masters,priv-house-serv,base-jumping,other-relative,434342,40-49,3
+CUST_00434,34,MALE,College,priv-house-serv,exercise,wife,435100,30-39,2
+CUST_00435,32,MALE,Associate,priv-house-serv,skydiving,own-child,431278,30-39,2
+CUST_00436,28,MALE,MD,machine-op-inspct,reading,wife,445648,Under 30,1
+CUST_00437,23,MALE,JD,exec-managerial,bungie-jumping,other-relative,448857,Under 30,1
+CUST_00438,44,FEMALE,PhD,priv-house-serv,chess,not-in-family,435267,40-49,3
+CUST_00439,40,FEMALE,PhD,other-service,sleeping,own-child,461275,40-49,3
+CUST_00440,29,MALE,JD,handlers-cleaners,polo,unmarried,613816,Under 30,1
+CUST_00441,31,MALE,Masters,protective-serv,yachting,not-in-family,608767,30-39,2
+CUST_00442,50,MALE,MD,tech-support,board-games,own-child,620869,50+,4
+CUST_00443,33,FEMALE,PhD,transport-moving,exercise,wife,478981,30-39,2
+CUST_00444,34,FEMALE,JD,protective-serv,paintball,not-in-family,464630,30-39,2
+CUST_00445,36,FEMALE,Associate,sales,reading,other-relative,466303,30-39,2
+CUST_00446,52,FEMALE,High School,farming-fishing,chess,unmarried,452647,50+,4
+CUST_00447,37,FEMALE,JD,priv-house-serv,dancing,own-child,441370,30-39,2
+CUST_00448,53,MALE,Associate,tech-support,exercise,wife,619166,50+,4
+CUST_00449,32,FEMALE,PhD,adm-clerical,yachting,other-relative,472803,30-39,2
+CUST_00450,39,FEMALE,Masters,other-service,reading,husband,442308,30-39,2
+CUST_00451,32,FEMALE,PhD,other-service,base-jumping,husband,469383,30-39,2
+CUST_00452,30,FEMALE,College,transport-moving,reading,husband,614383,30-39,2
+CUST_00453,33,FEMALE,College,priv-house-serv,board-games,unmarried,438617,30-39,2
+CUST_00454,37,FEMALE,Associate,transport-moving,reading,husband,613936,30-39,2
+CUST_00455,30,FEMALE,Associate,machine-op-inspct,board-games,not-in-family,472163,30-39,2
+CUST_00456,43,MALE,Associate,adm-clerical,video-games,not-in-family,447458,40-49,3
+CUST_00457,24,MALE,Masters,craft-repair,yachting,husband,474792,Under 30,1
+CUST_00458,28,MALE,Masters,transport-moving,movies,own-child,470559,Under 30,1
+CUST_00459,51,FEMALE,MD,priv-house-serv,board-games,unmarried,432399,50+,4
+CUST_00460,38,FEMALE,PhD,other-service,yachting,other-relative,607605,30-39,2
+CUST_00461,44,FEMALE,High School,tech-support,base-jumping,other-relative,600153,40-49,3
+CUST_00462,54,MALE,MD,protective-serv,board-games,own-child,465979,50+,4
+CUST_00463,57,FEMALE,PhD,tech-support,hiking,own-child,466555,50+,4
+CUST_00464,41,MALE,JD,prof-specialty,golf,wife,444155,40-49,3
+CUST_00465,38,MALE,PhD,handlers-cleaners,skydiving,other-relative,465764,30-39,2
+CUST_00466,33,FEMALE,Associate,handlers-cleaners,dancing,unmarried,446898,30-39,2
+CUST_00467,34,FEMALE,Masters,transport-moving,camping,wife,453274,30-39,2
+CUST_00468,56,FEMALE,College,protective-serv,exercise,other-relative,479320,50+,4
+CUST_00469,37,FEMALE,High School,farming-fishing,yachting,not-in-family,443462,30-39,2
+CUST_00470,35,FEMALE,PhD,protective-serv,kayaking,not-in-family,446158,30-39,2
+CUST_00471,57,FEMALE,JD,craft-repair,skydiving,husband,602514,50+,4
+CUST_00472,38,MALE,MD,tech-support,video-games,unmarried,477356,30-39,2
+CUST_00473,51,MALE,PhD,armed-forces,hiking,not-in-family,434669,50+,4
+CUST_00474,49,FEMALE,PhD,farming-fishing,kayaking,wife,609322,40-49,3
+CUST_00475,42,MALE,JD,exec-managerial,chess,other-relative,614265,40-49,3
+CUST_00476,36,FEMALE,Masters,other-service,golf,other-relative,606177,30-39,2
+CUST_00477,29,MALE,High School,adm-clerical,polo,husband,461514,Under 30,1
+CUST_00478,56,MALE,MD,farming-fishing,cross-fit,other-relative,454685,50+,4
+CUST_00479,53,MALE,Masters,armed-forces,chess,unmarried,477260,50+,4
+CUST_00480,46,MALE,MD,sales,yachting,other-relative,469126,40-49,3
+CUST_00481,44,MALE,College,exec-managerial,sleeping,wife,443402,40-49,3
+CUST_00482,21,FEMALE,Masters,priv-house-serv,polo,other-relative,479408,Under 30,1
+CUST_00483,30,MALE,JD,handlers-cleaners,golf,not-in-family,467227,30-39,2
+CUST_00484,40,MALE,JD,armed-forces,camping,unmarried,468433,40-49,3
+CUST_00485,56,MALE,High School,armed-forces,video-games,own-child,604289,50+,4
+CUST_00486,28,MALE,Associate,adm-clerical,exercise,husband,471366,Under 30,1
+CUST_00487,29,MALE,High School,other-service,golf,husband,450746,Under 30,1
+CUST_00488,24,FEMALE,High School,armed-forces,yachting,other-relative,614948,Under 30,1
+CUST_00489,46,MALE,College,prof-specialty,exercise,own-child,473935,40-49,3
+CUST_00490,29,MALE,JD,transport-moving,cross-fit,not-in-family,617267,Under 30,1
+CUST_00491,33,MALE,High School,armed-forces,movies,unmarried,470670,30-39,2
+CUST_00492,39,FEMALE,High School,machine-op-inspct,reading,unmarried,450368,30-39,2
+CUST_00493,49,MALE,MD,machine-op-inspct,camping,wife,448809,40-49,3
+CUST_00494,43,FEMALE,Masters,adm-clerical,reading,not-in-family,469653,40-49,3
+CUST_00495,47,FEMALE,Associate,armed-forces,board-games,own-child,615688,40-49,3
+CUST_00496,46,MALE,PhD,prof-specialty,camping,unmarried,465631,40-49,3
+CUST_00497,44,MALE,Associate,machine-op-inspct,hiking,husband,443344,40-49,3
+CUST_00498,32,MALE,College,tech-support,base-jumping,wife,441363,30-39,2
+CUST_00499,58,MALE,MD,exec-managerial,exercise,not-in-family,462683,50+,4
+CUST_00500,49,FEMALE,PhD,craft-repair,camping,own-child,463184,40-49,3
+CUST_00501,29,FEMALE,JD,craft-repair,paintball,other-relative,612826,Under 30,1
+CUST_00502,39,MALE,Masters,tech-support,sleeping,husband,433155,30-39,2
+CUST_00503,38,FEMALE,Associate,armed-forces,exercise,husband,616120,30-39,2
+CUST_00504,48,FEMALE,PhD,handlers-cleaners,board-games,own-child,461744,40-49,3
+CUST_00505,26,FEMALE,JD,farming-fishing,skydiving,wife,475916,Under 30,1
+CUST_00506,46,MALE,MD,sales,reading,other-relative,454434,40-49,3
+CUST_00507,24,FEMALE,PhD,tech-support,paintball,other-relative,464353,Under 30,1
+CUST_00508,29,MALE,High School,prof-specialty,yachting,husband,610302,Under 30,1
+CUST_00509,24,FEMALE,High School,machine-op-inspct,board-games,unmarried,462106,Under 30,1
+CUST_00510,30,MALE,College,sales,golf,unmarried,431389,30-39,2
+CUST_00511,38,MALE,High School,priv-house-serv,reading,husband,442866,30-39,2
+CUST_00512,48,FEMALE,JD,sales,paintball,husband,446755,40-49,3
+CUST_00513,34,MALE,JD,other-service,hiking,not-in-family,464743,30-39,2
+CUST_00514,38,FEMALE,College,transport-moving,chess,not-in-family,437889,30-39,2
+CUST_00515,60,FEMALE,College,other-service,cross-fit,husband,473638,50+,4
+CUST_00516,48,FEMALE,JD,tech-support,movies,other-relative,444232,40-49,3
+CUST_00517,27,FEMALE,College,adm-clerical,exercise,wife,477695,Under 30,1
+CUST_00518,39,MALE,High School,armed-forces,hiking,own-child,458237,30-39,2
+CUST_00519,41,MALE,JD,protective-serv,camping,other-relative,441499,40-49,3
+CUST_00520,43,FEMALE,Associate,tech-support,exercise,unmarried,613436,40-49,3
+CUST_00521,43,MALE,JD,transport-moving,hiking,own-child,448912,40-49,3
+CUST_00522,26,FEMALE,PhD,farming-fishing,skydiving,not-in-family,468872,Under 30,1
+CUST_00523,42,MALE,College,farming-fishing,hiking,other-relative,619811,40-49,3
+CUST_00524,30,FEMALE,MD,craft-repair,video-games,own-child,614166,30-39,2
+CUST_00525,46,FEMALE,Associate,tech-support,skydiving,own-child,456600,40-49,3
+CUST_00526,26,FEMALE,JD,prof-specialty,exercise,own-child,618405,Under 30,1
+CUST_00527,45,FEMALE,High School,prof-specialty,kayaking,husband,430832,40-49,3
+CUST_00528,47,FEMALE,Masters,sales,basketball,other-relative,610989,40-49,3
+CUST_00529,54,FEMALE,Associate,machine-op-inspct,kayaking,not-in-family,447750,50+,4
+CUST_00530,34,FEMALE,High School,sales,video-games,other-relative,608708,30-39,2
+CUST_00531,48,FEMALE,Masters,sales,exercise,unmarried,469650,40-49,3
+CUST_00532,53,FEMALE,College,prof-specialty,dancing,not-in-family,602304,50+,4
+CUST_00533,38,MALE,PhD,craft-repair,skydiving,own-child,459878,30-39,2
+CUST_00534,49,MALE,JD,adm-clerical,paintball,not-in-family,441142,40-49,3
+CUST_00535,42,FEMALE,PhD,armed-forces,sleeping,wife,465667,40-49,3
+CUST_00536,23,FEMALE,College,sales,dancing,wife,473109,Under 30,1
+CUST_00537,46,MALE,MD,tech-support,basketball,husband,619794,40-49,3
+CUST_00538,55,FEMALE,Associate,priv-house-serv,reading,other-relative,602258,50+,4
+CUST_00539,63,MALE,High School,adm-clerical,paintball,own-child,479724,50+,4
+CUST_00540,44,FEMALE,College,prof-specialty,hiking,other-relative,442210,40-49,3
+CUST_00541,30,FEMALE,PhD,other-service,reading,wife,463291,30-39,2
+CUST_00542,41,FEMALE,JD,farming-fishing,paintball,other-relative,474898,40-49,3
+CUST_00543,31,FEMALE,MD,prof-specialty,paintball,husband,431354,30-39,2
+CUST_00544,25,FEMALE,Masters,protective-serv,golf,not-in-family,617460,Under 30,1
+CUST_00545,40,MALE,MD,prof-specialty,yachting,husband,609317,40-49,3
+CUST_00546,29,FEMALE,Associate,sales,paintball,own-child,479821,Under 30,1
+CUST_00547,43,MALE,MD,prof-specialty,board-games,wife,473394,40-49,3
+CUST_00548,50,MALE,MD,armed-forces,polo,unmarried,603882,50+,4
+CUST_00549,38,MALE,JD,tech-support,golf,other-relative,615229,30-39,2
+CUST_00550,29,MALE,PhD,armed-forces,dancing,own-child,620197,Under 30,1
+CUST_00551,37,MALE,High School,transport-moving,basketball,unmarried,438215,30-39,2
+CUST_00552,53,MALE,Associate,armed-forces,basketball,wife,444583,50+,4
+CUST_00553,51,MALE,Masters,handlers-cleaners,chess,not-in-family,471866,50+,4
+CUST_00554,53,FEMALE,High School,tech-support,camping,unmarried,616884,50+,4
+CUST_00555,40,FEMALE,JD,sales,hiking,not-in-family,448310,40-49,3
+CUST_00556,51,MALE,Masters,transport-moving,board-games,wife,478902,50+,4
+CUST_00557,35,MALE,College,other-service,sleeping,own-child,442695,30-39,2
+CUST_00558,26,MALE,PhD,craft-repair,polo,own-child,613826,Under 30,1
+CUST_00559,35,FEMALE,College,exec-managerial,yachting,not-in-family,476203,30-39,2
+CUST_00560,38,FEMALE,PhD,craft-repair,movies,not-in-family,604333,30-39,2
+CUST_00561,49,MALE,Masters,farming-fishing,bungie-jumping,own-child,442604,40-49,3
+CUST_00562,41,MALE,MD,protective-serv,chess,wife,435663,40-49,3
+CUST_00563,27,FEMALE,College,adm-clerical,dancing,own-child,470866,Under 30,1
+CUST_00564,39,FEMALE,Associate,other-service,hiking,not-in-family,612908,30-39,2
+CUST_00565,33,FEMALE,JD,protective-serv,hiking,own-child,441871,30-39,2
+CUST_00566,50,FEMALE,PhD,exec-managerial,exercise,not-in-family,431496,50+,4
+CUST_00567,30,FEMALE,High School,exec-managerial,dancing,unmarried,436499,30-39,2
+CUST_00568,54,MALE,High School,craft-repair,movies,wife,469853,50+,4
+CUST_00569,42,MALE,JD,machine-op-inspct,camping,other-relative,605369,40-49,3
+CUST_00570,35,MALE,College,craft-repair,camping,own-child,448466,30-39,2
+CUST_00571,33,MALE,JD,prof-specialty,movies,unmarried,432786,30-39,2
+CUST_00572,39,FEMALE,JD,adm-clerical,paintball,own-child,473591,30-39,2
+CUST_00573,33,FEMALE,Masters,other-service,paintball,wife,618418,30-39,2
+CUST_00574,54,MALE,JD,farming-fishing,board-games,not-in-family,444558,50+,4
+CUST_00575,32,MALE,JD,tech-support,chess,wife,457733,30-39,2
+CUST_00576,40,MALE,PhD,other-service,skydiving,husband,466161,40-49,3
+CUST_00577,46,MALE,MD,other-service,dancing,wife,450800,40-49,3
+CUST_00578,39,MALE,High School,transport-moving,board-games,not-in-family,458993,30-39,2
+CUST_00579,34,MALE,PhD,machine-op-inspct,camping,unmarried,461264,30-39,2
+CUST_00580,45,MALE,High School,sales,base-jumping,own-child,600184,40-49,3
+CUST_00581,31,MALE,Associate,protective-serv,movies,husband,604874,30-39,2
+CUST_00582,28,FEMALE,JD,farming-fishing,movies,other-relative,462377,Under 30,1
+CUST_00583,41,MALE,Masters,protective-serv,polo,unmarried,619657,40-49,3
+CUST_00584,27,FEMALE,High School,priv-house-serv,exercise,wife,437323,Under 30,1
+CUST_00585,35,MALE,MD,machine-op-inspct,yachting,wife,432148,30-39,2
+CUST_00586,30,MALE,College,sales,yachting,own-child,439690,30-39,2
+CUST_00587,59,FEMALE,JD,exec-managerial,yachting,not-in-family,601848,50+,4
+CUST_00588,64,MALE,Masters,other-service,skydiving,not-in-family,615821,50+,4
+CUST_00589,25,FEMALE,Associate,priv-house-serv,hiking,husband,472475,Under 30,1
+CUST_00590,40,FEMALE,College,handlers-cleaners,chess,husband,457463,40-49,3
+CUST_00591,43,FEMALE,Associate,armed-forces,yachting,not-in-family,604861,40-49,3
+CUST_00592,41,FEMALE,College,machine-op-inspct,bungie-jumping,not-in-family,471519,40-49,3
+CUST_00593,30,FEMALE,JD,craft-repair,polo,wife,618682,30-39,2
+CUST_00594,38,MALE,High School,sales,sleeping,wife,441425,30-39,2
+CUST_00595,36,MALE,JD,farming-fishing,exercise,own-child,609336,30-39,2
+CUST_00596,41,FEMALE,College,prof-specialty,golf,other-relative,603320,40-49,3
+CUST_00597,29,FEMALE,JD,priv-house-serv,chess,unmarried,615446,Under 30,1
+CUST_00598,41,FEMALE,High School,sales,camping,other-relative,435967,40-49,3
+CUST_00599,38,FEMALE,Masters,handlers-cleaners,bungie-jumping,other-relative,610246,30-39,2
+CUST_00600,29,MALE,High School,exec-managerial,cross-fit,other-relative,479327,Under 30,1
+CUST_00601,31,MALE,Masters,machine-op-inspct,bungie-jumping,wife,468300,30-39,2
+CUST_00602,35,MALE,JD,sales,chess,own-child,612660,30-39,2
+CUST_00603,27,FEMALE,Masters,adm-clerical,video-games,own-child,466691,Under 30,1
+CUST_00604,27,MALE,JD,armed-forces,movies,other-relative,468515,Under 30,1
+CUST_00605,44,MALE,High School,machine-op-inspct,reading,not-in-family,614521,40-49,3
+CUST_00606,27,FEMALE,Associate,priv-house-serv,golf,own-child,465921,Under 30,1
+CUST_00607,39,FEMALE,Masters,exec-managerial,reading,wife,604555,30-39,2
+CUST_00608,46,FEMALE,MD,adm-clerical,polo,wife,616276,40-49,3
+CUST_00609,57,MALE,Masters,priv-house-serv,dancing,wife,463356,50+,4
+CUST_00610,46,MALE,Masters,machine-op-inspct,kayaking,husband,450184,40-49,3
+CUST_00611,30,MALE,MD,exec-managerial,kayaking,unmarried,466393,30-39,2
+CUST_00612,42,FEMALE,Associate,adm-clerical,chess,not-in-family,471786,40-49,3
+CUST_00613,27,MALE,High School,handlers-cleaners,board-games,not-in-family,602289,Under 30,1
+CUST_00614,33,MALE,MD,sales,yachting,wife,445120,30-39,2
+CUST_00615,34,MALE,High School,tech-support,paintball,other-relative,449260,30-39,2
+CUST_00616,43,FEMALE,JD,transport-moving,board-games,unmarried,472724,40-49,3
+CUST_00617,26,MALE,MD,tech-support,sleeping,husband,475173,Under 30,1
+CUST_00618,28,MALE,JD,farming-fishing,video-games,husband,443854,Under 30,1
+CUST_00619,36,FEMALE,Associate,machine-op-inspct,kayaking,own-child,461418,30-39,2
+CUST_00620,57,FEMALE,MD,machine-op-inspct,chess,husband,616164,50+,4
+CUST_00621,27,FEMALE,Masters,transport-moving,polo,own-child,620962,Under 30,1
+CUST_00622,28,MALE,MD,protective-serv,camping,wife,465201,Under 30,1
+CUST_00623,42,MALE,High School,machine-op-inspct,yachting,unmarried,470488,40-49,3
+CUST_00624,31,MALE,Associate,sales,reading,not-in-family,462250,30-39,2
+CUST_00625,60,FEMALE,MD,machine-op-inspct,hiking,own-child,436408,50+,4
+CUST_00626,50,MALE,Masters,sales,camping,not-in-family,464230,50+,4
+CUST_00627,40,MALE,Associate,exec-managerial,base-jumping,husband,478609,40-49,3
+CUST_00628,39,FEMALE,JD,protective-serv,hiking,wife,437156,30-39,2
+CUST_00629,47,FEMALE,High School,craft-repair,chess,wife,432218,40-49,3
+CUST_00630,35,FEMALE,MD,machine-op-inspct,kayaking,other-relative,620493,30-39,2
+CUST_00631,37,FEMALE,Associate,prof-specialty,video-games,husband,475391,30-39,2
+CUST_00632,45,MALE,Masters,transport-moving,golf,not-in-family,440720,40-49,3
+CUST_00633,29,FEMALE,MD,craft-repair,dancing,husband,606942,Under 30,1
+CUST_00634,35,FEMALE,Masters,handlers-cleaners,bungie-jumping,husband,446971,30-39,2
+CUST_00635,35,FEMALE,High School,craft-repair,chess,wife,470538,30-39,2
+CUST_00636,28,MALE,High School,craft-repair,polo,own-child,601177,Under 30,1
+CUST_00637,45,MALE,Masters,craft-repair,dancing,unmarried,451470,40-49,3
+CUST_00638,34,FEMALE,PhD,priv-house-serv,chess,husband,438529,30-39,2
+CUST_00639,48,MALE,Associate,adm-clerical,video-games,not-in-family,469742,40-49,3
+CUST_00640,38,FEMALE,Masters,armed-forces,movies,husband,435534,30-39,2
+CUST_00641,55,FEMALE,JD,other-service,base-jumping,unmarried,442239,50+,4
+CUST_00642,32,FEMALE,High School,exec-managerial,golf,husband,468986,30-39,2
+CUST_00643,38,FEMALE,Masters,prof-specialty,paintball,not-in-family,606988,30-39,2
+CUST_00644,40,MALE,College,armed-forces,bungie-jumping,wife,453719,40-49,3
+CUST_00645,43,FEMALE,MD,adm-clerical,golf,not-in-family,475524,40-49,3
+CUST_00646,36,MALE,High School,exec-managerial,yachting,unmarried,617804,30-39,2
+CUST_00647,40,MALE,College,craft-repair,bungie-jumping,husband,613399,40-49,3
+CUST_00648,32,MALE,Associate,other-service,base-jumping,other-relative,453400,30-39,2
+CUST_00649,32,MALE,MD,tech-support,chess,not-in-family,615767,30-39,2
+CUST_00650,31,FEMALE,High School,transport-moving,cross-fit,other-relative,615311,30-39,2
+CUST_00651,27,FEMALE,College,handlers-cleaners,board-games,husband,468470,Under 30,1
+CUST_00652,54,MALE,College,prof-specialty,yachting,wife,461383,50+,4
+CUST_00653,29,FEMALE,High School,adm-clerical,movies,husband,457727,Under 30,1
+CUST_00654,20,FEMALE,High School,craft-repair,golf,other-relative,613327,Under 30,1
+CUST_00655,34,MALE,Associate,handlers-cleaners,kayaking,other-relative,614941,30-39,2
+CUST_00656,32,MALE,Associate,machine-op-inspct,yachting,other-relative,440680,30-39,2
+CUST_00657,39,MALE,High School,transport-moving,cross-fit,other-relative,609949,30-39,2
+CUST_00658,43,FEMALE,Associate,machine-op-inspct,camping,other-relative,479655,40-49,3
+CUST_00659,32,MALE,JD,sales,video-games,other-relative,439964,30-39,2
+CUST_00660,57,MALE,College,adm-clerical,sleeping,unmarried,478486,50+,4
+CUST_00661,48,MALE,College,farming-fishing,skydiving,husband,466498,40-49,3
+CUST_00662,37,FEMALE,PhD,armed-forces,skydiving,not-in-family,430878,30-39,2
+CUST_00663,33,FEMALE,High School,adm-clerical,reading,wife,600127,30-39,2
+CUST_00664,46,FEMALE,Masters,prof-specialty,paintball,wife,431968,40-49,3
+CUST_00665,60,MALE,Associate,priv-house-serv,chess,other-relative,462804,50+,4
+CUST_00666,51,FEMALE,Masters,sales,paintball,not-in-family,435809,50+,4
+CUST_00667,40,MALE,JD,machine-op-inspct,hiking,husband,453193,40-49,3
+CUST_00668,47,MALE,Masters,machine-op-inspct,sleeping,not-in-family,459630,40-49,3
+CUST_00669,57,MALE,JD,transport-moving,bungie-jumping,husband,608982,50+,4
+CUST_00670,36,FEMALE,MD,craft-repair,camping,wife,452218,30-39,2
+CUST_00671,43,MALE,Masters,sales,exercise,other-relative,434150,40-49,3
+CUST_00672,25,FEMALE,Masters,other-service,dancing,not-in-family,460579,Under 30,1
+CUST_00673,28,FEMALE,College,farming-fishing,golf,wife,442142,Under 30,1
+CUST_00674,38,MALE,College,adm-clerical,polo,wife,608807,30-39,2
+CUST_00675,29,MALE,High School,tech-support,exercise,other-relative,433153,Under 30,1
+CUST_00676,29,MALE,MD,adm-clerical,sleeping,own-child,436560,Under 30,1
+CUST_00677,31,MALE,JD,other-service,paintball,husband,436784,30-39,2
+CUST_00678,45,FEMALE,High School,machine-op-inspct,reading,wife,430621,40-49,3
+CUST_00679,30,FEMALE,Masters,farming-fishing,camping,own-child,601574,30-39,2
+CUST_00680,38,MALE,MD,machine-op-inspct,hiking,not-in-family,433853,30-39,2
+CUST_00681,38,MALE,Associate,armed-forces,polo,unmarried,453164,30-39,2
+CUST_00682,27,MALE,JD,other-service,skydiving,other-relative,613931,Under 30,1
+CUST_00683,43,MALE,High School,handlers-cleaners,chess,wife,607458,40-49,3
+CUST_00684,47,MALE,College,prof-specialty,reading,wife,463835,40-49,3
+CUST_00685,50,MALE,Masters,priv-house-serv,polo,wife,613945,50+,4
+CUST_00686,35,FEMALE,High School,tech-support,golf,husband,432699,30-39,2
+CUST_00687,41,MALE,JD,transport-moving,video-games,not-in-family,613119,40-49,3
+CUST_00688,47,MALE,High School,exec-managerial,bungie-jumping,other-relative,472922,40-49,3
+CUST_00689,42,MALE,PhD,armed-forces,sleeping,not-in-family,613849,40-49,3
+CUST_00690,41,FEMALE,PhD,handlers-cleaners,skydiving,own-child,603827,40-49,3
+CUST_00691,38,FEMALE,High School,tech-support,movies,other-relative,467780,30-39,2
+CUST_00692,35,MALE,JD,prof-specialty,paintball,husband,460586,30-39,2
+CUST_00693,36,MALE,PhD,machine-op-inspct,kayaking,husband,613842,30-39,2
+CUST_00694,30,FEMALE,High School,protective-serv,reading,husband,435371,30-39,2
+CUST_00695,45,FEMALE,Masters,farming-fishing,movies,wife,466289,40-49,3
+CUST_00696,36,MALE,College,transport-moving,kayaking,unmarried,436173,30-39,2
+CUST_00697,37,FEMALE,Associate,tech-support,sleeping,unmarried,457234,30-39,2
+CUST_00698,31,FEMALE,Associate,other-service,reading,husband,474758,30-39,2
+CUST_00699,38,FEMALE,Masters,transport-moving,video-games,husband,477373,30-39,2
+CUST_00700,31,FEMALE,MD,tech-support,paintball,husband,613471,30-39,2
+CUST_00701,33,FEMALE,Associate,exec-managerial,base-jumping,other-relative,601581,30-39,2
+CUST_00702,57,MALE,High School,tech-support,camping,wife,612102,50+,4
+CUST_00703,41,MALE,High School,sales,cross-fit,unmarried,460263,40-49,3
+CUST_00704,39,FEMALE,Masters,machine-op-inspct,exercise,own-child,479134,30-39,2
+CUST_00705,45,FEMALE,JD,tech-support,cross-fit,unmarried,451467,40-49,3
+CUST_00706,43,FEMALE,Masters,handlers-cleaners,movies,not-in-family,602670,40-49,3
+CUST_00707,33,FEMALE,High School,farming-fishing,chess,husband,613607,30-39,2
+CUST_00708,41,FEMALE,MD,priv-house-serv,video-games,husband,611556,40-49,3
+CUST_00709,46,MALE,College,handlers-cleaners,chess,husband,435518,40-49,3
+CUST_00710,44,MALE,Associate,other-service,exercise,other-relative,465942,40-49,3
+CUST_00711,30,MALE,JD,protective-serv,base-jumping,own-child,446174,30-39,2
+CUST_00712,62,FEMALE,MD,protective-serv,chess,own-child,611651,50+,4
+CUST_00713,23,MALE,High School,transport-moving,reading,own-child,446657,Under 30,1
+CUST_00714,61,FEMALE,Masters,handlers-cleaners,paintball,wife,612506,50+,4
+CUST_00715,29,MALE,College,prof-specialty,hiking,other-relative,618493,Under 30,1
+CUST_00716,28,MALE,MD,prof-specialty,basketball,wife,612664,Under 30,1
+CUST_00717,28,MALE,Masters,priv-house-serv,golf,other-relative,473653,Under 30,1
+CUST_00718,44,FEMALE,Masters,exec-managerial,exercise,husband,454529,40-49,3
+CUST_00719,43,MALE,Associate,prof-specialty,golf,own-child,437422,40-49,3
+CUST_00720,58,MALE,Associate,craft-repair,dancing,own-child,619470,50+,4
+CUST_00721,34,MALE,Masters,sales,kayaking,other-relative,442666,30-39,2
+CUST_00722,41,FEMALE,Associate,handlers-cleaners,polo,unmarried,620507,40-49,3
+CUST_00723,29,MALE,Associate,prof-specialty,base-jumping,other-relative,614867,Under 30,1
+CUST_00724,43,MALE,PhD,prof-specialty,kayaking,other-relative,609898,40-49,3
+CUST_00725,39,FEMALE,College,tech-support,movies,own-child,450702,30-39,2
+CUST_00726,43,MALE,PhD,adm-clerical,sleeping,unmarried,600418,40-49,3
+CUST_00727,22,MALE,JD,farming-fishing,polo,not-in-family,431202,Under 30,1
+CUST_00728,32,FEMALE,College,protective-serv,cross-fit,other-relative,457793,30-39,2
+CUST_00729,41,FEMALE,College,farming-fishing,camping,own-child,470190,40-49,3
+CUST_00730,31,FEMALE,MD,prof-specialty,camping,husband,603733,30-39,2
+CUST_00731,43,FEMALE,High School,transport-moving,polo,other-relative,465136,40-49,3
+CUST_00732,26,FEMALE,Associate,prof-specialty,bungie-jumping,husband,611723,Under 30,1
+CUST_00733,34,FEMALE,PhD,craft-repair,skydiving,wife,608963,30-39,2
+CUST_00734,43,MALE,JD,adm-clerical,basketball,husband,454139,40-49,3
+CUST_00735,45,FEMALE,MD,exec-managerial,exercise,unmarried,447560,40-49,3
+CUST_00736,48,MALE,JD,other-service,dancing,unmarried,444378,40-49,3
+CUST_00737,33,FEMALE,High School,exec-managerial,exercise,husband,616583,30-39,2
+CUST_00738,42,FEMALE,College,prof-specialty,kayaking,own-child,455913,40-49,3
+CUST_00739,34,MALE,Associate,sales,camping,not-in-family,454399,30-39,2
+CUST_00740,51,FEMALE,MD,craft-repair,reading,husband,602842,50+,4
+CUST_00741,33,MALE,College,adm-clerical,golf,not-in-family,459428,30-39,2
+CUST_00742,50,MALE,PhD,machine-op-inspct,board-games,not-in-family,613114,50+,4
+CUST_00743,39,MALE,PhD,exec-managerial,hiking,husband,450709,30-39,2
+CUST_00744,55,MALE,MD,sales,yachting,own-child,444626,50+,4
+CUST_00745,41,MALE,Masters,exec-managerial,reading,unmarried,601206,40-49,3
+CUST_00746,39,FEMALE,PhD,armed-forces,bungie-jumping,not-in-family,470389,30-39,2
+CUST_00747,31,FEMALE,MD,sales,skydiving,own-child,615218,30-39,2
+CUST_00748,44,FEMALE,College,machine-op-inspct,cross-fit,husband,606249,40-49,3
+CUST_00749,38,FEMALE,MD,tech-support,kayaking,wife,616161,30-39,2
+CUST_00750,31,FEMALE,Associate,priv-house-serv,movies,not-in-family,442335,30-39,2
+CUST_00751,40,FEMALE,PhD,handlers-cleaners,movies,not-in-family,604952,40-49,3
+CUST_00752,55,MALE,PhD,machine-op-inspct,golf,unmarried,441533,50+,4
+CUST_00753,58,MALE,JD,sales,movies,not-in-family,471784,50+,4
+CUST_00754,35,FEMALE,MD,protective-serv,hiking,unmarried,453265,30-39,2
+CUST_00755,35,MALE,High School,machine-op-inspct,cross-fit,wife,444922,30-39,2
+CUST_00756,32,MALE,Masters,prof-specialty,yachting,husband,474324,30-39,2
+CUST_00757,36,MALE,College,machine-op-inspct,basketball,unmarried,441298,30-39,2
+CUST_00758,60,MALE,High School,prof-specialty,bungie-jumping,wife,446606,50+,4
+CUST_00759,35,FEMALE,Associate,protective-serv,hiking,not-in-family,459537,30-39,2
+CUST_00760,31,FEMALE,Masters,armed-forces,kayaking,unmarried,440757,30-39,2
+CUST_00761,57,MALE,College,protective-serv,paintball,wife,604948,50+,4
+CUST_00762,43,MALE,PhD,craft-repair,basketball,wife,433275,40-49,3
+CUST_00763,30,FEMALE,College,adm-clerical,paintball,wife,608309,30-39,2
+CUST_00764,50,FEMALE,High School,handlers-cleaners,basketball,husband,462767,50+,4
+CUST_00765,37,FEMALE,JD,adm-clerical,hiking,own-child,471785,30-39,2
+CUST_00766,39,FEMALE,JD,prof-specialty,sleeping,other-relative,601397,30-39,2
+CUST_00767,46,FEMALE,MD,transport-moving,movies,husband,477636,40-49,3
+CUST_00768,61,FEMALE,High School,adm-clerical,reading,unmarried,441967,50+,4
+CUST_00769,37,MALE,JD,armed-forces,movies,other-relative,454776,30-39,2
+CUST_00770,46,FEMALE,JD,prof-specialty,video-games,own-child,431532,40-49,3
+CUST_00771,39,MALE,PhD,transport-moving,polo,husband,614169,30-39,2
+CUST_00772,37,FEMALE,MD,tech-support,hiking,own-child,601425,30-39,2
+CUST_00773,33,FEMALE,College,farming-fishing,paintball,own-child,477346,30-39,2
+CUST_00774,28,MALE,High School,machine-op-inspct,yachting,husband,613587,Under 30,1
+CUST_00775,32,FEMALE,MD,tech-support,kayaking,not-in-family,620358,30-39,2
+CUST_00776,61,FEMALE,High School,protective-serv,bungie-jumping,other-relative,617699,50+,4
+CUST_00777,40,FEMALE,JD,sales,skydiving,own-child,430567,40-49,3
+CUST_00778,38,MALE,PhD,priv-house-serv,exercise,not-in-family,439870,30-39,2
+CUST_00779,61,FEMALE,High School,tech-support,skydiving,wife,438837,50+,4
+CUST_00780,61,FEMALE,Masters,handlers-cleaners,dancing,not-in-family,458997,50+,4
+CUST_00781,29,FEMALE,MD,armed-forces,video-games,other-relative,604147,Under 30,1
+CUST_00782,41,FEMALE,Associate,tech-support,board-games,other-relative,606638,40-49,3
+CUST_00783,33,MALE,PhD,other-service,bungie-jumping,husband,619620,30-39,2
+CUST_00784,48,FEMALE,MD,machine-op-inspct,chess,wife,441671,40-49,3
+CUST_00785,40,MALE,Associate,machine-op-inspct,cross-fit,husband,610381,40-49,3
+CUST_00786,27,MALE,College,priv-house-serv,dancing,unmarried,602416,Under 30,1
+CUST_00787,30,MALE,College,adm-clerical,board-games,husband,459562,30-39,2
+CUST_00788,34,FEMALE,College,tech-support,hiking,wife,463271,30-39,2
+CUST_00789,34,FEMALE,JD,sales,reading,not-in-family,458132,30-39,2
+CUST_00790,39,MALE,Masters,tech-support,paintball,other-relative,448949,30-39,2
+CUST_00791,32,FEMALE,Associate,prof-specialty,cross-fit,husband,603732,30-39,2
+CUST_00792,39,MALE,High School,armed-forces,exercise,husband,608929,30-39,2
+CUST_00793,32,FEMALE,Masters,farming-fishing,kayaking,wife,469875,30-39,2
+CUST_00794,48,MALE,College,transport-moving,hiking,not-in-family,443342,40-49,3
+CUST_00795,47,MALE,MD,adm-clerical,movies,unmarried,456363,40-49,3
+CUST_00796,56,MALE,Masters,machine-op-inspct,reading,own-child,470826,50+,4
+CUST_00797,33,FEMALE,PhD,craft-repair,paintball,not-in-family,458582,30-39,2
+CUST_00798,24,FEMALE,High School,armed-forces,yachting,unmarried,454480,Under 30,1
+CUST_00799,24,FEMALE,MD,armed-forces,dancing,own-child,435632,Under 30,1
+CUST_00800,30,MALE,College,transport-moving,video-games,unmarried,442206,30-39,2
+CUST_00801,36,FEMALE,JD,armed-forces,kayaking,not-in-family,468303,30-39,2
+CUST_00802,34,FEMALE,College,prof-specialty,basketball,other-relative,467762,30-39,2
+CUST_00803,29,FEMALE,Masters,machine-op-inspct,chess,not-in-family,447188,Under 30,1
+CUST_00804,46,MALE,MD,craft-repair,base-jumping,unmarried,469438,40-49,3
+CUST_00805,42,MALE,Masters,machine-op-inspct,kayaking,own-child,462519,40-49,3
+CUST_00806,37,MALE,College,prof-specialty,dancing,wife,432534,30-39,2
+CUST_00807,38,FEMALE,JD,protective-serv,dancing,unmarried,436467,30-39,2
+CUST_00808,34,FEMALE,JD,protective-serv,base-jumping,other-relative,465674,30-39,2
+CUST_00809,33,MALE,Associate,other-service,bungie-jumping,husband,442389,30-39,2
+CUST_00810,43,FEMALE,PhD,handlers-cleaners,kayaking,own-child,471614,40-49,3
+CUST_00811,30,FEMALE,Masters,protective-serv,dancing,husband,442936,30-39,2
+CUST_00812,56,FEMALE,Masters,transport-moving,cross-fit,not-in-family,437944,50+,4
+CUST_00813,48,FEMALE,MD,prof-specialty,video-games,husband,473705,40-49,3
+CUST_00814,25,FEMALE,Masters,tech-support,dancing,own-child,469363,Under 30,1
+CUST_00815,38,FEMALE,PhD,craft-repair,camping,unmarried,465376,30-39,2
+CUST_00816,30,FEMALE,College,adm-clerical,bungie-jumping,wife,438775,30-39,2
+CUST_00817,42,MALE,High School,exec-managerial,paintball,husband,457962,40-49,3
+CUST_00818,41,MALE,College,prof-specialty,paintball,wife,477947,40-49,3
+CUST_00819,47,MALE,High School,prof-specialty,camping,husband,431104,40-49,3
+CUST_00820,29,MALE,High School,other-service,basketball,own-child,456570,Under 30,1
+CUST_00821,34,FEMALE,PhD,machine-op-inspct,polo,not-in-family,612986,30-39,2
+CUST_00822,53,MALE,JD,craft-repair,camping,not-in-family,615730,50+,4
+CUST_00823,41,FEMALE,PhD,prof-specialty,basketball,not-in-family,478640,40-49,3
+CUST_00824,37,FEMALE,MD,craft-repair,kayaking,not-in-family,470510,30-39,2
+CUST_00825,49,FEMALE,JD,transport-moving,skydiving,husband,439360,40-49,3
+CUST_00826,32,FEMALE,PhD,priv-house-serv,movies,own-child,440251,30-39,2
+CUST_00827,24,FEMALE,MD,priv-house-serv,paintball,husband,600313,Under 30,1
+CUST_00828,28,FEMALE,Associate,prof-specialty,golf,own-child,452216,Under 30,1
+CUST_00829,26,MALE,Masters,protective-serv,chess,unmarried,478532,Under 30,1
+CUST_00830,36,FEMALE,MD,adm-clerical,hiking,own-child,616929,30-39,2
+CUST_00831,26,MALE,JD,exec-managerial,movies,other-relative,620207,Under 30,1
+CUST_00832,46,FEMALE,JD,prof-specialty,paintball,own-child,605743,40-49,3
+CUST_00833,28,FEMALE,JD,machine-op-inspct,skydiving,other-relative,472814,Under 30,1
+CUST_00834,32,MALE,PhD,other-service,reading,wife,464362,30-39,2
+CUST_00835,55,MALE,JD,other-service,basketball,wife,456203,50+,4
+CUST_00836,43,FEMALE,JD,transport-moving,kayaking,other-relative,468984,40-49,3
+CUST_00837,24,FEMALE,PhD,machine-op-inspct,golf,other-relative,473349,Under 30,1
+CUST_00838,34,FEMALE,PhD,armed-forces,movies,husband,474771,30-39,2
+CUST_00839,43,MALE,Associate,protective-serv,reading,own-child,448294,40-49,3
+CUST_00840,44,FEMALE,High School,farming-fishing,golf,own-child,606606,40-49,3
+CUST_00841,39,MALE,JD,craft-repair,reading,unmarried,605220,30-39,2
+CUST_00842,44,FEMALE,JD,tech-support,reading,husband,466612,40-49,3
+CUST_00843,48,MALE,Masters,protective-serv,camping,wife,463331,40-49,3
+CUST_00844,47,FEMALE,Associate,prof-specialty,video-games,own-child,457843,40-49,3
+CUST_00845,37,FEMALE,Masters,armed-forces,chess,own-child,609226,30-39,2
+CUST_00846,42,MALE,Associate,priv-house-serv,golf,not-in-family,452942,40-49,3
+CUST_00847,43,FEMALE,Associate,sales,base-jumping,not-in-family,609390,40-49,3
+CUST_00848,60,MALE,MD,craft-repair,board-games,own-child,446608,50+,4
+CUST_00849,53,MALE,Associate,priv-house-serv,bungie-jumping,wife,602500,50+,4
+CUST_00850,21,MALE,Associate,prof-specialty,golf,not-in-family,463809,Under 30,1
+CUST_00851,43,MALE,MD,farming-fishing,video-games,not-in-family,611996,40-49,3
+CUST_00852,47,FEMALE,MD,exec-managerial,polo,wife,459298,40-49,3
+CUST_00853,46,MALE,Associate,handlers-cleaners,chess,husband,468158,40-49,3
+CUST_00854,36,FEMALE,College,machine-op-inspct,golf,wife,440831,30-39,2
+CUST_00855,36,MALE,High School,armed-forces,kayaking,own-child,603848,30-39,2
+CUST_00856,45,MALE,Associate,tech-support,reading,own-child,617739,40-49,3
+CUST_00857,46,MALE,MD,priv-house-serv,reading,husband,607133,40-49,3
+CUST_00858,43,FEMALE,College,tech-support,dancing,other-relative,437470,40-49,3
+CUST_00859,30,MALE,PhD,exec-managerial,bungie-jumping,own-child,461372,30-39,2
+CUST_00860,42,FEMALE,MD,adm-clerical,golf,own-child,476130,40-49,3
+CUST_00861,40,FEMALE,Masters,other-service,golf,husband,452438,40-49,3
+CUST_00862,44,FEMALE,College,other-service,bungie-jumping,other-relative,460517,40-49,3
+CUST_00863,26,FEMALE,Associate,armed-forces,video-games,other-relative,444896,Under 30,1
+CUST_00864,53,FEMALE,Associate,priv-house-serv,base-jumping,unmarried,448722,50+,4
+CUST_00865,43,FEMALE,Associate,priv-house-serv,polo,other-relative,477856,40-49,3
+CUST_00866,33,FEMALE,JD,armed-forces,exercise,husband,617721,30-39,2
+CUST_00867,39,FEMALE,JD,protective-serv,skydiving,not-in-family,454176,30-39,2
+CUST_00868,44,FEMALE,College,priv-house-serv,chess,other-relative,618127,40-49,3
+CUST_00869,27,MALE,JD,farming-fishing,skydiving,husband,441923,Under 30,1
+CUST_00870,43,FEMALE,JD,exec-managerial,skydiving,not-in-family,604279,40-49,3
+CUST_00871,34,FEMALE,JD,prof-specialty,bungie-jumping,husband,440833,30-39,2
+CUST_00872,45,FEMALE,Associate,machine-op-inspct,chess,wife,451550,40-49,3
+CUST_00873,49,FEMALE,PhD,armed-forces,kayaking,own-child,431853,40-49,3
+CUST_00874,39,FEMALE,JD,sales,reading,husband,614274,30-39,2
+CUST_00875,37,MALE,MD,tech-support,base-jumping,unmarried,619148,30-39,2
+CUST_00876,39,FEMALE,Masters,protective-serv,reading,unmarried,456781,30-39,2
+CUST_00877,57,MALE,MD,priv-house-serv,exercise,other-relative,434293,50+,4
+CUST_00878,37,FEMALE,PhD,handlers-cleaners,sleeping,not-in-family,460895,30-39,2
+CUST_00879,47,MALE,MD,priv-house-serv,polo,other-relative,601600,40-49,3
+CUST_00880,34,MALE,MD,priv-house-serv,video-games,wife,465440,30-39,2
+CUST_00881,55,MALE,MD,farming-fishing,skydiving,wife,455482,50+,4
+CUST_00882,30,FEMALE,High School,machine-op-inspct,dancing,not-in-family,438877,30-39,2
+CUST_00883,31,FEMALE,Associate,exec-managerial,bungie-jumping,not-in-family,479824,30-39,2
+CUST_00884,48,MALE,JD,transport-moving,paintball,not-in-family,477415,40-49,3
+CUST_00885,45,MALE,JD,other-service,paintball,husband,614372,40-49,3
+CUST_00886,30,FEMALE,High School,craft-repair,exercise,other-relative,465248,30-39,2
+CUST_00887,55,MALE,College,armed-forces,exercise,husband,449421,50+,4
+CUST_00888,55,FEMALE,MD,other-service,chess,wife,445856,50+,4
+CUST_00889,38,FEMALE,Masters,craft-repair,sleeping,not-in-family,608525,30-39,2
+CUST_00890,34,FEMALE,JD,priv-house-serv,sleeping,other-relative,608813,30-39,2
+CUST_00891,60,FEMALE,MD,exec-managerial,camping,other-relative,459295,50+,4
+CUST_00892,35,MALE,Masters,adm-clerical,yachting,husband,606144,30-39,2
+CUST_00893,33,MALE,High School,transport-moving,sleeping,husband,476315,30-39,2
+CUST_00894,31,MALE,MD,priv-house-serv,movies,not-in-family,475891,30-39,2
+CUST_00895,38,MALE,High School,armed-forces,board-games,own-child,462525,30-39,2
+CUST_00896,45,MALE,Associate,exec-managerial,board-games,own-child,606283,40-49,3
+CUST_00897,39,FEMALE,JD,exec-managerial,sleeping,own-child,465252,30-39,2
+CUST_00898,43,FEMALE,PhD,sales,basketball,husband,449979,40-49,3
+CUST_00899,34,FEMALE,Associate,craft-repair,paintball,own-child,604681,30-39,2
+CUST_00900,33,MALE,Associate,sales,video-games,husband,466390,30-39,2
+CUST_00901,21,FEMALE,High School,exec-managerial,sleeping,own-child,612316,Under 30,1
+CUST_00902,28,MALE,JD,handlers-cleaners,skydiving,other-relative,474731,Under 30,1
+CUST_00903,30,MALE,PhD,armed-forces,basketball,wife,603260,30-39,2
+CUST_00904,27,FEMALE,High School,tech-support,movies,husband,434370,Under 30,1
+CUST_00905,31,MALE,Associate,adm-clerical,paintball,other-relative,478388,30-39,2
+CUST_00906,43,MALE,JD,priv-house-serv,camping,own-child,617883,40-49,3
+CUST_00907,53,FEMALE,High School,priv-house-serv,paintball,husband,464808,50+,4
+CUST_00908,44,MALE,MD,priv-house-serv,base-jumping,not-in-family,609458,40-49,3
+CUST_00909,38,FEMALE,Masters,transport-moving,skydiving,not-in-family,432405,30-39,2
+CUST_00910,48,FEMALE,College,sales,dancing,wife,457875,40-49,3
+CUST_00911,26,MALE,JD,exec-managerial,kayaking,other-relative,477268,Under 30,1
+CUST_00912,36,MALE,Masters,exec-managerial,kayaking,not-in-family,437580,30-39,2
+CUST_00913,45,MALE,MD,craft-repair,movies,not-in-family,457121,40-49,3
+CUST_00914,36,FEMALE,JD,transport-moving,cross-fit,own-child,436364,30-39,2
+CUST_00915,37,FEMALE,High School,sales,chess,wife,467654,30-39,2
+CUST_00916,38,MALE,High School,adm-clerical,golf,husband,471148,30-39,2
+CUST_00917,41,MALE,PhD,tech-support,chess,not-in-family,468202,40-49,3
+CUST_00918,36,MALE,College,prof-specialty,exercise,wife,456959,30-39,2
+CUST_00919,33,MALE,High School,protective-serv,chess,own-child,447274,30-39,2
+CUST_00920,40,MALE,JD,transport-moving,base-jumping,not-in-family,608405,40-49,3
+CUST_00921,38,FEMALE,College,other-service,camping,wife,472253,30-39,2
+CUST_00922,35,MALE,MD,priv-house-serv,polo,wife,438923,30-39,2
+CUST_00923,31,FEMALE,PhD,other-service,hiking,not-in-family,607131,30-39,2
+CUST_00924,30,FEMALE,MD,farming-fishing,skydiving,wife,601701,30-39,2
+CUST_00925,46,FEMALE,Associate,adm-clerical,video-games,husband,469220,40-49,3
+CUST_00926,38,FEMALE,Masters,transport-moving,video-games,own-child,433250,30-39,2
+CUST_00927,32,MALE,Masters,prof-specialty,bungie-jumping,unmarried,444413,30-39,2
+CUST_00928,30,MALE,Associate,priv-house-serv,polo,other-relative,433593,30-39,2
+CUST_00929,32,FEMALE,JD,sales,yachting,not-in-family,458143,30-39,2
+CUST_00930,48,FEMALE,JD,adm-clerical,sleeping,unmarried,474167,40-49,3
+CUST_00931,34,FEMALE,College,sales,sleeping,husband,476413,30-39,2
+CUST_00932,44,MALE,JD,craft-repair,polo,other-relative,600208,40-49,3
+CUST_00933,37,FEMALE,Masters,machine-op-inspct,reading,husband,618926,30-39,2
+CUST_00934,31,FEMALE,College,armed-forces,camping,own-child,606219,30-39,2
+CUST_00935,34,FEMALE,JD,priv-house-serv,cross-fit,husband,448436,30-39,2
+CUST_00936,40,MALE,High School,protective-serv,polo,other-relative,447976,40-49,3
+CUST_00937,59,FEMALE,High School,protective-serv,hiking,wife,472236,50+,4
+CUST_00938,31,FEMALE,PhD,prof-specialty,exercise,own-child,468232,30-39,2
+CUST_00939,45,FEMALE,MD,other-service,bungie-jumping,unmarried,620819,40-49,3
+CUST_00940,47,FEMALE,Associate,craft-repair,movies,own-child,452349,40-49,3
+CUST_00941,48,FEMALE,PhD,machine-op-inspct,exercise,husband,464646,40-49,3
+CUST_00942,31,FEMALE,PhD,other-service,base-jumping,own-child,472209,30-39,2
+CUST_00943,57,FEMALE,Associate,armed-forces,bungie-jumping,own-child,459955,50+,4
+CUST_00944,42,MALE,Associate,prof-specialty,movies,own-child,473389,40-49,3
+CUST_00945,56,MALE,High School,handlers-cleaners,yachting,own-child,616767,50+,4
+CUST_00946,32,FEMALE,JD,other-service,hiking,wife,442948,30-39,2
+CUST_00947,63,FEMALE,Masters,sales,board-games,own-child,458936,50+,4
+CUST_00948,31,MALE,Masters,sales,exercise,not-in-family,613921,30-39,2
+CUST_00949,55,FEMALE,PhD,tech-support,bungie-jumping,wife,474598,50+,4
+CUST_00950,27,FEMALE,College,transport-moving,video-games,unmarried,440865,Under 30,1
+CUST_00951,37,FEMALE,Masters,protective-serv,reading,not-in-family,450947,30-39,2
+CUST_00952,46,FEMALE,JD,handlers-cleaners,sleeping,own-child,473370,40-49,3
+CUST_00953,43,MALE,High School,protective-serv,reading,not-in-family,463153,40-49,3
+CUST_00954,39,FEMALE,JD,craft-repair,yachting,other-relative,612546,30-39,2
+CUST_00955,38,MALE,JD,craft-repair,movies,unmarried,442919,30-39,2
+CUST_00956,32,MALE,Masters,machine-op-inspct,golf,not-in-family,449352,30-39,2
+CUST_00957,42,FEMALE,High School,priv-house-serv,skydiving,other-relative,470104,40-49,3
+CUST_00958,25,MALE,Masters,priv-house-serv,sleeping,wife,459889,Under 30,1
+CUST_00959,35,FEMALE,High School,protective-serv,movies,husband,478868,30-39,2
+CUST_00960,34,FEMALE,JD,protective-serv,board-games,husband,463307,30-39,2
+CUST_00961,35,FEMALE,Associate,adm-clerical,bungie-jumping,husband,453620,30-39,2
+CUST_00962,37,FEMALE,PhD,transport-moving,board-games,unmarried,466238,30-39,2
+CUST_00963,30,FEMALE,MD,protective-serv,skydiving,other-relative,607697,30-39,2
+CUST_00964,37,FEMALE,High School,craft-repair,cross-fit,own-child,477631,30-39,2
+CUST_00965,26,MALE,Masters,handlers-cleaners,camping,other-relative,443625,Under 30,1
+CUST_00966,29,FEMALE,MD,sales,kayaking,own-child,472223,Under 30,1
+CUST_00967,32,FEMALE,Associate,protective-serv,base-jumping,own-child,608328,30-39,2
+CUST_00968,50,FEMALE,MD,tech-support,paintball,other-relative,474860,50+,4
+CUST_00969,55,MALE,High School,adm-clerical,movies,unmarried,606858,50+,4
+CUST_00970,35,MALE,MD,tech-support,movies,husband,477938,30-39,2
+CUST_00971,25,FEMALE,Associate,priv-house-serv,paintball,not-in-family,462698,Under 30,1
+CUST_00972,44,MALE,College,other-service,exercise,wife,454552,40-49,3
+CUST_00973,37,MALE,PhD,tech-support,reading,own-child,471585,30-39,2
+CUST_00974,41,FEMALE,JD,transport-moving,video-games,wife,455426,40-49,3
+CUST_00975,40,FEMALE,JD,protective-serv,polo,own-child,469856,40-49,3
+CUST_00976,33,FEMALE,Associate,craft-repair,board-games,unmarried,454191,30-39,2
+CUST_00977,42,MALE,Associate,adm-clerical,board-games,other-relative,468454,40-49,3
+CUST_00978,32,FEMALE,High School,craft-repair,golf,unmarried,614187,30-39,2
+CUST_00979,37,FEMALE,Masters,farming-fishing,base-jumping,not-in-family,433974,30-39,2
+CUST_00980,40,MALE,PhD,handlers-cleaners,camping,unmarried,604833,40-49,3
+CUST_00981,44,MALE,College,handlers-cleaners,bungie-jumping,unmarried,447469,40-49,3
+CUST_00982,43,MALE,High School,exec-managerial,cross-fit,other-relative,451529,40-49,3
+CUST_00983,39,FEMALE,JD,adm-clerical,hiking,unmarried,431202,30-39,2
+CUST_00984,36,MALE,MD,other-service,cross-fit,husband,448190,30-39,2
+CUST_00985,32,MALE,High School,other-service,base-jumping,wife,453713,30-39,2
+CUST_00986,42,MALE,College,handlers-cleaners,kayaking,not-in-family,440153,40-49,3
+CUST_00987,39,MALE,JD,craft-repair,yachting,other-relative,619570,30-39,2
+CUST_00988,46,FEMALE,High School,armed-forces,dancing,wife,478947,40-49,3
+CUST_00989,21,FEMALE,High School,exec-managerial,movies,husband,443550,Under 30,1
+CUST_00990,43,FEMALE,MD,prof-specialty,movies,unmarried,477644,40-49,3
+CUST_00991,44,MALE,MD,other-service,basketball,other-relative,433981,40-49,3
+CUST_00992,26,MALE,MD,exec-managerial,camping,husband,433696,Under 30,1
+CUST_00993,28,MALE,MD,exec-managerial,camping,husband,443567,Under 30,1
+CUST_00994,30,MALE,High School,sales,bungie-jumping,own-child,430665,30-39,2
+CUST_00995,38,FEMALE,Masters,craft-repair,paintball,unmarried,431289,30-39,2
+CUST_00996,41,FEMALE,PhD,prof-specialty,sleeping,wife,608177,40-49,3
+CUST_00997,34,FEMALE,Masters,armed-forces,bungie-jumping,other-relative,442797,30-39,2
+CUST_00998,62,MALE,Associate,handlers-cleaners,base-jumping,wife,441714,50+,4
+CUST_00999,60,FEMALE,Associate,sales,kayaking,husband,612260,50+,4

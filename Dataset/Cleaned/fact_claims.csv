@@ -1,0 +1,1000 @@
+ClaimKey,policy_number,CustomerKey,VehicleKey,incident_date,incident_type,collision_type,incident_severity,authorities_contacted,incident_state,incident_city,incident_location,incident_hour_of_the_day,number_of_vehicles_involved,property_damage,bodily_injuries,witnesses,police_report_available,total_claim_amount,injury_claim,property_claim,vehicle_claim,fraud_reported,ClaimSeverityBand,ClaimSeveritySort
+CLM_00001,521585,CUST_00001,VEH_8761A999,2015-01-25,Single Vehicle Collision,Side Collision,Major Damage,Police,SC,Columbus,9935 4th Drive,5,1,YES,1,2,YES,71610,6510,13020,52080,Y,High,3
+CLM_00002,342868,CUST_00002,VEH_F2AC48AC,2015-01-21,Vehicle Theft,Unknown,Minor Damage,Police,VA,Riverwood,6608 MLK Hwy,8,1,Unknown,0,0,Unknown,5070,780,780,3510,Y,Low,1
+CLM_00003,687698,CUST_00003,VEH_173B5399,2015-02-22,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Columbus,7121 Francis Lane,7,3,NO,2,3,NO,34650,7700,3850,23100,N,Low,1
+CLM_00004,227811,CUST_00004,VEH_7744AEEB,2015-01-10,Single Vehicle Collision,Front Collision,Major Damage,Police,OH,Arlington,6956 Maple Drive,5,1,Unknown,1,2,NO,63400,6340,6340,50720,Y,High,3
+CLM_00005,367455,CUST_00005,VEH_976C7314,2015-02-17,Vehicle Theft,Unknown,Minor Damage,Unknown,NY,Arlington,3041 3rd Ave,20,1,NO,0,1,NO,6500,1300,650,4550,N,Low,1
+CLM_00006,104594,CUST_00006,VEH_70185D43,2015-01-02,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,SC,Arlington,8973 Washington St,19,3,NO,0,2,NO,64100,6410,6410,51280,Y,High,3
+CLM_00007,413978,CUST_00007,VEH_73D49E51,2015-01-13,Multi-vehicle Collision,Front Collision,Minor Damage,Police,NY,Springfield,5846 Weaver Drive,0,3,Unknown,0,0,Unknown,78650,21450,7150,50050,N,High,3
+CLM_00008,429027,CUST_00008,VEH_11BE1BCF,2015-02-27,Multi-vehicle Collision,Front Collision,Total Loss,Police,VA,Columbus,3525 3rd Hwy,23,3,Unknown,2,2,YES,51590,9380,9380,32830,N,Moderate,2
+CLM_00009,485665,CUST_00009,VEH_8C45A08B,2015-01-30,Single Vehicle Collision,Front Collision,Total Loss,Police,WV,Arlington,4872 Rock Ridge,21,1,NO,1,1,YES,27700,2770,2770,22160,N,Low,1
+CLM_00010,636550,CUST_00010,VEH_1185A67D,2015-01-05,Single Vehicle Collision,Rear Collision,Total Loss,Other,NC,Hillsdale,3066 Francis Ave,14,1,NO,2,1,Unknown,42300,4700,4700,32900,N,Moderate,2
+CLM_00011,543610,CUST_00011,VEH_A433FFB5,2015-01-06,Single Vehicle Collision,Front Collision,Total Loss,Police,NY,Northbend,1558 1st Ridge,22,1,YES,2,2,Unknown,87010,7910,15820,63280,N,Severe,4
+CLM_00012,214618,CUST_00012,VEH_1ADF8209,2015-02-15,Multi-vehicle Collision,Front Collision,Major Damage,Fire,SC,Springfield,5971 5th Hwy,21,3,YES,1,2,YES,114920,17680,17680,79560,N,Severe,4
+CLM_00013,842643,CUST_00013,VEH_2F6E0702,2015-01-22,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,SC,Northbend,6655 5th Drive,9,1,YES,1,0,NO,56520,4710,9420,42390,N,Moderate,2
+CLM_00014,626808,CUST_00014,VEH_52810D7C,2015-01-08,Parked Car,Unknown,Minor Damage,Unknown,SC,Springfield,6582 Elm Lane,5,1,NO,1,1,NO,7280,1120,1120,5040,N,Low,1
+CLM_00015,644081,CUST_00015,VEH_0A0E58A2,2015-01-15,Single Vehicle Collision,Rear Collision,Total Loss,Police,SC,Springfield,6851 3rd Drive,12,1,NO,0,2,YES,46200,4200,8400,33600,Y,Moderate,2
+CLM_00016,892874,CUST_00016,VEH_026C933E,2015-01-29,Multi-vehicle Collision,Side Collision,Major Damage,Other,WV,Hillsdale,9573 Weaver Ave,12,4,YES,0,0,NO,63120,10520,10520,42080,Y,High,3
+CLM_00017,558938,CUST_00017,VEH_763D93DC,2015-02-22,Multi-vehicle Collision,Rear Collision,Major Damage,Other,NY,Riverwood,5074 3rd St,0,3,Unknown,1,2,YES,52110,5790,5790,40530,N,Moderate,2
+CLM_00018,275265,CUST_00018,VEH_30180FF6,2015-01-06,Single Vehicle Collision,Side Collision,Total Loss,Police,WV,Northbend,4546 Tree St,9,1,NO,0,2,YES,77880,14160,7080,56640,N,High,3
+CLM_00019,921202,CUST_00019,VEH_E1FFF715,2015-01-19,Single Vehicle Collision,Side Collision,Total Loss,Other,NY,Northbrook,3842 Solo Ridge,19,1,YES,1,0,NO,72930,6630,13260,53040,N,High,3
+CLM_00020,143972,CUST_00020,VEH_D458717D,2015-02-22,Multi-vehicle Collision,Side Collision,Major Damage,Police,VA,Columbus,8101 3rd Ridge,8,3,Unknown,2,0,NO,60400,6040,6040,48320,N,High,3
+CLM_00021,183430,CUST_00021,VEH_62B9F4AF,2015-01-01,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Columbus,5380 Pine St,20,3,NO,1,0,Unknown,47160,0,5240,41920,N,Moderate,2
+CLM_00022,431876,CUST_00022,VEH_78997700,2015-02-10,Multi-vehicle Collision,Side Collision,Total Loss,Police,SC,Arlington,8957 Weaver Drive,15,3,Unknown,1,2,Unknown,37840,0,4730,33110,N,Low,1
+CLM_00023,285496,CUST_00023,VEH_F977C082,2015-01-11,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,SC,Hillsdale,2526 Embaracadero Ave,20,3,NO,0,0,YES,71520,17880,5960,47680,Y,High,3
+CLM_00024,115399,CUST_00024,VEH_53009EDD,2015-01-19,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,WV,Northbend,5667 4th Drive,15,1,Unknown,2,2,Unknown,98160,8180,16360,73620,Y,Severe,4
+CLM_00025,736882,CUST_00025,VEH_41F26DC4,2015-02-24,Single Vehicle Collision,Rear Collision,Minor Damage,Other,VA,Riverwood,2502 Apache Hwy,6,1,NO,1,3,NO,77880,7080,14160,56640,N,High,3
+CLM_00026,699044,CUST_00026,VEH_6A67C95B,2015-01-09,Multi-vehicle Collision,Rear Collision,Major Damage,Other,OH,Arlington,3418 Texas Lane,16,3,NO,1,3,YES,71500,16500,11000,44000,Y,High,3
+CLM_00027,863236,CUST_00027,VEH_DB61944E,2015-01-28,Parked Car,Unknown,Minor Damage,Police,PA,Arlington,2533 Elm St,4,1,YES,1,3,YES,9020,1640,820,6560,N,Low,1
+CLM_00028,608513,CUST_00028,VEH_C3F6032D,2015-01-07,Vehicle Theft,Unknown,Minor Damage,Unknown,VA,Northbrook,3790 Andromedia Hwy,5,1,YES,2,1,Unknown,5720,1040,520,4160,Y,Low,1
+CLM_00029,914088,CUST_00029,VEH_678F7F71,2015-01-08,Single Vehicle Collision,Side Collision,Minor Damage,Other,SC,Northbend,3220 Rock Drive,21,1,NO,1,0,YES,69840,7760,15520,46560,N,High,3
+CLM_00030,596785,CUST_00030,VEH_A464CC1A,2015-02-15,Single Vehicle Collision,Rear Collision,Minor Damage,Police,SC,Northbrook,2100 Francis Drive,5,1,NO,2,2,NO,91650,14100,14100,63450,N,Severe,4
+CLM_00031,908616,CUST_00031,VEH_589E3499,2015-01-18,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,SC,Columbus,4687 5th Drive,22,4,NO,0,0,Unknown,75600,12600,12600,50400,N,High,3
+CLM_00032,666333,CUST_00032,VEH_9FCCE306,2015-02-28,Multi-vehicle Collision,Side Collision,Major Damage,Police,WV,Riverwood,9038 2nd Lane,10,3,NO,2,2,Unknown,67140,7460,7460,52220,Y,High,3
+CLM_00033,336614,CUST_00033,VEH_6B1861A6,2015-02-24,Multi-vehicle Collision,Front Collision,Total Loss,Police,NY,Arlington,6092 5th Ave,16,3,YES,2,3,NO,29790,3310,3310,23170,N,Low,1
+CLM_00034,584859,CUST_00034,VEH_D7CD7D97,2015-01-09,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,NY,Hillsdale,8353 Britain Ridge,1,3,NO,1,2,Unknown,77110,14020,14020,49070,N,High,3
+CLM_00035,990493,CUST_00035,VEH_9026FCCF,2015-02-12,Single Vehicle Collision,Side Collision,Total Loss,Fire,WV,Hillsdale,3540 Maple St,17,1,YES,0,1,YES,64800,10800,5400,48600,N,High,3
+CLM_00036,129872,CUST_00036,VEH_7AC41D9B,2015-01-24,Single Vehicle Collision,Front Collision,Major Damage,Other,WV,Springfield,3104 Sky Drive,15,1,YES,2,0,YES,53100,10620,5310,37170,Y,Moderate,2
+CLM_00037,200152,CUST_00037,VEH_CB8E5364,2015-01-09,Single Vehicle Collision,Rear Collision,Total Loss,Police,NY,Northbrook,4981 Weaver St,3,1,Unknown,1,1,YES,60200,6020,6020,48160,Y,High,3
+CLM_00038,933293,CUST_00038,VEH_6BB07525,2015-01-18,Parked Car,Unknown,Minor Damage,Unknown,WV,Arlington,6676 Tree Lane,16,1,NO,1,1,YES,5330,1230,820,3280,N,Low,1
+CLM_00039,485664,CUST_00039,VEH_3ED1118E,2015-01-21,Multi-vehicle Collision,Rear Collision,Major Damage,Police,NY,Hillsdale,3930 Embaracadero St,4,3,Unknown,2,0,Unknown,62300,12460,6230,43610,N,High,3
+CLM_00040,982871,CUST_00040,VEH_ECB72031,2015-01-08,Single Vehicle Collision,Front Collision,Major Damage,Ambulance,NC,Columbus,3422 Flute St,4,1,Unknown,0,3,NO,60170,10940,10940,38290,Y,High,3
+CLM_00041,206213,CUST_00041,VEH_DE61DE90,2015-01-03,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,WV,Columbus,4862 Lincoln Hwy,19,1,NO,2,2,Unknown,40000,8000,4000,28000,N,Moderate,2
+CLM_00042,616337,CUST_00042,VEH_5AEACFBE,2015-01-01,Single Vehicle Collision,Side Collision,Major Damage,Police,WV,Northbrook,5719 2nd Lane,1,1,Unknown,1,1,Unknown,97080,16180,16180,64720,Y,Severe,4
+CLM_00043,448961,CUST_00043,VEH_7D5F9F89,2015-01-16,Multi-vehicle Collision,Side Collision,Minor Damage,Other,SC,Springfield,3221 Solo Ridge,17,3,YES,1,0,NO,51660,5740,5740,40180,N,Moderate,2
+CLM_00044,790442,CUST_00044,VEH_0ABAAFF7,2015-02-10,Single Vehicle Collision,Rear Collision,Total Loss,Other,NC,Arlington,6660 MLK Drive,23,1,NO,2,2,NO,51120,5680,5680,39760,N,Moderate,2
+CLM_00045,108844,CUST_00045,VEH_4F92C101,2015-02-14,Single Vehicle Collision,Front Collision,Minor Damage,Other,SC,Springfield,1699 Oak Drive,14,1,YES,0,2,Unknown,56400,11280,11280,33840,N,Moderate,2
+CLM_00046,430029,CUST_00046,VEH_DABA9426,2015-02-21,Multi-vehicle Collision,Rear Collision,Total Loss,Other,NY,Arlington,4234 Cherokee Lane,17,3,NO,2,3,Unknown,55120,6890,0,48230,N,Moderate,2
+CLM_00047,529112,CUST_00047,VEH_D786702C,2015-02-18,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,NC,Northbend,7476 4th St,11,3,YES,1,1,Unknown,77110,0,14020,63090,N,High,3
+CLM_00048,939631,CUST_00048,VEH_C7689C09,2015-01-10,Multi-vehicle Collision,Front Collision,Major Damage,Fire,WV,Arlington,8907 Tree Ave,19,3,NO,2,1,NO,62800,6280,6280,50240,Y,High,3
+CLM_00049,866931,CUST_00049,VEH_50CF1ECA,2015-02-26,Vehicle Theft,Unknown,Trivial Damage,Police,NY,Arlington,6619 Flute Ave,5,1,Unknown,2,0,YES,7290,810,810,5670,N,Low,1
+CLM_00050,582011,CUST_00050,VEH_F582D279,2015-01-01,Single Vehicle Collision,Rear Collision,Total Loss,Other,WV,Springfield,6011 Britain St,19,1,NO,0,0,Unknown,76600,15320,7660,53620,N,High,3
+CLM_00051,691189,CUST_00051,VEH_31663403,2015-01-03,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,NY,Riverwood,5104 Francis Drive,19,3,Unknown,0,3,YES,81800,16360,8180,57260,N,Severe,4
+CLM_00052,537546,CUST_00052,VEH_D6AB61CA,2015-01-17,Vehicle Theft,Unknown,Trivial Damage,Unknown,NY,Arlington,2280 4th Ave,4,1,Unknown,1,2,Unknown,7260,1320,660,5280,N,Low,1
+CLM_00053,394975,CUST_00053,VEH_365C8FA7,2015-02-22,Vehicle Theft,Unknown,Minor Damage,Unknown,WV,Northbend,2644 Elm Drive,8,1,Unknown,2,1,YES,4300,430,430,3440,N,Low,1
+CLM_00054,729634,CUST_00054,VEH_A9F36E9E,2015-01-27,Multi-vehicle Collision,Side Collision,Major Damage,Police,NC,Columbus,7466 MLK Ridge,7,3,YES,1,0,Unknown,70510,12820,12820,44870,N,High,3
+CLM_00055,282195,CUST_00055,VEH_188FF108,2015-02-27,Parked Car,Unknown,Minor Damage,Police,VA,Northbend,5821 2nd St,5,1,NO,0,1,YES,2640,480,480,1680,N,Low,1
+CLM_00056,420810,CUST_00056,VEH_AED569AA,2015-01-06,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,NY,Arlington,6723 Best Drive,3,1,YES,1,2,NO,78900,15780,7890,55230,N,High,3
+CLM_00057,524836,CUST_00057,VEH_37D6C613,2015-02-28,Multi-vehicle Collision,Front Collision,Major Damage,Fire,SC,Columbus,4866 4th Hwy,12,3,Unknown,2,3,Unknown,56430,0,6270,50160,N,Moderate,2
+CLM_00058,307195,CUST_00058,VEH_44B2441D,2015-02-22,Parked Car,Unknown,Minor Damage,Unknown,VA,Riverwood,5418 Britain Ave,19,1,NO,1,3,NO,2400,300,300,1800,N,Low,1
+CLM_00059,623648,CUST_00059,VEH_296D5293,2015-01-07,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,WV,Riverwood,4296 Pine Hwy,22,1,YES,0,1,NO,65790,7310,7310,51170,N,High,3
+CLM_00060,485372,CUST_00060,VEH_EF7151E2,2015-01-06,Multi-vehicle Collision,Side Collision,Minor Damage,Police,VA,Hillsdale,2299 1st St,12,3,NO,1,1,NO,62920,11440,5720,45760,N,High,3
+CLM_00061,598554,CUST_00061,VEH_8E46E0C6,2015-01-10,Multi-vehicle Collision,Rear Collision,Major Damage,Police,NY,Springfield,6618 Cherokee Drive,15,3,YES,2,1,Unknown,69480,15440,0,54040,Y,High,3
+CLM_00062,303987,CUST_00062,VEH_44D377B1,2015-02-11,Multi-vehicle Collision,Side Collision,Total Loss,Other,OH,Springfield,7459 Flute St,23,3,NO,0,3,NO,44280,7380,3690,33210,N,Moderate,2
+CLM_00063,343161,CUST_00063,VEH_EFD2FC7A,2015-01-12,Single Vehicle Collision,Side Collision,Minor Damage,Other,WV,Hillsdale,3567 4th Drive,12,1,NO,0,3,YES,56300,5630,11260,39410,N,Moderate,2
+CLM_00064,519312,CUST_00064,VEH_07A977BB,2015-02-06,Multi-vehicle Collision,Front Collision,Major Damage,Fire,WV,Northbend,2457 Washington Ave,20,3,YES,2,2,YES,68520,11420,5710,51390,Y,High,3
+CLM_00065,132902,CUST_00065,VEH_6A67C95B,2015-01-20,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,VA,Riverwood,1269 Flute Drive,16,3,NO,0,0,NO,59130,6570,6570,45990,Y,Moderate,2
+CLM_00066,332867,CUST_00066,VEH_66C49ECC,2015-02-22,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,NY,Arlington,1218 Sky Hwy,6,3,YES,2,2,NO,82320,13720,6860,61740,Y,Severe,4
+CLM_00067,356590,CUST_00067,VEH_6870D212,2015-01-30,Single Vehicle Collision,Side Collision,Minor Damage,Fire,SC,Springfield,9169 Pine Ridge,12,1,YES,0,1,NO,89700,13800,13800,62100,Y,Severe,4
+CLM_00068,346002,CUST_00068,VEH_A57322DC,2015-02-02,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,WV,Hillsdale,8538 Texas Lane,17,3,NO,1,1,NO,33930,0,3770,30160,N,Low,1
+CLM_00069,500533,CUST_00069,VEH_0F359545,2015-01-10,Single Vehicle Collision,Front Collision,Major Damage,Ambulance,WV,Northbrook,5783 Oak Ave,8,1,NO,0,3,NO,68530,12460,6230,49840,N,High,3
+CLM_00070,348209,CUST_00070,VEH_FC3269FD,2015-02-27,Parked Car,Unknown,Minor Damage,Unknown,NC,Riverwood,7721 Washington Ridge,13,1,NO,0,1,Unknown,4300,860,860,2580,N,Low,1
+CLM_00071,486676,CUST_00071,VEH_C7689C09,2015-02-20,Multi-vehicle Collision,Side Collision,Major Damage,Other,SC,Hillsdale,8006 Maple Hwy,12,2,Unknown,2,3,Unknown,68310,12420,6210,49680,Y,High,3
+CLM_00072,260845,CUST_00072,VEH_99D381DA,2015-02-08,Single Vehicle Collision,Front Collision,Total Loss,Other,WV,Northbrook,6751 Pine Ridge,7,1,NO,0,2,NO,61290,6810,6810,47670,Y,High,3
+CLM_00073,657045,CUST_00073,VEH_6D8FDF74,2015-02-11,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,NC,Arlington,2324 Texas Ridge,10,1,NO,1,2,NO,30100,3010,0,27090,N,Low,1
+CLM_00074,761189,CUST_00074,VEH_D1217076,2015-02-23,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,SC,Riverwood,7923 Elm Ave,7,3,NO,2,0,YES,57120,9520,4760,42840,N,Moderate,2
+CLM_00075,175177,CUST_00075,VEH_AED07902,2015-03-01,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,VA,Springfield,4755 Best Lane,18,3,YES,1,0,YES,42930,9540,4770,28620,N,Moderate,2
+CLM_00076,116700,CUST_00076,VEH_EF387E5B,2015-01-15,Multi-vehicle Collision,Front Collision,Total Loss,Ambulance,SC,Riverwood,5053 Tree Drive,22,3,NO,2,0,NO,51210,11380,5690,34140,N,Moderate,2
+CLM_00077,166264,CUST_00077,VEH_AB788498,2015-01-14,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,NY,Springfield,2078 3rd Ave,18,3,NO,1,1,YES,89400,14900,7450,67050,N,Severe,4
+CLM_00078,527945,CUST_00078,VEH_DBF418C9,2015-02-17,Multi-vehicle Collision,Front Collision,Total Loss,Police,WV,Northbrook,2804 Best St,22,3,NO,0,2,Unknown,59730,10860,10860,38010,N,Moderate,2
+CLM_00079,627540,CUST_00079,VEH_FC1DB300,2015-01-24,Vehicle Theft,Unknown,Minor Damage,Unknown,SC,Springfield,7877 Sky Lane,15,1,YES,2,2,YES,8060,1240,1240,5580,N,Low,1
+CLM_00080,279422,CUST_00080,VEH_FD526496,2015-01-21,Single Vehicle Collision,Rear Collision,Major Damage,Fire,SC,Northbrook,6530 Weaver Ave,16,1,Unknown,1,2,Unknown,72200,14440,7220,50540,Y,High,3
+CLM_00081,484200,CUST_00081,VEH_E2DA80BE,2015-02-19,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,NC,Arlington,3087 Oak Hwy,6,3,NO,1,2,NO,50800,10160,10160,30480,N,Moderate,2
+CLM_00082,645258,CUST_00082,VEH_006EAB1A,2015-01-03,Vehicle Theft,Unknown,Trivial Damage,Unknown,NC,Northbrook,7098 Lincoln Hwy,10,1,Unknown,2,1,Unknown,6600,660,1320,4620,N,Low,1
+CLM_00083,694662,CUST_00083,VEH_818C0CE0,2015-01-29,Vehicle Theft,Unknown,Minor Damage,Police,NY,Northbrook,5124 Maple St,3,1,YES,2,2,NO,7500,750,1500,5250,N,Low,1
+CLM_00084,960680,CUST_00084,VEH_27E996FF,2015-01-19,Vehicle Theft,Unknown,Trivial Damage,Unknown,VA,Hillsdale,2333 Maple Lane,13,1,NO,0,3,YES,6490,1180,1180,4130,N,Low,1
+CLM_00085,498140,CUST_00085,VEH_7A7BF4AD,2015-01-19,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,NY,Hillsdale,1012 5th Lane,16,2,Unknown,2,3,NO,60940,5540,11080,44320,Y,High,3
+CLM_00086,498875,CUST_00086,VEH_CC19A66A,2015-02-02,Multi-vehicle Collision,Front Collision,Major Damage,Fire,NY,Northbrook,7477 MLK Drive,13,3,YES,0,1,Unknown,58300,5830,11660,40810,N,Moderate,2
+CLM_00087,798177,CUST_00087,VEH_B14D1D9E,2015-01-30,Multi-vehicle Collision,Front Collision,Minor Damage,Other,SC,Columbus,9489 3rd St,9,3,NO,2,1,Unknown,68400,11400,11400,45600,N,High,3
+CLM_00088,614763,CUST_00088,VEH_D6DED157,2015-01-08,Single Vehicle Collision,Side Collision,Total Loss,Fire,VA,Springfield,2087 Apache Ave,2,1,Unknown,2,1,YES,64240,11680,11680,40880,N,High,3
+CLM_00089,679370,CUST_00089,VEH_51BB8572,2015-01-30,Parked Car,Unknown,Trivial Damage,Unknown,WV,Arlington,5540 Sky St,9,1,NO,0,1,YES,4700,940,470,3290,N,Low,1
+CLM_00090,958857,CUST_00090,VEH_B922C47E,2015-01-07,Multi-vehicle Collision,Side Collision,Major Damage,Other,SC,Columbus,7238 2nd St,12,3,YES,2,0,Unknown,45120,0,5640,39480,Y,Moderate,2
+CLM_00091,686816,CUST_00091,VEH_26CC36E3,2015-02-24,Multi-vehicle Collision,Front Collision,Total Loss,Fire,SC,Arlington,8442 Britain Hwy,12,2,YES,1,1,Unknown,66950,10300,10300,46350,N,High,3
+CLM_00092,127754,CUST_00092,VEH_9C2E5047,2015-02-02,Single Vehicle Collision,Side Collision,Major Damage,Police,NY,Columbus,1331 Britain Hwy,14,1,NO,0,3,Unknown,98340,8940,17880,71520,Y,Severe,4
+CLM_00093,918629,CUST_00093,VEH_1F37C6D6,2015-02-28,Parked Car,Unknown,Trivial Damage,Unknown,WV,Springfield,5260 Francis Drive,9,1,NO,0,1,NO,5900,590,590,4720,N,Low,1
+CLM_00094,731450,CUST_00094,VEH_A6B2670B,2015-02-09,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,NC,Riverwood,1135 Solo Lane,3,3,NO,1,1,Unknown,70680,5890,11780,53010,N,High,3
+CLM_00095,307447,CUST_00095,VEH_4AC03651,2015-01-19,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,SC,Northbend,9737 Solo Hwy,21,3,NO,1,0,NO,93720,17040,8520,68160,N,Severe,4
+CLM_00096,992145,CUST_00096,VEH_82F64F2B,2015-02-21,Vehicle Theft,Unknown,Minor Damage,Unknown,OH,Northbrook,3289 Britain Drive,5,1,NO,2,0,YES,6930,1260,630,5040,N,Low,1
+CLM_00097,900628,CUST_00097,VEH_FB1A3926,2015-01-14,Single Vehicle Collision,Side Collision,Major Damage,Fire,VA,Springfield,6550 Andromedia St,11,1,YES,0,3,NO,72930,6630,6630,59670,Y,High,3
+CLM_00098,235220,CUST_00098,VEH_F9F43F91,2015-01-22,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,SC,Hillsdale,1679 2nd Hwy,4,4,YES,1,2,YES,64890,7210,7210,50470,Y,High,3
+CLM_00099,740019,CUST_00099,VEH_103A67B7,2015-02-22,Parked Car,Unknown,Trivial Damage,Unknown,WV,Columbus,3998 Flute St,6,1,Unknown,1,2,YES,5400,900,900,3600,N,Low,1
+CLM_00100,246882,CUST_00100,VEH_60DAB45A,2015-01-26,Vehicle Theft,Unknown,Trivial Damage,Unknown,NC,Northbrook,2430 MLK Ave,10,1,NO,0,0,Unknown,5600,700,700,4200,N,Low,1
+CLM_00101,797613,CUST_00101,VEH_DE48969F,2015-01-24,Single Vehicle Collision,Rear Collision,Minor Damage,Police,SC,Northbend,7717 Britain Hwy,23,1,YES,0,0,Unknown,79300,15860,15860,47580,N,High,3
+CLM_00102,193442,CUST_00102,VEH_FC1DB300,2015-02-19,Single Vehicle Collision,Side Collision,Major Damage,Police,WV,Northbend,7773 Tree Hwy,13,1,YES,1,0,YES,52800,10560,5280,36960,N,Moderate,2
+CLM_00103,389238,CUST_00103,VEH_D1577150,2015-01-29,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,NC,Northbrook,2199 Texas Drive,16,3,Unknown,2,3,NO,28800,0,3600,25200,N,Low,1
+CLM_00104,760179,CUST_00104,VEH_B0EA1AA0,2015-02-15,Parked Car,Unknown,Minor Damage,Police,WV,Northbend,1028 Sky Lane,3,1,NO,1,1,NO,2970,330,330,2310,N,Low,1
+CLM_00105,939905,CUST_00105,VEH_DB4CBFC7,2015-02-12,Multi-vehicle Collision,Side Collision,Total Loss,Police,SC,Northbend,4154 Lincoln Hwy,15,3,NO,0,0,Unknown,93480,15580,7790,70110,N,Severe,4
+CLM_00106,872814,CUST_00106,VEH_836F0346,2015-01-01,Vehicle Theft,Unknown,Minor Damage,Unknown,WV,Columbus,8085 Andromedia St,4,1,YES,1,3,YES,4320,480,480,3360,N,Low,1
+CLM_00107,632627,CUST_00107,VEH_2F6E0702,2015-01-13,Multi-vehicle Collision,Rear Collision,Major Damage,Police,VA,Northbend,4793 4th Ridge,6,3,Unknown,0,2,YES,79800,6650,19950,53200,Y,High,3
+CLM_00108,283414,CUST_00108,VEH_A272C686,2015-03-01,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,WV,Columbus,7428 Sky Hwy,22,2,NO,1,0,Unknown,74200,7420,14840,51940,N,High,3
+CLM_00109,163161,CUST_00109,VEH_C6D7846C,2015-02-02,Single Vehicle Collision,Front Collision,Major Damage,Fire,NY,Northbrook,2306 5th Lane,1,1,Unknown,0,0,Unknown,70590,10860,10860,48870,Y,High,3
+CLM_00110,853360,CUST_00110,VEH_4E64BA26,2015-01-27,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,NY,Springfield,3052 Weaver Ridge,16,3,NO,0,3,YES,60940,5540,11080,44320,Y,High,3
+CLM_00111,776860,CUST_00111,VEH_7D5F9F89,2015-01-12,Single Vehicle Collision,Rear Collision,Minor Damage,Police,SC,Riverwood,5211 Weaver Drive,18,1,Unknown,1,2,YES,74700,7470,14940,52290,N,High,3
+CLM_00112,149367,CUST_00112,VEH_284982A2,2015-01-06,Single Vehicle Collision,Front Collision,Major Damage,Fire,NC,Springfield,7253 MLK St,0,1,YES,0,0,Unknown,70000,14000,7000,49000,Y,High,3
+CLM_00113,395269,CUST_00113,VEH_5AEACFBE,2015-01-30,Multi-vehicle Collision,Rear Collision,Total Loss,Other,WV,Columbus,1454 5th Ridge,12,3,Unknown,2,0,NO,81070,14740,14740,51590,N,Severe,4
+CLM_00114,981123,CUST_00114,VEH_296D5293,2015-03-01,Multi-vehicle Collision,Side Collision,Major Damage,Other,VA,Hillsdale,5622 Best Ridge,13,2,Unknown,1,1,Unknown,57720,14430,9620,33670,N,Moderate,2
+CLM_00115,143626,CUST_00115,VEH_BB0B2C1B,2015-02-24,Vehicle Theft,Unknown,Minor Damage,Unknown,VA,Northbrook,4574 Britain Hwy,9,1,YES,1,1,YES,7080,1180,1180,4720,N,Low,1
+CLM_00116,648397,CUST_00116,VEH_CC0963E4,2015-01-24,Multi-vehicle Collision,Side Collision,Total Loss,Other,NY,Riverwood,4539 Texas St,14,3,NO,0,1,Unknown,47700,4770,9540,33390,Y,Moderate,2
+CLM_00117,154982,CUST_00117,VEH_966C569F,2015-02-26,Single Vehicle Collision,Rear Collision,Minor Damage,Police,SC,Hillsdale,8118 Elm Ridge,16,1,NO,0,3,NO,51260,9320,9320,32620,N,Moderate,2
+CLM_00118,330591,CUST_00118,VEH_2D60709D,2015-01-19,Multi-vehicle Collision,Side Collision,Major Damage,Police,NY,Northbend,3814 Britain Drive,20,3,Unknown,2,2,NO,70400,6400,12800,51200,Y,High,3
+CLM_00119,319232,CUST_00119,VEH_0437DA26,2015-01-17,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,NY,Hillsdale,4614 MLK Ave,4,1,NO,1,3,YES,90000,18000,9000,63000,N,Severe,4
+CLM_00120,531640,CUST_00120,VEH_F366B4C3,2015-02-20,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Arlington,1628 Best Drive,7,3,Unknown,0,1,Unknown,72820,13240,6620,52960,N,High,3
+CLM_00121,368050,CUST_00121,VEH_635EE5C3,2015-02-22,Single Vehicle Collision,Side Collision,Minor Damage,Fire,SC,Hillsdale,8381 Solo Hwy,22,1,NO,2,0,Unknown,69300,13860,13860,41580,N,High,3
+CLM_00122,253791,CUST_00122,VEH_48B63298,2015-01-23,Single Vehicle Collision,Front Collision,Major Damage,Ambulance,NY,Northbrook,2100 MLK St,11,1,NO,2,1,NO,76560,12760,12760,51040,Y,High,3
+CLM_00123,155724,CUST_00123,VEH_B960B980,2015-01-31,Single Vehicle Collision,Front Collision,Major Damage,Ambulance,VA,Columbus,5071 Flute Ridge,7,1,Unknown,0,1,YES,55440,0,6160,49280,Y,Moderate,2
+CLM_00124,824540,CUST_00124,VEH_AF93051E,2015-01-05,Multi-vehicle Collision,Front Collision,Total Loss,Other,NC,Arlington,7551 Britain Lane,0,4,YES,1,0,NO,77130,8570,17140,51420,N,High,3
+CLM_00125,717392,CUST_00125,VEH_8A136C39,2015-02-03,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,WV,Northbend,2275 Best Lane,1,1,YES,1,1,Unknown,42000,7000,7000,28000,N,Moderate,2
+CLM_00126,965768,CUST_00126,VEH_2DB9F90B,2015-02-17,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,NY,Hillsdale,1598 3rd Drive,12,3,NO,2,3,YES,36300,3300,9900,23100,N,Low,1
+CLM_00127,414779,CUST_00127,VEH_6F11E25C,2015-01-09,Single Vehicle Collision,Side Collision,Total Loss,Other,WV,Columbus,7740 MLK St,8,1,NO,0,0,Unknown,40320,5760,5760,28800,N,Moderate,2
+CLM_00128,428230,CUST_00128,VEH_B98762D9,2015-02-08,Parked Car,Unknown,Minor Damage,Police,PA,Northbrook,1240 Tree Lane,9,1,Unknown,2,0,Unknown,3960,330,660,2970,N,Low,1
+CLM_00129,517240,CUST_00129,VEH_AD85200A,2015-02-06,Single Vehicle Collision,Front Collision,Major Damage,Fire,NY,Northbend,8983 Francis Ridge,22,1,YES,0,3,YES,63840,10640,10640,42560,Y,High,3
+CLM_00130,469874,CUST_00130,VEH_73AECA8F,2015-01-14,Multi-vehicle Collision,Front Collision,Major Damage,Fire,SC,Northbend,7756 Solo Drive,0,3,Unknown,1,2,Unknown,44730,4970,4970,34790,Y,Moderate,2
+CLM_00131,718428,CUST_00131,VEH_1B723F19,2015-01-22,Multi-vehicle Collision,Front Collision,Minor Damage,Other,NY,Arlington,9034 Weaver Ridge,0,3,YES,1,2,NO,84720,14120,14120,56480,N,Severe,4
+CLM_00132,620215,CUST_00132,VEH_A1B550F9,2015-02-23,Multi-vehicle Collision,Front Collision,Major Damage,Other,WV,Columbus,1126 Texas Hwy,3,3,Unknown,2,2,NO,61500,6150,12300,43050,N,High,3
+CLM_00133,618659,CUST_00133,VEH_F9F43F91,2015-02-22,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,NC,Arlington,2808 Elm St,21,3,Unknown,0,1,Unknown,51000,8500,8500,34000,N,Moderate,2
+CLM_00134,649082,CUST_00134,VEH_3853356F,2015-01-24,Single Vehicle Collision,Side Collision,Total Loss,Police,WV,Northbend,5061 Francis Ave,0,1,Unknown,2,1,NO,46800,4680,9360,32760,N,Moderate,2
+CLM_00135,437573,CUST_00135,VEH_E2283693,2015-02-09,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,WV,Northbend,4965 MLK Drive,16,1,Unknown,1,1,Unknown,78120,17360,8680,52080,N,High,3
+CLM_00136,964657,CUST_00136,VEH_037E6AC9,2015-01-19,Single Vehicle Collision,Rear Collision,Major Damage,Police,NY,Springfield,8668 Flute St,14,1,NO,1,2,Unknown,69200,13840,6920,48440,Y,High,3
+CLM_00137,932502,CUST_00137,VEH_930270A2,2015-01-01,Vehicle Theft,Unknown,Minor Damage,Police,VA,Riverwood,2577 Washington Drive,9,1,Unknown,0,0,NO,3690,410,410,2870,N,Low,1
+CLM_00138,434507,CUST_00138,VEH_1727C750,2015-01-07,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,SC,Springfield,7709 Rock Lane,9,3,NO,0,3,Unknown,65500,6550,6550,52400,N,High,3
+CLM_00139,935277,CUST_00139,VEH_E82D9AC2,2015-02-01,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,NC,Springfield,9358 Texas Ridge,21,3,Unknown,1,2,YES,76120,13840,6920,55360,N,High,3
+CLM_00140,756054,CUST_00140,VEH_3829CD75,2015-02-21,Multi-vehicle Collision,Front Collision,Total Loss,Other,VA,Springfield,8080 Oak Lane,19,3,NO,0,2,YES,73560,12260,12260,49040,N,High,3
+CLM_00141,682387,CUST_00141,VEH_CD0E2D28,2015-01-21,Single Vehicle Collision,Rear Collision,Total Loss,Police,NY,Northbend,6408 Weaver Ridge,2,1,YES,0,1,Unknown,52030,9460,4730,37840,N,Moderate,2
+CLM_00142,456604,CUST_00142,VEH_0FCC65EC,2015-01-19,Vehicle Theft,Unknown,Trivial Damage,Unknown,SC,Northbrook,5532 Weaver Ridge,9,1,Unknown,2,3,Unknown,5170,470,940,3760,N,Low,1
+CLM_00143,139872,CUST_00143,VEH_164F9D2E,2015-02-27,Parked Car,Unknown,Minor Damage,Unknown,SC,Northbend,9101 2nd Hwy,5,1,Unknown,2,1,YES,8190,1890,1260,5040,N,Low,1
+CLM_00144,354105,CUST_00144,VEH_4B1E18C7,2015-02-14,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,SC,Springfield,8576 Andromedia St,14,1,Unknown,2,3,Unknown,70800,7080,14160,49560,Y,High,3
+CLM_00145,165485,CUST_00145,VEH_B922C47E,2015-02-01,Multi-vehicle Collision,Rear Collision,Total Loss,Police,WV,Springfield,6315 2nd Lane,20,3,Unknown,0,3,YES,45630,5070,5070,35490,N,Moderate,2
+CLM_00146,515050,CUST_00146,VEH_B7D88EA2,2015-02-02,Single Vehicle Collision,Front Collision,Major Damage,Police,NC,Northbrook,1536 Flute Drive,18,1,YES,2,1,Unknown,99320,7640,15280,76400,Y,Severe,4
+CLM_00147,795686,CUST_00147,VEH_3D9A0E13,2015-02-01,Multi-vehicle Collision,Side Collision,Major Damage,Fire,NC,Northbend,4672 MLK St,13,3,Unknown,2,0,NO,64000,12800,6400,44800,Y,High,3
+CLM_00148,395983,CUST_00148,VEH_D458717D,2015-01-19,Single Vehicle Collision,Front Collision,Minor Damage,Fire,WV,Northbrook,2204 Washington Lane,21,1,Unknown,1,1,Unknown,47300,4730,4730,37840,N,Moderate,2
+CLM_00149,119513,CUST_00149,VEH_0914320C,2015-02-18,Single Vehicle Collision,Rear Collision,Major Damage,Other,SC,Springfield,9484 Pine Drive,14,1,NO,2,3,Unknown,71680,8960,8960,53760,Y,High,3
+CLM_00150,217938,CUST_00150,VEH_62B9F4AF,2015-02-08,Single Vehicle Collision,Side Collision,Major Damage,Other,SC,Springfield,5431 3rd Ridge,1,1,Unknown,1,0,YES,112320,17280,17280,77760,Y,Severe,4
+CLM_00151,203914,CUST_00151,VEH_70ABBB28,2015-01-09,Single Vehicle Collision,Side Collision,Total Loss,Other,NY,Columbus,7121 Britain Drive,17,1,Unknown,1,0,Unknown,82720,7520,15040,60160,N,Severe,4
+CLM_00152,565157,CUST_00152,VEH_17351391,2015-02-27,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,NC,Hillsdale,8586 1st Ridge,4,3,Unknown,2,1,Unknown,48060,10680,5340,32040,N,Moderate,2
+CLM_00153,904191,CUST_00153,VEH_E9F3118F,2015-01-08,Multi-vehicle Collision,Rear Collision,Total Loss,Police,NY,Riverwood,7582 Pine Drive,23,3,YES,1,3,YES,63570,9780,9780,44010,Y,High,3
+CLM_00154,419510,CUST_00154,VEH_EF95EDB7,2015-01-08,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,WV,Columbus,1388 Embaracadero Hwy,13,3,NO,2,3,Unknown,63240,10540,10540,42160,N,High,3
+CLM_00155,575000,CUST_00155,VEH_19EA3C8D,2015-02-24,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,NC,Northbrook,5621 4th Ave,20,3,NO,1,3,Unknown,54240,9040,9040,36160,Y,Moderate,2
+CLM_00156,120485,CUST_00156,VEH_58B21367,2015-02-12,Single Vehicle Collision,Front Collision,Major Damage,Police,NY,Riverwood,8150 Washington Ridge,16,1,YES,2,3,NO,37280,0,0,37280,Y,Low,1
+CLM_00157,781181,CUST_00157,VEH_851FA44D,2015-02-18,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Columbus,4268 2nd Ave,10,3,Unknown,2,1,YES,72100,7210,14420,50470,N,High,3
+CLM_00158,299796,CUST_00158,VEH_03A0A057,2015-02-06,Parked Car,Unknown,Minor Damage,Unknown,WV,Northbend,6375 2nd Lane,8,1,Unknown,2,3,NO,6500,1300,650,4550,N,Low,1
+CLM_00159,589749,CUST_00159,VEH_FDE4D839,2015-02-14,Multi-vehicle Collision,Front Collision,Total Loss,Ambulance,WV,Springfield,3770 Flute Drive,17,3,Unknown,2,0,Unknown,78240,13040,13040,52160,N,High,3
+CLM_00160,854021,CUST_00160,VEH_649159AB,2015-02-05,Vehicle Theft,Unknown,Minor Damage,Police,NY,Columbus,1562 Britain St,9,1,Unknown,2,0,Unknown,6200,1240,620,4340,N,Low,1
+CLM_00161,454086,CUST_00161,VEH_8E0CA097,2015-01-25,Parked Car,Unknown,Minor Damage,Police,VA,Springfield,1681 Cherokee Hwy,0,1,YES,2,3,Unknown,6160,560,1680,3920,N,Low,1
+CLM_00162,139484,CUST_00162,VEH_330154AA,2015-01-16,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,SC,Northbrook,7523 Oak Lane,12,1,Unknown,2,0,Unknown,76050,11700,11700,52650,N,High,3
+CLM_00163,678849,CUST_00163,VEH_BE536E45,2015-01-28,Multi-vehicle Collision,Side Collision,Total Loss,Ambulance,NY,Hillsdale,1815 Cherokee Drive,20,2,NO,2,1,YES,86060,13240,13240,59580,N,Severe,4
+CLM_00164,346940,CUST_00164,VEH_D26EA102,2015-01-21,Single Vehicle Collision,Front Collision,Major Damage,Fire,SC,Arlington,9316 Pine Ave,3,1,YES,2,0,NO,107900,10790,21580,75530,Y,Severe,4
+CLM_00165,985436,CUST_00165,VEH_150DB84E,2015-01-07,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,PA,Columbus,2733 Texas Drive,18,3,NO,2,0,YES,99990,18180,18180,63630,N,Severe,4
+CLM_00166,237418,CUST_00166,VEH_66F30D7F,2015-02-23,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,WV,Columbus,7684 Francis Ridge,4,3,NO,2,2,YES,61380,11160,5580,44640,N,High,3
+CLM_00167,335780,CUST_00167,VEH_BA5A3443,2015-02-14,Single Vehicle Collision,Rear Collision,Major Damage,Fire,WV,Riverwood,8991 Embaracadero Ave,18,1,Unknown,2,1,YES,71280,12960,12960,45360,Y,High,3
+CLM_00168,491392,CUST_00168,VEH_103A67B7,2015-02-27,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,NY,Northbend,4905 Francis Ave,18,3,NO,0,0,NO,64000,12800,6400,44800,N,High,3
+CLM_00169,140880,CUST_00169,VEH_B4299E31,2015-02-21,Parked Car,Unknown,Trivial Damage,Police,SC,Hillsdale,7783 Lincoln Hwy,7,1,Unknown,0,1,NO,5940,660,660,4620,N,Low,1
+CLM_00170,962591,CUST_00170,VEH_1CD27965,2015-01-05,Parked Car,Unknown,Minor Damage,Unknown,NY,Hillsdale,8749 Tree St,18,1,NO,1,0,NO,6700,670,670,5360,N,Low,1
+CLM_00171,922565,CUST_00171,VEH_851FA44D,2015-01-30,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Arlington,4985 Sky Lane,23,3,YES,0,0,Unknown,51740,11940,7960,31840,N,Moderate,2
+CLM_00172,288580,CUST_00172,VEH_0914320C,2015-02-26,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,PA,Riverwood,7534 MLK Hwy,1,1,Unknown,0,1,YES,53600,6700,6700,40200,Y,Moderate,2
+CLM_00173,154280,CUST_00173,VEH_0AEC7262,2015-01-10,Multi-vehicle Collision,Rear Collision,Total Loss,Other,SC,Arlington,8689 Maple Hwy,15,3,YES,1,0,Unknown,44910,4990,4990,34930,N,Moderate,2
+CLM_00174,425973,CUST_00174,VEH_843609F3,2015-02-23,Multi-vehicle Collision,Front Collision,Major Damage,Fire,PA,Hillsdale,9153 3rd Hwy,2,3,Unknown,0,2,YES,48100,11100,7400,29600,N,Moderate,2
+CLM_00175,477177,CUST_00175,VEH_332A49D8,2015-02-05,Vehicle Theft,Unknown,Trivial Damage,Unknown,WV,Riverwood,5904 1st Drive,3,1,NO,0,1,NO,6100,610,1220,4270,N,Low,1
+CLM_00176,648509,CUST_00176,VEH_1CD27965,2015-01-21,Single Vehicle Collision,Rear Collision,Minor Damage,Other,PA,Hillsdale,4519 Embaracadero St,13,1,Unknown,1,0,YES,79600,15920,15920,47760,N,High,3
+CLM_00177,914815,CUST_00177,VEH_600D9F48,2015-01-07,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,OH,Hillsdale,9706 MLK Lane,1,1,NO,1,1,YES,77040,8560,8560,59920,N,High,3
+CLM_00178,249048,CUST_00178,VEH_34294169,2015-01-11,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,SC,Columbus,6012 Texas Hwy,16,1,YES,0,1,Unknown,62590,11380,11380,39830,N,High,3
+CLM_00179,144323,CUST_00179,VEH_B1DEFA88,2015-02-06,Single Vehicle Collision,Front Collision,Total Loss,Other,WV,Northbend,4098 Weaver Ridge,0,1,YES,0,1,NO,85150,13100,13100,58950,N,Severe,4
+CLM_00180,651861,CUST_00180,VEH_CC1A30D7,2015-01-24,Vehicle Theft,Unknown,Trivial Damage,Unknown,NY,Hillsdale,6193 1st Hwy,1,1,Unknown,2,1,NO,4950,450,900,3600,N,Low,1
+CLM_00181,125324,CUST_00181,VEH_1ADF8209,2015-02-18,Multi-vehicle Collision,Side Collision,Major Damage,Fire,VA,Riverwood,4053 Sky Lane,17,3,Unknown,2,0,YES,51100,10220,5110,35770,N,Moderate,2
+CLM_00182,398102,CUST_00182,VEH_D26EA102,2015-01-12,Single Vehicle Collision,Side Collision,Minor Damage,Police,SC,Springfield,8964 Francis St,13,1,YES,2,3,Unknown,100800,16800,16800,67200,N,Severe,4
+CLM_00183,514065,CUST_00183,VEH_976C7314,2015-01-17,Single Vehicle Collision,Side Collision,Total Loss,Police,VA,Springfield,9748 Sky Drive,12,1,YES,2,3,NO,90970,16540,16540,57890,N,Severe,4
+CLM_00184,391652,CUST_00184,VEH_8DCE69F9,2015-01-12,Single Vehicle Collision,Rear Collision,Minor Damage,Police,SC,Northbend,2293 Washington Ave,11,1,Unknown,1,1,YES,81840,14880,7440,59520,Y,Severe,4
+CLM_00185,922167,CUST_00185,VEH_311FD1FB,2015-01-06,Single Vehicle Collision,Front Collision,Major Damage,Ambulance,NY,Northbend,3656 Solo Ave,18,1,Unknown,0,2,NO,54900,5490,5490,43920,N,Moderate,2
+CLM_00186,442795,CUST_00186,VEH_83762FD4,2015-02-25,Single Vehicle Collision,Front Collision,Total Loss,Fire,NY,Northbend,8579 Apache Drive,17,1,YES,2,3,NO,88660,8060,16120,64480,Y,Severe,4
+CLM_00187,226330,CUST_00187,VEH_1C7EA504,2015-02-16,Multi-vehicle Collision,Front Collision,Total Loss,Ambulance,NC,Riverwood,2003 Maple Hwy,22,3,Unknown,1,1,NO,18000,2250,2250,13500,N,Low,1
+CLM_00188,134430,CUST_00188,VEH_07D07CBA,2015-02-25,Vehicle Theft,Unknown,Minor Damage,Police,NY,Northbrook,5445 Tree Hwy,9,1,YES,1,3,YES,5500,1100,550,3850,N,Low,1
+CLM_00189,524230,CUST_00189,VEH_B643C333,2015-02-21,Multi-vehicle Collision,Rear Collision,Major Damage,Other,WV,Hillsdale,9730 2nd Hwy,11,3,Unknown,1,0,Unknown,73920,13440,6720,53760,Y,High,3
+CLM_00190,438817,CUST_00190,VEH_1375EE0C,2015-02-16,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,VA,Columbus,7819 Oak St,11,1,NO,0,2,YES,101860,18520,18520,64820,N,Severe,4
+CLM_00191,293794,CUST_00191,VEH_A19A4A0B,2015-02-09,Parked Car,Unknown,Minor Damage,Unknown,SC,Riverwood,1845 Best St,8,1,YES,0,1,YES,5390,980,980,3430,N,Low,1
+CLM_00192,868283,CUST_00192,VEH_56D1A647,2015-02-13,Single Vehicle Collision,Side Collision,Minor Damage,Police,SC,Springfield,2500 Tree St,18,1,Unknown,1,2,Unknown,50490,5610,5610,39270,N,Moderate,2
+CLM_00193,828890,CUST_00193,VEH_AE0BB099,2015-01-11,Single Vehicle Collision,Front Collision,Total Loss,Police,SC,Arlington,6955 Pine Drive,13,1,NO,0,3,NO,55500,5550,11100,38850,N,Moderate,2
+CLM_00194,882920,CUST_00194,VEH_523A4778,2015-01-02,Vehicle Theft,Unknown,Minor Damage,Police,VA,Hillsdale,6165 Rock Ridge,8,1,YES,1,1,YES,7040,1280,640,5120,N,Low,1
+CLM_00195,918777,CUST_00195,VEH_CCCE4BF9,2015-02-12,Multi-vehicle Collision,Rear Collision,Total Loss,Other,VA,Northbrook,3653 Elm Drive,9,3,Unknown,0,1,YES,40160,5020,0,35140,N,Moderate,2
+CLM_00196,212580,CUST_00196,VEH_B7439781,2015-02-05,Multi-vehicle Collision,Side Collision,Total Loss,Fire,NC,Columbus,5812 3rd Hwy,17,2,YES,2,3,NO,55680,6960,6960,41760,N,Moderate,2
+CLM_00197,602410,CUST_00197,VEH_5D6B67F6,2015-01-24,Vehicle Theft,Unknown,Trivial Damage,Police,WV,Springfield,4939 Best St,3,1,Unknown,1,1,NO,5300,530,530,4240,Y,Low,1
+CLM_00198,976971,CUST_00198,VEH_281B8E3E,2015-01-12,Parked Car,Unknown,Trivial Damage,Unknown,WV,Arlington,4964 Elm Lane,6,1,YES,0,3,Unknown,5200,650,650,3900,N,Low,1
+CLM_00199,630226,CUST_00199,VEH_D786702C,2015-01-16,Single Vehicle Collision,Front Collision,Major Damage,Ambulance,NY,Riverwood,9588 Solo St,17,1,YES,2,1,NO,59400,5940,11880,41580,N,Moderate,2
+CLM_00200,171254,CUST_00200,VEH_580A3A75,2015-01-13,Vehicle Theft,Unknown,Minor Damage,Police,SC,Arlington,8718 Apache Lane,7,1,Unknown,1,1,Unknown,2520,280,280,1960,N,Low,1
+CLM_00201,247116,CUST_00201,VEH_62B9F4AF,2015-02-02,Vehicle Theft,Unknown,Trivial Damage,Police,NY,Hillsdale,3590 Best Hwy,9,1,NO,2,1,YES,5760,960,960,3840,N,Low,1
+CLM_00202,505969,CUST_00202,VEH_A3F9E7D4,2015-02-28,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,WV,Hillsdale,6149 Best Ridge,3,1,Unknown,2,0,YES,76700,7670,7670,61360,N,High,3
+CLM_00203,653864,CUST_00203,VEH_BEC269E6,2015-01-18,Parked Car,Unknown,Trivial Damage,Police,NY,Springfield,4116 Embaracadero Lane,6,1,NO,0,2,NO,5920,740,740,4440,N,Low,1
+CLM_00204,586367,CUST_00204,VEH_46B4D00B,2015-02-15,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,SC,Riverwood,3486 Flute Ave,7,3,YES,0,3,Unknown,64350,7150,7150,50050,N,High,3
+CLM_00205,896890,CUST_00205,VEH_26CC36E3,2015-01-31,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,WV,Northbend,5994 5th Ave,21,3,NO,1,2,Unknown,19080,4240,2120,12720,N,Low,1
+CLM_00206,650026,CUST_00206,VEH_EFD2FC7A,2015-02-10,Single Vehicle Collision,Rear Collision,Minor Damage,Police,SC,Springfield,9138 3rd St,14,1,NO,2,1,NO,54400,5440,5440,43520,N,Moderate,2
+CLM_00207,547744,CUST_00207,VEH_E4A9D90C,2015-02-26,Single Vehicle Collision,Rear Collision,Total Loss,Fire,SC,Columbus,3743 Andromedia Ridge,0,1,Unknown,1,0,NO,59800,5980,5980,47840,Y,Moderate,2
+CLM_00208,598124,CUST_00208,VEH_DBF418C9,2015-02-25,Multi-vehicle Collision,Side Collision,Major Damage,Police,VA,Springfield,7644 Tree Ridge,14,3,Unknown,0,3,YES,72000,7200,7200,57600,N,High,3
+CLM_00209,436126,CUST_00209,VEH_116803E7,2015-01-08,Multi-vehicle Collision,Side Collision,Total Loss,Police,SC,Riverwood,3167 2nd St,13,4,NO,2,3,NO,65070,7230,14460,43380,N,High,3
+CLM_00210,739447,CUST_00210,VEH_966C569F,2015-01-14,Parked Car,Unknown,Trivial Damage,Police,WV,Columbus,3327 Lincoln Drive,8,1,NO,0,1,NO,8800,1760,880,6160,N,Low,1
+CLM_00211,427484,CUST_00211,VEH_D08CED69,2015-02-03,Vehicle Theft,Unknown,Minor Damage,Police,NC,Hillsdale,8621 Best Ridge,7,1,NO,2,0,NO,6120,1020,1020,4080,N,Low,1
+CLM_00212,218684,CUST_00212,VEH_6044A81C,2015-01-05,Vehicle Theft,Unknown,Trivial Damage,Unknown,OH,Columbus,3878 Tree Lane,9,1,Unknown,1,2,Unknown,7080,1180,590,5310,N,Low,1
+CLM_00213,565564,CUST_00213,VEH_FA93C201,2015-01-24,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,NY,Riverwood,9760 Solo Lane,12,3,YES,2,3,YES,34320,8580,4290,21450,N,Low,1
+CLM_00214,743163,CUST_00214,VEH_5E85EBCB,2015-01-26,Multi-vehicle Collision,Side Collision,Major Damage,Other,SC,Springfield,9138 1st St,6,3,Unknown,1,0,Unknown,53460,9720,9720,34020,Y,Moderate,2
+CLM_00215,604614,CUST_00215,VEH_B511BF2C,2015-01-21,Single Vehicle Collision,Side Collision,Total Loss,Other,NC,Columbus,3414 Elm Ave,11,1,YES,1,3,Unknown,81360,6780,13560,61020,Y,Severe,4
+CLM_00216,509928,CUST_00216,VEH_1ADF8209,2015-02-06,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,NC,Springfield,3172 Tree Ridge,5,3,Unknown,1,2,YES,81070,7370,14740,58960,Y,Severe,4
+CLM_00217,593390,CUST_00217,VEH_489C7112,2015-01-07,Single Vehicle Collision,Front Collision,Minor Damage,Fire,NY,Columbus,6104 Oak Ave,14,1,NO,2,2,NO,63120,5260,10520,47340,N,High,3
+CLM_00218,970607,CUST_00218,VEH_C82B8C77,2015-02-10,Vehicle Theft,Unknown,Trivial Damage,Unknown,NC,Springfield,9742 5th Ridge,17,1,Unknown,2,1,NO,7200,1440,720,5040,N,Low,1
+CLM_00219,174701,CUST_00219,VEH_EE4BFE69,2015-02-23,Single Vehicle Collision,Rear Collision,Total Loss,Other,WV,Hillsdale,8782 3rd St,0,1,Unknown,2,3,Unknown,70290,12780,6390,51120,Y,High,3
+CLM_00220,529398,CUST_00220,VEH_85CC9EDA,2015-01-09,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,SC,Northbrook,9798 Sky Ridge,21,3,NO,1,0,NO,60190,9260,9260,41670,N,High,3
+CLM_00221,940942,CUST_00221,VEH_60CCC4EA,2015-02-22,Single Vehicle Collision,Front Collision,Major Damage,Other,NY,Hillsdale,5483 Francis Drive,18,1,YES,1,2,YES,61380,11160,5580,44640,Y,High,3
+CLM_00222,442677,CUST_00222,VEH_B8467DF4,2015-02-21,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,NY,Springfield,2005 Texas Hwy,17,1,NO,2,2,NO,28100,2810,5620,19670,N,Low,1
+CLM_00223,365364,CUST_00223,VEH_AED569AA,2015-02-04,Single Vehicle Collision,Side Collision,Total Loss,Fire,NY,Hillsdale,6634 Texas Ridge,19,1,YES,0,0,NO,49060,8920,8920,31220,N,Moderate,2
+CLM_00224,114839,CUST_00224,VEH_2C582381,2015-01-07,Multi-vehicle Collision,Side Collision,Total Loss,Fire,NY,Columbus,8655 Cherokee Lane,17,3,Unknown,1,1,NO,57060,6340,6340,44380,N,Moderate,2
+CLM_00225,872734,CUST_00225,VEH_785DFFC5,2015-01-17,Multi-vehicle Collision,Side Collision,Major Damage,Fire,VA,Arlington,4955 Lincoln Ridge,23,3,Unknown,0,3,YES,77880,12980,12980,51920,N,High,3
+CLM_00226,267885,CUST_00226,VEH_B8F8EE6E,2015-01-28,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,NY,Springfield,7705 Best Ridge,4,1,YES,0,1,YES,73500,7350,14700,51450,N,High,3
+CLM_00227,740505,CUST_00227,VEH_1623C3CF,2015-02-22,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,NY,Riverwood,5838 Pine Lane,2,2,YES,2,0,Unknown,88920,6840,13680,68400,N,Severe,4
+CLM_00228,629663,CUST_00228,VEH_589E3499,2015-02-16,Single Vehicle Collision,Front Collision,Major Damage,Other,NY,Arlington,7331 Sky Hwy,2,1,Unknown,0,2,NO,47630,12990,4330,30310,Y,Moderate,2
+CLM_00229,839884,CUST_00229,VEH_16D6C8E1,2015-02-17,Multi-vehicle Collision,Front Collision,Total Loss,Fire,WV,Hillsdale,5640 Embaracadero Lane,10,3,YES,1,3,NO,59040,6560,6560,45920,N,Moderate,2
+CLM_00230,241562,CUST_00230,VEH_51B7E689,2015-01-09,Single Vehicle Collision,Rear Collision,Minor Damage,Other,SC,Columbus,9610 Cherokee St,2,1,Unknown,0,3,NO,79530,14460,7230,57840,N,High,3
+CLM_00231,405533,CUST_00231,VEH_D2672A91,2015-02-09,Single Vehicle Collision,Side Collision,Total Loss,Other,NY,Columbus,3550 Washington Ave,18,1,NO,0,2,YES,53680,4880,4880,43920,N,Moderate,2
+CLM_00232,667021,CUST_00232,VEH_C4EB2BA2,2015-02-16,Single Vehicle Collision,Side Collision,Minor Damage,Police,SC,Arlington,5277 Texas Lane,18,1,NO,2,3,YES,33550,3050,6100,24400,N,Low,1
+CLM_00233,511621,CUST_00233,VEH_C578891D,2015-02-18,Multi-vehicle Collision,Side Collision,Total Loss,Other,WV,Springfield,3654 Cherokee Ave,7,4,Unknown,2,1,YES,69100,6910,6910,55280,N,High,3
+CLM_00234,476923,CUST_00234,VEH_25FEFCAA,2015-01-11,Multi-vehicle Collision,Rear Collision,Major Damage,Police,OH,Hillsdale,7380 5th Hwy,19,3,Unknown,2,0,NO,79750,14500,14500,50750,N,High,3
+CLM_00235,735822,CUST_00235,VEH_11BE1BCF,2015-02-04,Multi-vehicle Collision,Front Collision,Major Damage,Other,PA,Riverwood,2539 Embaracadero Ridge,10,3,Unknown,0,2,YES,53600,5360,10720,37520,Y,Moderate,2
+CLM_00236,492745,CUST_00236,VEH_D6F0992C,2015-01-22,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,NY,Riverwood,4693 Lincoln Hwy,16,3,NO,1,0,Unknown,76560,12760,6380,57420,N,High,3
+CLM_00237,130930,CUST_00237,VEH_6044A81C,2015-01-10,Single Vehicle Collision,Front Collision,Total Loss,Fire,NY,Arlington,2376 Sky Ridge,17,1,YES,1,1,NO,41130,4570,4570,31990,N,Moderate,2
+CLM_00238,261119,CUST_00238,VEH_EF721CC1,2015-01-10,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,SC,Columbus,1273 Rock Lane,2,3,NO,2,3,NO,78650,14300,7150,57200,Y,High,3
+CLM_00239,280709,CUST_00239,VEH_BD714F6A,2015-02-16,Single Vehicle Collision,Side Collision,Major Damage,Other,NY,Springfield,8281 Lincoln Lane,19,1,Unknown,1,1,Unknown,71060,6460,12920,51680,N,High,3
+CLM_00240,898573,CUST_00240,VEH_088583CA,2015-02-08,Single Vehicle Collision,Front Collision,Minor Damage,Fire,WV,Northbrook,6429 4th Hwy,0,1,YES,1,1,Unknown,38830,3530,3530,31770,N,Low,1
+CLM_00241,547802,CUST_00241,VEH_C1503230,2015-01-26,Single Vehicle Collision,Front Collision,Major Damage,Fire,SC,Riverwood,2201 4th Lane,16,1,Unknown,0,0,YES,53500,5350,5350,42800,N,Moderate,2
+CLM_00242,600845,CUST_00242,VEH_6B104F4E,2015-02-01,Single Vehicle Collision,Front Collision,Major Damage,Other,VA,Columbus,5506 Best St,20,1,YES,2,0,NO,73700,7370,7370,58960,Y,High,3
+CLM_00243,390381,CUST_00243,VEH_790B2E18,2015-02-02,Parked Car,Unknown,Trivial Damage,Unknown,SC,Hillsdale,8404 Embaracadero St,10,1,Unknown,2,1,YES,6300,630,630,5040,N,Low,1
+CLM_00244,629918,CUST_00244,VEH_A1B550F9,2015-02-06,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,NY,Riverwood,2117 Lincoln Hwy,21,3,Unknown,2,2,NO,65400,10900,10900,43600,N,High,3
+CLM_00245,208298,CUST_00245,VEH_8E0CA097,2015-01-01,Vehicle Theft,Unknown,Trivial Damage,Unknown,PA,Springfield,6359 MLK Ridge,3,1,YES,1,2,NO,3200,640,320,2240,N,Low,1
+CLM_00246,513099,CUST_00246,VEH_A1B550F9,2015-01-19,Single Vehicle Collision,Rear Collision,Major Damage,Fire,NY,Arlington,9751 Sky Ridge,7,1,YES,0,3,YES,75400,7540,15080,52780,Y,High,3
+CLM_00247,184938,CUST_00247,VEH_A47B0AC8,2015-01-17,Single Vehicle Collision,Side Collision,Minor Damage,Fire,NY,Northbend,9020 Elm Ave,19,1,YES,0,2,YES,58140,6460,6460,45220,N,Moderate,2
+CLM_00248,187775,CUST_00248,VEH_07D07CBA,2015-02-01,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,SC,Columbus,1830 Sky St,15,3,Unknown,0,1,Unknown,98670,15180,15180,68310,Y,Severe,4
+CLM_00249,326322,CUST_00249,VEH_6BD5C9E3,2015-01-02,Parked Car,Unknown,Minor Damage,Unknown,SC,Hillsdale,6067 Weaver Ridge,7,1,Unknown,0,3,NO,5900,1180,590,4130,N,Low,1
+CLM_00250,146138,CUST_00250,VEH_E6DF3A9B,2015-02-20,Single Vehicle Collision,Rear Collision,Major Damage,Fire,NC,Arlington,1840 Embaracadero Ave,19,1,Unknown,1,3,YES,64100,6410,6410,51280,N,High,3
+CLM_00251,336047,CUST_00251,VEH_905B635A,2015-02-05,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,SC,Springfield,4058 Tree Drive,13,2,YES,0,1,Unknown,55440,5040,10080,40320,Y,Moderate,2
+CLM_00252,532330,CUST_00252,VEH_1497ABE3,2015-02-27,Multi-vehicle Collision,Side Collision,Major Damage,Police,SC,Northbend,4983 MLK Ridge,2,3,NO,1,2,NO,80850,7350,14700,58800,Y,Severe,4
+CLM_00253,118137,CUST_00253,VEH_176B2529,2015-01-27,Vehicle Theft,Unknown,Trivial Damage,Police,WV,Springfield,9744 Texas Drive,5,1,YES,1,1,NO,7480,680,680,6120,N,Low,1
+CLM_00254,212674,CUST_00254,VEH_B9B9640A,2015-01-26,Single Vehicle Collision,Side Collision,Major Damage,Fire,OH,Riverwood,8821 Elm St,21,1,Unknown,2,3,NO,53640,5960,5960,41720,Y,Moderate,2
+CLM_00255,935596,CUST_00255,VEH_B1D95D19,2015-01-13,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,SC,Northbrook,2886 Tree Ridge,21,3,NO,2,2,NO,63250,5750,11500,46000,Y,High,3
+CLM_00256,737593,CUST_00256,VEH_0DA16D5D,2015-01-14,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,NY,Hillsdale,5236 Weaver Drive,7,3,NO,0,1,Unknown,59040,9840,9840,39360,N,Moderate,2
+CLM_00257,812025,CUST_00257,VEH_6702D56E,2015-02-22,Multi-vehicle Collision,Side Collision,Total Loss,Other,SC,Arlington,5862 Apache Ridge,16,3,YES,1,0,YES,50500,10100,5050,35350,N,Moderate,2
+CLM_00258,168151,CUST_00258,VEH_AB7CB16C,2015-01-17,Single Vehicle Collision,Side Collision,Major Damage,Police,SC,Columbus,7859 4th Ridge,13,1,YES,0,1,NO,57690,6410,12820,38460,Y,Moderate,2
+CLM_00259,594739,CUST_00259,VEH_FA2A5B98,2015-02-02,Vehicle Theft,Unknown,Trivial Damage,Police,NY,Springfield,6259 Weaver St,2,1,YES,1,3,YES,5940,660,660,4620,N,Low,1
+CLM_00260,843227,CUST_00260,VEH_1A8EE344,2015-01-07,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,SC,Northbend,9980 Lincoln Ave,19,3,Unknown,0,2,YES,47790,5310,5310,37170,Y,Moderate,2
+CLM_00261,283925,CUST_00261,VEH_289CFAC2,2015-02-02,Parked Car,Unknown,Trivial Damage,Unknown,SC,Riverwood,7828 Cherokee Ave,17,1,Unknown,0,1,NO,3850,350,350,3150,N,Low,1
+CLM_00262,475588,CUST_00262,VEH_D1577150,2015-02-07,Single Vehicle Collision,Front Collision,Major Damage,Police,NC,Arlington,5812 Oak St,3,1,Unknown,2,0,Unknown,59000,5900,5900,47200,Y,Moderate,2
+CLM_00263,751905,CUST_00263,VEH_5BB668C9,2015-01-18,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,NY,Arlington,2318 Washington Hwy,17,3,NO,0,1,Unknown,70600,7060,14120,49420,Y,High,3
+CLM_00264,226725,CUST_00264,VEH_ABBD1BA9,2015-01-10,Multi-vehicle Collision,Side Collision,Minor Damage,Police,SC,Hillsdale,8809 Flute St,5,3,Unknown,1,1,Unknown,61490,5590,11180,44720,N,High,3
+CLM_00265,942504,CUST_00265,VEH_C7E61D1B,2015-01-30,Single Vehicle Collision,Side Collision,Minor Damage,Police,SC,Northbend,3184 Oak Ave,9,1,NO,1,0,YES,57640,5240,10480,41920,N,Moderate,2
+CLM_00266,395572,CUST_00266,VEH_F9F60BF2,2015-01-25,Vehicle Theft,Unknown,Trivial Damage,Police,NC,Hillsdale,6493 Lincoln Lane,9,1,NO,1,0,NO,6890,1060,1060,4770,N,Low,1
+CLM_00267,889883,CUST_00267,VEH_5E339718,2015-01-29,Multi-vehicle Collision,Side Collision,Major Damage,Fire,PA,Columbus,7162 Maple Ave,9,3,Unknown,2,2,Unknown,53280,11840,5920,35520,Y,Moderate,2
+CLM_00268,818167,CUST_00268,VEH_619ED799,2015-02-24,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,SC,Springfield,5455 Tree Ridge,22,3,NO,0,0,Unknown,78300,15660,7830,54810,N,High,3
+CLM_00269,277767,CUST_00269,VEH_8A84B4DB,2015-01-04,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,PA,Springfield,5778 Pine Ridge,15,3,YES,0,3,NO,41490,4610,4610,32270,N,Moderate,2
+CLM_00270,842618,CUST_00270,VEH_2429CFF2,2015-02-25,Multi-vehicle Collision,Front Collision,Total Loss,Fire,SC,Hillsdale,3797 Solo Lane,14,3,YES,2,3,YES,68970,12540,6270,50160,N,High,3
+CLM_00271,577810,CUST_00271,VEH_32DD3B38,2015-01-27,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,VA,Arlington,9373 Pine Hwy,6,3,Unknown,2,0,YES,85300,17060,8530,59710,N,Severe,4
+CLM_00272,873114,CUST_00272,VEH_C31958DF,2015-02-19,Parked Car,Unknown,Minor Damage,Unknown,NY,Hillsdale,1365 Francis Ave,6,1,NO,0,0,NO,3080,560,280,2240,N,Low,1
+CLM_00273,994538,CUST_00273,VEH_2DD1A3C6,2015-01-31,Multi-vehicle Collision,Front Collision,Major Damage,Police,WV,Arlington,9239 Washington Ridge,22,4,YES,2,0,Unknown,71760,11040,11040,49680,Y,High,3
+CLM_00274,727792,CUST_00274,VEH_9814570B,2015-01-18,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,NY,Arlington,3416 Washington Drive,14,3,Unknown,1,0,NO,59700,11940,11940,35820,N,Moderate,2
+CLM_00275,522506,CUST_00275,VEH_9B2E24AE,2015-01-10,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,NY,Columbus,1923 2nd Hwy,16,3,NO,0,2,Unknown,64920,10820,10820,43280,N,High,3
+CLM_00276,367595,CUST_00276,VEH_8D0A8A45,2015-01-28,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,SC,Riverwood,6451 1st Hwy,10,3,Unknown,0,1,NO,37530,4170,4170,29190,N,Low,1
+CLM_00277,586104,CUST_00277,VEH_243C1070,2015-02-16,Multi-vehicle Collision,Side Collision,Total Loss,Ambulance,WV,Columbus,1267 Francis Hwy,9,3,YES,1,2,NO,64080,7120,7120,49840,N,High,3
+CLM_00278,424862,CUST_00278,VEH_27DD997D,2015-02-08,Single Vehicle Collision,Rear Collision,Minor Damage,Other,PA,Northbrook,4158 Washington Lane,4,1,NO,1,0,Unknown,60390,10980,5490,43920,Y,High,3
+CLM_00279,512813,CUST_00279,VEH_ECB72031,2015-01-20,Multi-vehicle Collision,Side Collision,Major Damage,Police,WV,Northbend,3796 Cherokee Drive,6,3,Unknown,0,1,YES,64350,5850,11700,46800,Y,High,3
+CLM_00280,356768,CUST_00280,VEH_CA9442D5,2015-02-06,Multi-vehicle Collision,Side Collision,Minor Damage,Police,SC,Northbend,7434 Oak Hwy,15,3,YES,2,1,YES,70900,14180,7090,49630,N,High,3
+CLM_00281,330506,CUST_00281,VEH_BF3ED403,2015-01-24,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,PA,Columbus,5178 Weaver Hwy,12,3,NO,1,3,Unknown,46560,7760,7760,31040,N,Moderate,2
+CLM_00282,779075,CUST_00282,VEH_D302EC16,2015-01-14,Vehicle Theft,Unknown,Trivial Damage,Police,NY,Arlington,8477 Francis Hwy,3,1,NO,2,1,Unknown,4730,860,860,3010,Y,Low,1
+CLM_00283,799501,CUST_00283,VEH_92B6616F,2015-02-18,Vehicle Theft,Unknown,Minor Damage,Police,SC,Northbrook,7693 Britain Lane,14,1,YES,0,0,YES,6820,1240,1240,4340,N,Low,1
+CLM_00284,987905,CUST_00284,VEH_9B08213B,2015-01-10,Single Vehicle Collision,Rear Collision,Major Damage,Police,WV,Riverwood,3658 Rock Drive,10,1,Unknown,0,2,Unknown,59900,11980,5990,41930,Y,Moderate,2
+CLM_00285,967756,CUST_00285,VEH_B4169C5E,2015-02-13,Multi-vehicle Collision,Side Collision,Major Damage,Police,WV,Riverwood,2617 Andromedia Drive,17,3,Unknown,1,3,YES,79560,13260,13260,53040,N,High,3
+CLM_00286,830414,CUST_00286,VEH_785DFFC5,2015-02-17,Single Vehicle Collision,Front Collision,Total Loss,Other,VA,Northbrook,9279 Oak Hwy,8,1,YES,0,1,Unknown,70290,12780,6390,51120,N,High,3
+CLM_00287,127313,CUST_00287,VEH_A9F36E9E,2015-01-07,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,SC,Hillsdale,3439 Andromedia Hwy,14,3,YES,2,0,NO,63910,5810,11620,46480,N,High,3
+CLM_00288,786957,CUST_00288,VEH_F6CCA990,2015-01-29,Vehicle Theft,Unknown,Trivial Damage,Unknown,SC,Riverwood,5901 Elm Drive,6,1,Unknown,1,0,NO,6400,640,640,5120,N,Low,1
+CLM_00289,332892,CUST_00289,VEH_2DB9F90B,2015-02-13,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,SC,Northbrook,3982 Washington Hwy,6,1,YES,1,2,YES,66780,7420,7420,51940,Y,High,3
+CLM_00290,448642,CUST_00290,VEH_E2D9B088,2015-02-01,Parked Car,Unknown,Minor Damage,Police,VA,Northbrook,3376 5th Drive,8,1,NO,0,2,Unknown,8760,1460,1460,5840,N,Low,1
+CLM_00291,526039,CUST_00291,VEH_2E4C1E74,2015-01-29,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,NC,Arlington,3936 Tree Drive,13,1,YES,0,1,Unknown,94160,8560,17120,68480,N,Severe,4
+CLM_00292,444422,CUST_00292,VEH_1727C750,2015-02-06,Multi-vehicle Collision,Front Collision,Total Loss,Ambulance,OH,Springfield,6605 Tree Ave,0,3,Unknown,0,2,NO,51570,5730,11460,34380,N,Moderate,2
+CLM_00293,689500,CUST_00293,VEH_2A1B50DD,2015-01-28,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,NC,Northbend,3102 Apache St,14,3,Unknown,1,0,NO,52700,10540,10540,31620,Y,Moderate,2
+CLM_00294,806081,CUST_00294,VEH_D16B35D9,2015-01-21,Single Vehicle Collision,Side Collision,Minor Damage,Fire,NY,Columbus,7756 Pine Hwy,13,1,YES,2,2,Unknown,101010,15540,15540,69930,N,Severe,4
+CLM_00295,384618,CUST_00295,VEH_FBD82448,2015-01-16,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NC,Columbus,7142 5th Lane,16,4,Unknown,1,2,YES,53400,5340,5340,42720,Y,Moderate,2
+CLM_00296,756459,CUST_00296,VEH_620B2A02,2015-02-17,Single Vehicle Collision,Side Collision,Total Loss,Fire,SC,Northbrook,2914 Oak Drive,13,1,Unknown,1,2,NO,72120,12020,12020,48080,N,High,3
+CLM_00297,655787,CUST_00297,VEH_DC6CC044,2015-02-01,Multi-vehicle Collision,Front Collision,Minor Damage,Police,PA,Hillsdale,6522 Apache Drive,15,3,YES,2,2,YES,77100,7710,15420,53970,N,High,3
+CLM_00298,419954,CUST_00298,VEH_5A170D0F,2015-02-25,Parked Car,Unknown,Trivial Damage,Police,SC,Northbend,5279 Pine Ridge,3,1,Unknown,2,3,Unknown,3300,600,0,2700,N,Low,1
+CLM_00299,275092,CUST_00299,VEH_746FFAF2,2015-02-26,Parked Car,Unknown,Minor Damage,Unknown,WV,Northbend,8078 Britain Hwy,7,1,YES,1,0,Unknown,5940,1080,540,4320,N,Low,1
+CLM_00300,515698,CUST_00300,VEH_7372BB42,2015-02-06,Multi-vehicle Collision,Rear Collision,Major Damage,Other,PA,Northbend,1133 Apache St,16,2,NO,1,0,Unknown,63720,7080,21240,35400,N,High,3
+CLM_00301,132871,CUST_00301,VEH_489C7112,2015-02-03,Vehicle Theft,Unknown,Trivial Damage,Police,SC,Riverwood,2873 Flute Ave,15,1,NO,1,3,NO,7680,1280,640,5760,N,Low,1
+CLM_00302,714929,CUST_00302,VEH_022A9F55,2015-01-27,Multi-vehicle Collision,Side Collision,Total Loss,Police,NY,Riverwood,8509 Apache St,21,3,YES,1,2,Unknown,93730,14420,21630,57680,N,Severe,4
+CLM_00303,297816,CUST_00303,VEH_5F4EF89A,2015-01-21,Multi-vehicle Collision,Rear Collision,Major Damage,Police,NC,Arlington,8245 4th Hwy,23,3,YES,0,2,Unknown,87300,17460,17460,52380,N,Severe,4
+CLM_00304,426708,CUST_00304,VEH_FD4B0640,2015-01-24,Parked Car,Unknown,Trivial Damage,Police,NY,Columbus,3094 Best Lane,5,1,Unknown,0,2,NO,5670,1260,630,3780,N,Low,1
+CLM_00305,615047,CUST_00305,VEH_F7FF6DDE,2015-01-17,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,NY,Springfield,8188 Tree Ave,15,3,YES,0,0,NO,65800,13160,6580,46060,N,High,3
+CLM_00306,771236,CUST_00306,VEH_4877A6B8,2015-02-23,Single Vehicle Collision,Front Collision,Major Damage,Other,NY,Arlington,5224 5th Lane,14,1,Unknown,2,1,YES,36720,4080,4080,28560,Y,Low,1
+CLM_00307,235869,CUST_00307,VEH_6CEBE286,2015-01-09,Single Vehicle Collision,Side Collision,Major Damage,Fire,SC,Riverwood,2230 1st St,1,1,Unknown,1,1,YES,52800,4800,9600,38400,Y,Moderate,2
+CLM_00308,931625,CUST_00308,VEH_285EFC48,2015-02-15,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,SC,Arlington,6719 Flute St,14,3,NO,1,2,YES,59100,5910,5910,47280,Y,Moderate,2
+CLM_00309,371635,CUST_00309,VEH_088583CA,2015-01-16,Multi-vehicle Collision,Rear Collision,Total Loss,Other,NY,Northbrook,8064 4th Ave,17,3,Unknown,1,1,YES,77440,14080,7040,56320,N,High,3
+CLM_00310,427199,CUST_00310,VEH_6B1861A6,2015-01-14,Multi-vehicle Collision,Side Collision,Total Loss,Fire,NY,Northbend,2469 Francis Lane,20,3,NO,2,2,NO,45700,4570,4570,36560,N,Moderate,2
+CLM_00311,261315,CUST_00311,VEH_FA2A5B98,2015-01-01,Multi-vehicle Collision,Rear Collision,Major Damage,Other,SC,Springfield,4671 5th Ridge,10,3,NO,2,2,YES,80740,7340,14680,58720,Y,Severe,4
+CLM_00312,582973,CUST_00312,VEH_D5A6F90C,2015-02-16,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,SC,Northbrook,6985 Maple Lane,3,3,Unknown,0,3,Unknown,31350,2850,5700,22800,Y,Low,1
+CLM_00313,278091,CUST_00313,VEH_66F30D7F,2015-01-04,Single Vehicle Collision,Side Collision,Total Loss,Other,SC,Hillsdale,7791 Britain Ridge,0,1,Unknown,0,0,Unknown,35000,3500,7000,24500,N,Low,1
+CLM_00314,153154,CUST_00314,VEH_B690AE4A,2015-01-12,Multi-vehicle Collision,Side Collision,Total Loss,Police,WV,Hillsdale,6355 4th Hwy,10,3,Unknown,2,2,NO,68000,13600,6800,47600,N,High,3
+CLM_00315,515217,CUST_00315,VEH_D7B1C9C8,2015-01-08,Multi-vehicle Collision,Side Collision,Minor Damage,Other,SC,Northbend,3495 Britain Drive,13,3,YES,2,0,Unknown,84500,13000,13000,58500,N,Severe,4
+CLM_00316,860497,CUST_00316,VEH_58C672FE,2015-01-22,Single Vehicle Collision,Rear Collision,Minor Damage,Police,WV,Northbend,2980 Sky Ridge,14,1,NO,2,1,Unknown,75500,7550,15100,52850,N,High,3
+CLM_00317,351741,CUST_00317,VEH_619ED799,2015-01-13,Multi-vehicle Collision,Side Collision,Total Loss,Other,WV,Riverwood,5914 Oak Ave,22,3,NO,1,3,Unknown,90600,15100,15100,60400,N,Severe,4
+CLM_00318,403737,CUST_00318,VEH_7289C208,2015-01-18,Multi-vehicle Collision,Side Collision,Total Loss,Ambulance,VA,Northbend,3835 5th Ave,8,3,YES,1,1,Unknown,64320,5360,10720,48240,N,High,3
+CLM_00319,162004,CUST_00319,VEH_C578891D,2015-01-19,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Northbend,5925 Tree Hwy,1,3,Unknown,1,0,Unknown,31700,6340,3170,22190,N,Low,1
+CLM_00320,740384,CUST_00320,VEH_959887F3,2015-01-31,Single Vehicle Collision,Side Collision,Major Damage,Other,NY,Springfield,6250 1st Ridge,19,1,YES,0,1,YES,74280,12380,12380,49520,Y,High,3
+CLM_00321,876714,CUST_00321,VEH_589E3499,2015-02-06,Single Vehicle Collision,Front Collision,Total Loss,Fire,NY,Columbus,1346 5th Lane,17,1,YES,0,2,YES,80520,13420,6710,60390,N,Severe,4
+CLM_00322,951543,CUST_00322,VEH_7D5F9F89,2015-02-04,Multi-vehicle Collision,Rear Collision,Major Damage,Other,SC,Hillsdale,1128 Maple Lane,13,3,YES,0,3,YES,63600,6360,12720,44520,N,High,3
+CLM_00323,576723,CUST_00323,VEH_8B29230C,2015-01-02,Single Vehicle Collision,Front Collision,Total Loss,Police,WV,Riverwood,6309 Cherokee Ave,4,1,Unknown,1,2,YES,32800,3280,3280,26240,N,Low,1
+CLM_00324,391003,CUST_00324,VEH_1D80FA37,2015-02-26,Multi-vehicle Collision,Rear Collision,Total Loss,Police,PA,Northbend,4618 Flute Ave,14,3,NO,0,2,NO,44190,9820,4910,29460,N,Moderate,2
+CLM_00325,225865,CUST_00325,VEH_7761BE57,2015-02-08,Multi-vehicle Collision,Rear Collision,Major Damage,Other,VA,Springfield,6191 Oak Lane,4,2,YES,2,2,NO,50400,10080,5040,35280,Y,Moderate,2
+CLM_00326,984948,CUST_00326,VEH_7129B12E,2015-02-07,Multi-vehicle Collision,Side Collision,Total Loss,Police,NY,Northbend,1316 Britain Ridge,23,3,YES,1,1,YES,88400,17680,8840,61880,N,Severe,4
+CLM_00327,890328,CUST_00327,VEH_34294169,2015-02-17,Multi-vehicle Collision,Front Collision,Total Loss,Fire,NY,Hillsdale,5924 Maple Drive,21,3,YES,0,2,Unknown,66550,12100,6050,48400,N,High,3
+CLM_00328,803294,CUST_00328,VEH_7744AEEB,2015-01-12,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Arlington,8917 Tree Ridge,23,3,YES,0,0,Unknown,65780,5980,11960,47840,N,High,3
+CLM_00329,414913,CUST_00329,VEH_4E683737,2015-02-01,Multi-vehicle Collision,Side Collision,Major Damage,Other,NY,Columbus,3966 Francis Ridge,6,3,Unknown,0,2,YES,51810,9420,4710,37680,Y,Moderate,2
+CLM_00330,414519,CUST_00330,VEH_14E44AFC,2015-02-03,Single Vehicle Collision,Front Collision,Major Damage,Other,WV,Springfield,1507 Solo Ave,21,1,NO,1,0,NO,55660,5060,10120,40480,Y,Moderate,2
+CLM_00331,818413,CUST_00331,VEH_DB61944E,2015-02-21,Single Vehicle Collision,Side Collision,Major Damage,Fire,NY,Springfield,4272 Oak Ridge,23,1,Unknown,2,3,Unknown,44640,9920,4960,29760,N,Moderate,2
+CLM_00332,487356,CUST_00332,VEH_B9B9640A,2015-01-09,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,NY,Riverwood,4434 Lincoln Ave,3,3,Unknown,1,3,NO,77660,7060,14120,56480,Y,High,3
+CLM_00333,159768,CUST_00333,VEH_4A037BFA,2015-02-16,Parked Car,Unknown,Trivial Damage,Unknown,SC,Northbend,7529 Solo Ridge,8,1,NO,2,2,Unknown,5640,940,940,3760,N,Low,1
+CLM_00334,865839,CUST_00334,VEH_35B4A0E1,2015-02-04,Parked Car,Unknown,Trivial Damage,Unknown,VA,Arlington,8096 Apache Hwy,4,1,Unknown,2,2,Unknown,3190,580,580,2030,N,Low,1
+CLM_00335,406567,CUST_00335,VEH_B2DF43DB,2015-02-24,Single Vehicle Collision,Side Collision,Total Loss,Fire,NC,Arlington,9417 Tree Hwy,22,1,Unknown,0,0,YES,53440,0,6680,46760,N,Moderate,2
+CLM_00336,623032,CUST_00336,VEH_B2D9CF61,2015-02-01,Single Vehicle Collision,Rear Collision,Minor Damage,Police,WV,Hillsdale,3809 Texas Lane,16,1,NO,0,1,YES,65250,7250,7250,50750,N,High,3
+CLM_00337,935442,CUST_00337,VEH_C05B9ED4,2015-02-05,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,SC,Columbus,1540 Apache Lane,14,3,NO,2,1,NO,44280,4920,4920,34440,N,Moderate,2
+CLM_00338,106873,CUST_00338,VEH_6044A81C,2015-01-07,Single Vehicle Collision,Rear Collision,Total Loss,Police,NY,Springfield,2337 Lincoln Hwy,13,1,YES,2,0,NO,70290,7810,7810,54670,N,High,3
+CLM_00339,563878,CUST_00339,VEH_73AECA8F,2015-02-06,Single Vehicle Collision,Front Collision,Minor Damage,Other,NY,Hillsdale,6770 1st St,20,1,Unknown,1,1,YES,87100,8710,8710,69680,N,Severe,4
+CLM_00340,620855,CUST_00340,VEH_03F31A66,2015-01-21,Multi-vehicle Collision,Front Collision,Total Loss,Fire,NY,Columbus,4119 Texas St,0,3,Unknown,1,3,Unknown,50380,4580,4580,41220,N,Moderate,2
+CLM_00341,583169,CUST_00341,VEH_70ABBB28,2015-03-01,Multi-vehicle Collision,Side Collision,Total Loss,Police,VA,Arlington,4347 2nd Ridge,23,3,YES,2,2,NO,64800,12960,6480,45360,Y,High,3
+CLM_00342,337677,CUST_00342,VEH_05320DA5,2015-02-24,Single Vehicle Collision,Rear Collision,Minor Damage,Other,SC,Columbus,1091 1st Drive,13,1,YES,1,3,NO,70400,12800,12800,44800,N,High,3
+CLM_00343,445973,CUST_00343,VEH_D82A0FF8,2015-02-02,Single Vehicle Collision,Rear Collision,Major Damage,Police,NY,Northbend,8203 Lincoln Ave,8,1,Unknown,2,2,YES,57860,0,10520,47340,Y,Moderate,2
+CLM_00344,156694,CUST_00344,VEH_FE1409AC,2015-01-31,Vehicle Theft,Unknown,Minor Damage,Unknown,WV,Northbend,9154 MLK Hwy,3,1,Unknown,0,3,NO,6240,960,960,4320,N,Low,1
+CLM_00345,421940,CUST_00345,VEH_B8467DF4,2015-01-09,Single Vehicle Collision,Rear Collision,Total Loss,Police,VA,Columbus,5780 4th Ave,16,1,Unknown,2,3,NO,66600,16650,11100,38850,Y,High,3
+CLM_00346,613226,CUST_00346,VEH_3853356F,2015-02-23,Single Vehicle Collision,Side Collision,Minor Damage,Police,VA,Hillsdale,6945 Texas Hwy,19,1,YES,0,2,YES,70920,11820,11820,47280,N,High,3
+CLM_00347,804410,CUST_00347,VEH_6AAF3A1E,2015-01-28,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,WV,Springfield,5639 1st Ridge,0,1,YES,2,0,YES,39480,6580,6580,26320,N,Low,1
+CLM_00348,553565,CUST_00348,VEH_0ABAAFF7,2015-01-14,Single Vehicle Collision,Front Collision,Total Loss,Other,VA,Arlington,3834 Pine St,12,1,Unknown,2,2,YES,63240,10540,5270,47430,N,High,3
+CLM_00349,399524,CUST_00349,VEH_6870D212,2015-02-03,Multi-vehicle Collision,Side Collision,Total Loss,Other,SC,Arlington,1358 Maple St,21,3,YES,1,0,Unknown,67650,12300,6150,49200,N,High,3
+CLM_00350,331595,CUST_00350,VEH_B7D88EA2,2015-02-17,Single Vehicle Collision,Front Collision,Major Damage,Fire,SC,Riverwood,7460 Apache Lane,0,1,Unknown,1,3,NO,74200,14840,14840,44520,Y,High,3
+CLM_00351,380067,CUST_00351,VEH_7C713157,2015-01-30,Single Vehicle Collision,Side Collision,Minor Damage,Other,VA,Columbus,5771 Sky Ave,22,1,YES,1,3,NO,64900,12980,12980,38940,N,High,3
+CLM_00352,701521,CUST_00352,VEH_60DAB45A,2015-02-03,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,NC,Northbend,2865 Maple Lane,20,3,Unknown,1,0,NO,35900,7180,3590,25130,Y,Low,1
+CLM_00353,360770,CUST_00353,VEH_9501A55D,2015-02-03,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,VA,Riverwood,8940 Elm Ave,0,1,NO,1,3,Unknown,52200,5220,10440,36540,N,Moderate,2
+CLM_00354,958785,CUST_00354,VEH_F977C082,2015-01-31,Single Vehicle Collision,Front Collision,Minor Damage,Police,SC,Hillsdale,1215 Pine Hwy,20,1,Unknown,0,2,NO,78000,6500,13000,58500,N,High,3
+CLM_00355,797934,CUST_00355,VEH_50CF1ECA,2015-02-06,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,NY,Springfield,6874 Maple Ridge,1,3,YES,0,0,Unknown,67200,6720,6720,53760,N,High,3
+CLM_00356,883980,CUST_00356,VEH_EF767602,2015-02-06,Single Vehicle Collision,Rear Collision,Total Loss,Fire,WV,Hillsdale,8834 Elm Drive,11,1,NO,0,0,Unknown,63250,11500,5750,46000,N,High,3
+CLM_00357,340614,CUST_00357,VEH_8463CB48,2015-01-29,Multi-vehicle Collision,Side Collision,Major Damage,Other,WV,Columbus,8542 Lincoln Ridge,14,3,YES,1,1,YES,68760,11460,5730,51570,N,High,3
+CLM_00358,435784,CUST_00358,VEH_6885473F,2015-01-07,Multi-vehicle Collision,Side Collision,Minor Damage,Police,NY,Springfield,9397 Francis St,20,3,YES,0,2,Unknown,65040,10840,10840,43360,N,High,3
+CLM_00359,563837,CUST_00359,VEH_ABE1C41D,2015-01-20,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,SC,Springfield,4907 Andromedia Drive,22,1,Unknown,1,3,Unknown,82800,20700,13800,48300,Y,Severe,4
+CLM_00360,200827,CUST_00360,VEH_DE297744,2015-02-28,Single Vehicle Collision,Side Collision,Total Loss,Other,SC,Columbus,4429 Washington St,12,1,NO,1,0,YES,61700,6170,6170,49360,N,High,3
+CLM_00361,533941,CUST_00361,VEH_167C2580,2015-02-04,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,OH,Columbus,2651 MLK Lane,3,3,YES,2,1,YES,78100,15620,7810,54670,Y,High,3
+CLM_00362,265026,CUST_00362,VEH_2D60709D,2015-01-12,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,SC,Northbend,2942 1st Lane,15,3,YES,2,1,Unknown,65520,9360,9360,46800,Y,High,3
+CLM_00363,354481,CUST_00363,VEH_EDF76682,2015-02-28,Parked Car,Unknown,Trivial Damage,Unknown,VA,Arlington,6317 Best St,8,1,YES,0,2,NO,4500,450,450,3600,N,Low,1
+CLM_00364,566720,CUST_00364,VEH_FA5B237D,2015-01-08,Multi-vehicle Collision,Side Collision,Major Damage,Other,WV,Northbend,1555 Washington Lane,13,3,NO,0,2,Unknown,42700,0,6100,36600,Y,Moderate,2
+CLM_00365,832746,CUST_00365,VEH_C4EB2BA2,2015-01-25,Parked Car,Unknown,Minor Damage,Police,SC,Hillsdale,1919 4th Lane,8,1,NO,2,2,YES,5580,620,620,4340,Y,Low,1
+CLM_00366,386690,CUST_00366,VEH_4BDC62DD,2015-02-26,Parked Car,Unknown,Minor Damage,Unknown,NC,Arlington,5480 3rd Ridge,7,1,Unknown,0,0,NO,3600,360,720,2520,Y,Low,1
+CLM_00367,979285,CUST_00367,VEH_2706109C,2015-02-03,Vehicle Theft,Unknown,Trivial Damage,Unknown,SC,Northbrook,8864 Tree Ridge,9,1,Unknown,2,0,Unknown,2800,280,280,2240,N,Low,1
+CLM_00368,594722,CUST_00368,VEH_B3CB119D,2015-01-31,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,VA,Northbend,2777 Solo Drive,15,1,NO,1,0,YES,54000,6000,6000,42000,N,Moderate,2
+CLM_00369,216738,CUST_00369,VEH_A464CC1A,2015-02-01,Single Vehicle Collision,Side Collision,Minor Damage,Police,NC,Northbend,9929 Rock Drive,5,1,Unknown,0,2,Unknown,48950,4450,8900,35600,Y,Moderate,2
+CLM_00370,369048,CUST_00370,VEH_8BFD8D96,2015-02-21,Multi-vehicle Collision,Rear Collision,Major Damage,Other,WV,Northbend,4143 Maple Ridge,15,4,YES,0,1,Unknown,77800,15560,15560,46680,N,High,3
+CLM_00371,514424,CUST_00371,VEH_26CC36E3,2015-01-30,Multi-vehicle Collision,Front Collision,Major Damage,Other,NC,Columbus,7121 Rock St,22,3,YES,2,1,NO,52560,11680,5840,35040,N,Moderate,2
+CLM_00372,954191,CUST_00372,VEH_3C370FD5,2015-01-31,Multi-vehicle Collision,Side Collision,Total Loss,Police,VA,Riverwood,9067 Texas Ave,16,2,Unknown,1,2,YES,44110,4010,8020,32080,N,Moderate,2
+CLM_00373,150181,CUST_00373,VEH_905B635A,2015-01-13,Single Vehicle Collision,Front Collision,Total Loss,Other,SC,Hillsdale,9245 Weaver Ridge,7,1,NO,1,3,Unknown,74360,13520,6760,54080,N,High,3
+CLM_00374,388671,CUST_00374,VEH_F6D7A0B1,2015-02-16,Parked Car,Unknown,Minor Damage,Unknown,WV,Arlington,4585 Francis Ave,2,1,YES,1,2,Unknown,6120,680,680,4760,Y,Low,1
+CLM_00375,457244,CUST_00375,VEH_567C6C14,2015-02-04,Multi-vehicle Collision,Side Collision,Minor Damage,Police,SC,Northbend,6738 Francis Hwy,17,4,Unknown,0,0,YES,62280,5190,10380,46710,N,High,3
+CLM_00376,206667,CUST_00376,VEH_E9F3118F,2015-02-07,Multi-vehicle Collision,Front Collision,Total Loss,Other,NY,Springfield,7576 Pine Ridge,12,3,Unknown,1,0,YES,26730,4860,4860,17010,N,Low,1
+CLM_00377,745200,CUST_00377,VEH_03C240E6,2015-01-16,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,WV,Arlington,9105 Tree Lane,9,1,Unknown,1,0,NO,66200,6620,6620,52960,N,High,3
+CLM_00378,412703,CUST_00378,VEH_352DC6A4,2015-02-28,Single Vehicle Collision,Side Collision,Total Loss,Fire,VA,Northbrook,2299 Britain Drive,16,1,Unknown,1,2,Unknown,45500,9100,4550,31850,N,Moderate,2
+CLM_00379,736771,CUST_00379,VEH_1ADF8209,2015-02-08,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,NY,Springfield,1914 Francis St,19,3,Unknown,2,0,Unknown,53040,4420,4420,44200,N,Moderate,2
+CLM_00380,347984,CUST_00380,VEH_9D9790BD,2015-01-02,Multi-vehicle Collision,Front Collision,Major Damage,Other,VA,Columbus,6658 Weaver St,14,3,Unknown,1,2,NO,50800,10160,5080,35560,Y,Moderate,2
+CLM_00381,626074,CUST_00381,VEH_AA8AEE43,2015-01-13,Multi-vehicle Collision,Side Collision,Total Loss,Police,SC,Northbend,1985 5th Ave,18,3,Unknown,1,3,Unknown,44200,4420,4420,35360,N,Moderate,2
+CLM_00382,218109,CUST_00382,VEH_4F5EFA26,2015-01-07,Single Vehicle Collision,Front Collision,Minor Damage,Police,SC,Springfield,1707 Sky Ave,23,1,YES,1,3,Unknown,62920,11440,5720,45760,N,High,3
+CLM_00383,999435,CUST_00383,VEH_F9C851A9,2015-01-05,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,NY,Springfield,6456 Andromedia Drive,15,3,Unknown,0,2,YES,49950,5550,5550,38850,Y,Moderate,2
+CLM_00384,858060,CUST_00384,VEH_32F77947,2015-02-28,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,NC,Arlington,5649 Texas Ave,18,1,YES,0,1,YES,56430,6270,6270,43890,Y,Moderate,2
+CLM_00385,500384,CUST_00385,VEH_AA8AEE43,2015-01-04,Single Vehicle Collision,Front Collision,Minor Damage,Police,NY,Riverwood,1220 MLK Ave,16,1,NO,2,2,YES,100210,18220,18220,63770,N,Severe,4
+CLM_00386,903785,CUST_00386,VEH_B14D1D9E,2015-02-02,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,NY,Northbend,1589 Pine St,12,3,NO,1,0,YES,49140,5460,5460,38220,N,Moderate,2
+CLM_00387,873859,CUST_00387,VEH_8E0CA097,2015-02-23,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,WV,Northbrook,8906 Elm Lane,16,1,NO,0,1,Unknown,66840,16710,5570,44560,N,High,3
+CLM_00388,204294,CUST_00388,VEH_9BC0E53B,2015-02-10,Single Vehicle Collision,Front Collision,Total Loss,Other,NY,Hillsdale,2654 Elm Drive,21,1,Unknown,1,2,Unknown,62460,6940,6940,48580,N,High,3
+CLM_00389,467106,CUST_00389,VEH_32DE90BA,2015-02-16,Multi-vehicle Collision,Side Collision,Total Loss,Other,NY,Columbus,6681 Texas Ridge,15,3,YES,0,1,Unknown,62810,11420,11420,39970,N,High,3
+CLM_00390,357713,CUST_00390,VEH_B511BF2C,2015-01-04,Single Vehicle Collision,Front Collision,Major Damage,Ambulance,WV,Northbrook,7782 Rock St,21,1,YES,1,2,Unknown,54160,6770,6770,40620,N,Moderate,2
+CLM_00391,890026,CUST_00391,VEH_ADDE75EB,2015-01-30,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,WV,Arlington,9286 Oak Ave,1,1,YES,0,2,NO,48400,9680,4840,33880,N,Moderate,2
+CLM_00392,751612,CUST_00392,VEH_FA7E997F,2015-01-25,Multi-vehicle Collision,Side Collision,Total Loss,Fire,NY,Arlington,8758 5th St,17,3,Unknown,0,0,NO,51480,5720,5720,40040,N,Moderate,2
+CLM_00393,876680,CUST_00393,VEH_70185D43,2015-01-22,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,NY,Columbus,7281 Maple Hwy,5,3,NO,2,1,NO,51700,5170,10340,36190,N,Moderate,2
+CLM_00394,756981,CUST_00394,VEH_71F16187,2015-01-01,Multi-vehicle Collision,Front Collision,Total Loss,Other,WV,Northbend,7571 Elm Ridge,15,3,Unknown,1,2,Unknown,65520,10920,5460,49140,N,High,3
+CLM_00395,121439,CUST_00395,VEH_A464CC1A,2015-02-14,Multi-vehicle Collision,Rear Collision,Major Damage,Other,OH,Arlington,6738 Washington Hwy,2,4,NO,2,2,NO,47700,4770,9540,33390,Y,Moderate,2
+CLM_00396,411289,CUST_00396,VEH_51A4F387,2015-01-15,Vehicle Theft,Unknown,Minor Damage,Unknown,SC,Northbend,4188 Britain Ave,3,1,YES,2,0,NO,5220,580,580,4060,N,Low,1
+CLM_00397,538466,CUST_00397,VEH_4E4C255D,2015-01-06,Single Vehicle Collision,Side Collision,Major Damage,Other,NY,Riverwood,6934 Lincoln Ave,19,1,NO,1,0,Unknown,73320,6110,12220,54990,N,High,3
+CLM_00398,932097,CUST_00398,VEH_92B6616F,2015-02-08,Single Vehicle Collision,Front Collision,Minor Damage,Fire,VA,Hillsdale,6390 Apache St,17,1,YES,0,2,YES,74900,14980,7490,52430,N,High,3
+CLM_00399,463727,CUST_00399,VEH_9E0F051E,2015-02-17,Vehicle Theft,Unknown,Trivial Damage,Police,WV,Columbus,7615 Weaver Drive,7,1,Unknown,0,1,YES,3190,580,290,2320,N,Low,1
+CLM_00400,552618,CUST_00400,VEH_30DCD82D,2015-01-21,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,NY,Columbus,6409 Cherokee Drive,21,1,NO,1,0,YES,76920,12820,6410,57690,N,High,3
+CLM_00401,936638,CUST_00401,VEH_8AF1E55E,2015-02-09,Multi-vehicle Collision,Front Collision,Total Loss,Police,WV,Springfield,1123 5th Lane,10,2,YES,1,3,NO,77990,7090,14180,56720,N,High,3
+CLM_00402,348814,CUST_00402,VEH_E84B265E,2015-02-12,Single Vehicle Collision,Front Collision,Total Loss,Fire,NY,Columbus,5168 5th Ave,11,1,YES,1,0,Unknown,59670,9180,9180,41310,N,Moderate,2
+CLM_00403,944102,CUST_00403,VEH_27FA316F,2015-02-24,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,NY,Columbus,3697 Apache Drive,23,3,YES,2,0,NO,44880,8160,4080,32640,Y,Moderate,2
+CLM_00404,689901,CUST_00404,VEH_B26E3E69,2015-02-02,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,NC,Northbend,1910 Sky Ave,14,1,Unknown,0,2,NO,82830,7530,15060,60240,N,Severe,4
+CLM_00405,901083,CUST_00405,VEH_3A21169A,2015-02-14,Single Vehicle Collision,Front Collision,Minor Damage,Other,SC,Riverwood,8954 Apache Lane,10,1,NO,1,3,NO,84480,7680,15360,61440,Y,Severe,4
+CLM_00406,396224,CUST_00406,VEH_2FB7B4CF,2015-02-15,Multi-vehicle Collision,Side Collision,Total Loss,Fire,WV,Hillsdale,3110 Lincoln Lane,6,3,Unknown,2,3,NO,79800,15960,7980,55860,N,High,3
+CLM_00407,682178,CUST_00407,VEH_48EBA5E8,2015-02-28,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,WV,Arlington,6035 Rock Ave,10,3,Unknown,0,3,YES,53020,9640,9640,33740,N,Moderate,2
+CLM_00408,596298,CUST_00408,VEH_2329C763,2015-01-18,Multi-vehicle Collision,Side Collision,Total Loss,Police,VA,Hillsdale,2220 1st Lane,5,3,Unknown,0,0,NO,24200,2200,4400,17600,N,Low,1
+CLM_00409,253005,CUST_00409,VEH_6B104F4E,2015-01-06,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,OH,Riverwood,4972 Francis Lane,17,1,Unknown,1,3,YES,43230,7860,7860,27510,N,Moderate,2
+CLM_00410,985924,CUST_00410,VEH_9CA98AB8,2015-01-19,Vehicle Theft,Unknown,Trivial Damage,Unknown,NC,Springfield,6957 Weaver Drive,3,1,NO,2,3,NO,3190,290,580,2320,N,Low,1
+CLM_00411,631565,CUST_00411,VEH_4EB16EDD,2015-01-17,Parked Car,Unknown,Minor Damage,Unknown,WV,Northbrook,1512 Rock Lane,9,1,Unknown,0,3,NO,5850,1300,650,3900,N,Low,1
+CLM_00412,630998,CUST_00412,VEH_98F1A4B2,2015-02-12,Parked Car,Unknown,Trivial Damage,Police,SC,Arlington,3693 Pine Ave,6,1,YES,2,0,YES,6820,620,1240,4960,N,Low,1
+CLM_00413,926665,CUST_00413,VEH_745440B8,2015-02-11,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,NY,Riverwood,9879 Apache Drive,22,3,NO,2,2,NO,69480,11580,11580,46320,N,High,3
+CLM_00414,302669,CUST_00414,VEH_4624C76C,2015-02-21,Multi-vehicle Collision,Front Collision,Major Damage,Fire,PA,Northbend,2494 Andromedia Drive,10,3,Unknown,1,2,YES,94560,7880,15760,70920,N,Severe,4
+CLM_00415,620020,CUST_00415,VEH_1210A282,2015-01-02,Vehicle Theft,Unknown,Minor Damage,Unknown,NC,Riverwood,4615 Embaracadero Ave,4,1,YES,1,2,Unknown,7800,780,780,6240,N,Low,1
+CLM_00416,439828,CUST_00416,VEH_088583CA,2015-01-11,Single Vehicle Collision,Front Collision,Total Loss,Other,WV,Northbrook,1929 Britain Drive,23,1,NO,1,3,NO,61270,5570,11140,44560,N,High,3
+CLM_00417,971295,CUST_00417,VEH_4AC03651,2015-02-23,Single Vehicle Collision,Rear Collision,Total Loss,Police,NY,Riverwood,5051 Elm St,19,1,Unknown,0,2,YES,71440,8930,8930,53580,N,High,3
+CLM_00418,165565,CUST_00418,VEH_0740888F,2015-01-28,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,NY,Hillsdale,9910 Maple Ave,22,1,YES,1,2,YES,55600,11120,5560,38920,N,Moderate,2
+CLM_00419,936543,CUST_00419,VEH_41A3FB27,2015-02-01,Vehicle Theft,Unknown,Trivial Damage,Police,NC,Riverwood,5602 Britain St,6,1,NO,1,3,NO,5000,1000,500,3500,N,Low,1
+CLM_00420,296960,CUST_00420,VEH_1F37C6D6,2015-02-24,Single Vehicle Collision,Side Collision,Minor Damage,Other,NY,Springfield,6889 Cherokee St,6,1,NO,2,0,Unknown,95810,14740,14740,66330,N,Severe,4
+CLM_00421,501692,CUST_00421,VEH_F4FB97DC,2015-01-20,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,SC,Northbend,3926 Rock Lane,18,1,NO,2,2,Unknown,69300,6930,13860,48510,N,High,3
+CLM_00422,525224,CUST_00422,VEH_19DF1078,2015-01-14,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,SC,Northbend,6717 Best Drive,22,1,Unknown,1,0,NO,81120,13520,20280,47320,N,Severe,4
+CLM_00423,355085,CUST_00423,VEH_71BADB5B,2015-02-05,Single Vehicle Collision,Front Collision,Major Damage,Other,WV,Columbus,6117 4th Ave,21,1,Unknown,0,0,Unknown,91260,14040,14040,63180,N,Severe,4
+CLM_00424,830729,CUST_00424,VEH_7F4C4A10,2015-01-11,Single Vehicle Collision,Side Collision,Minor Damage,Fire,SC,Northbend,2668 Cherokee St,12,1,Unknown,0,0,Unknown,60600,6060,12120,42420,N,High,3
+CLM_00425,651948,CUST_00425,VEH_F977C082,2015-01-02,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,NY,Arlington,6838 Flute Lane,6,3,Unknown,0,3,YES,64800,6480,12960,45360,Y,High,3
+CLM_00426,424358,CUST_00426,VEH_393085FD,2015-02-12,Multi-vehicle Collision,Side Collision,Major Damage,Police,WV,Northbrook,6583 MLK Ridge,0,4,Unknown,0,0,Unknown,66880,6080,12160,48640,Y,High,3
+CLM_00427,131478,CUST_00427,VEH_4BDC62DD,2015-01-03,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,WV,Arlington,6492 4th Lane,11,1,NO,0,2,Unknown,58200,5820,5820,46560,N,Moderate,2
+CLM_00428,268833,CUST_00428,VEH_73B32498,2015-02-25,Single Vehicle Collision,Side Collision,Minor Damage,Police,NC,Hillsdale,7299 Apache St,19,1,Unknown,1,0,NO,60570,6730,6730,47110,N,High,3
+CLM_00429,287489,CUST_00429,VEH_BF22B82C,2015-01-19,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,NC,Springfield,2756 Britain Hwy,22,3,Unknown,0,0,NO,69680,8710,8710,52260,Y,High,3
+CLM_00430,808153,CUST_00430,VEH_8E46E0C6,2015-01-03,Single Vehicle Collision,Front Collision,Total Loss,Fire,NY,Columbus,9360 3rd Drive,2,1,YES,2,3,NO,55700,5570,11140,38990,N,Moderate,2
+CLM_00431,687639,CUST_00431,VEH_0AEC7262,2015-02-12,Multi-vehicle Collision,Front Collision,Total Loss,Ambulance,OH,Arlington,1655 Francis Hwy,16,4,YES,1,2,YES,62370,5670,5670,51030,N,High,3
+CLM_00432,497347,CUST_00432,VEH_ADDE75EB,2015-02-24,Multi-vehicle Collision,Side Collision,Total Loss,Other,VA,Columbus,9720 Lincoln Hwy,23,3,Unknown,0,0,YES,54340,9880,0,44460,N,Moderate,2
+CLM_00433,439660,CUST_00433,VEH_BB792678,2015-02-25,Single Vehicle Collision,Front Collision,Major Damage,Police,NC,Northbend,7066 Texas Ave,21,1,YES,1,0,NO,55170,6130,6130,42910,Y,Moderate,2
+CLM_00434,847123,CUST_00434,VEH_6044A81C,2015-02-17,Single Vehicle Collision,Front Collision,Minor Damage,Other,NY,Columbus,9728 Britain Hwy,10,1,Unknown,2,3,YES,58500,11700,5850,40950,N,Moderate,2
+CLM_00435,172307,CUST_00435,VEH_BCAEA5B1,2015-02-09,Single Vehicle Collision,Rear Collision,Major Damage,Fire,NC,Riverwood,4486 Cherokee Ridge,12,1,Unknown,0,3,Unknown,59940,6660,6660,46620,N,Moderate,2
+CLM_00436,810189,CUST_00436,VEH_DE2171FC,2015-02-15,Single Vehicle Collision,Side Collision,Total Loss,Police,PA,Northbend,8021 Flute Ave,6,1,NO,1,0,NO,73400,7340,7340,58720,N,High,3
+CLM_00437,432068,CUST_00437,VEH_0666FA1D,2015-02-25,Single Vehicle Collision,Side Collision,Major Damage,Fire,PA,Riverwood,2774 Apache Drive,6,1,Unknown,1,2,Unknown,41850,4650,4650,32550,N,Moderate,2
+CLM_00438,903203,CUST_00438,VEH_4AC03651,2015-02-05,Parked Car,Unknown,Trivial Damage,Police,NC,Hillsdale,2787 MLK St,7,1,Unknown,2,2,NO,6400,640,1280,4480,Y,Low,1
+CLM_00439,253085,CUST_00439,VEH_B26E3E69,2015-01-12,Vehicle Theft,Unknown,Trivial Damage,Police,WV,Northbrook,9847 Elm St,3,1,NO,1,1,NO,3190,580,290,2320,N,Low,1
+CLM_00440,180720,CUST_00440,VEH_7129B12E,2015-01-01,Parked Car,Unknown,Trivial Damage,Unknown,VA,Hillsdale,4629 Elm Ridge,10,1,YES,2,1,YES,5900,590,590,4720,N,Low,1
+CLM_00441,492224,CUST_00441,VEH_C59BC507,2015-02-19,Single Vehicle Collision,Rear Collision,Total Loss,Fire,NY,Columbus,5585 Washington Drive,14,1,NO,0,2,NO,57330,6370,6370,44590,N,Moderate,2
+CLM_00442,411477,CUST_00442,VEH_32C5AFC7,2015-01-14,Multi-vehicle Collision,Front Collision,Total Loss,Other,WV,Hillsdale,3925 Sky St,17,3,NO,0,3,NO,81960,13660,13660,54640,N,Severe,4
+CLM_00443,107181,CUST_00443,VEH_6BB07525,2015-01-30,Single Vehicle Collision,Side Collision,Major Damage,Fire,SC,Hillsdale,3903 Oak Ave,16,1,YES,0,0,Unknown,70400,6400,19200,44800,Y,High,3
+CLM_00444,312940,CUST_00444,VEH_7318F451,2015-01-20,Parked Car,Unknown,Minor Damage,Unknown,VA,Columbus,3805 Lincoln Hwy,3,1,NO,2,1,Unknown,3770,580,580,2610,N,Low,1
+CLM_00445,855186,CUST_00445,VEH_289CFAC2,2015-02-18,Parked Car,Unknown,Minor Damage,Unknown,NC,Arlington,4055 2nd Drive,7,1,NO,0,0,Unknown,7400,740,1480,5180,N,Low,1
+CLM_00446,373935,CUST_00446,VEH_A52E5A5C,2015-01-07,Single Vehicle Collision,Rear Collision,Total Loss,Police,SC,Northbend,3707 Oak Ridge,13,1,YES,1,1,Unknown,54810,6090,6090,42630,Y,Moderate,2
+CLM_00447,812989,CUST_00447,VEH_41A3FB27,2015-01-16,Single Vehicle Collision,Rear Collision,Total Loss,Fire,NY,Springfield,7327 Lincoln Drive,20,1,YES,2,3,YES,49400,4940,9880,34580,N,Moderate,2
+CLM_00448,993840,CUST_00448,VEH_9C577D92,2015-01-15,Single Vehicle Collision,Front Collision,Minor Damage,Fire,NC,Riverwood,9369 Flute Hwy,23,1,YES,2,2,NO,68750,12500,6250,50000,N,High,3
+CLM_00449,327856,CUST_00449,VEH_03C240E6,2015-02-01,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,SC,Arlington,4239 Weaver Ave,11,1,NO,1,0,Unknown,61500,12300,6150,43050,N,High,3
+CLM_00450,506333,CUST_00450,VEH_B1222206,2015-01-06,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,WV,Northbend,6044 Weaver Drive,0,4,Unknown,0,3,NO,76890,6990,13980,55920,N,High,3
+CLM_00451,263159,CUST_00451,VEH_8C45A08B,2015-02-02,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,NY,Northbrook,8879 1st Drive,2,1,YES,0,1,Unknown,56070,6230,12460,37380,N,Moderate,2
+CLM_00452,372912,CUST_00452,VEH_F0DA56E4,2015-02-25,Single Vehicle Collision,Side Collision,Total Loss,Fire,SC,Northbrook,9488 Best Drive,3,1,NO,2,0,YES,56000,14000,0,42000,N,Moderate,2
+CLM_00453,552788,CUST_00453,VEH_2CF2CDE3,2015-02-10,Parked Car,Unknown,Trivial Damage,Unknown,NY,Hillsdale,7500 Texas Ridge,3,1,YES,1,0,NO,4290,780,390,3120,N,Low,1
+CLM_00454,722747,CUST_00454,VEH_C3F6032D,2015-02-22,Multi-vehicle Collision,Rear Collision,Total Loss,Other,NY,Arlington,2048 3rd Ridge,15,3,Unknown,2,1,NO,60750,6750,6750,47250,N,High,3
+CLM_00455,248467,CUST_00455,VEH_8DCE69F9,2015-01-31,Single Vehicle Collision,Side Collision,Minor Damage,Other,NY,Northbend,3419 Apache St,23,1,Unknown,2,3,NO,48730,4430,4430,39870,N,Moderate,2
+CLM_00456,955953,CUST_00456,VEH_E53FC272,2015-02-12,Multi-vehicle Collision,Front Collision,Minor Damage,Police,WV,Springfield,9875 MLK Ave,9,3,YES,2,0,NO,95150,17300,17300,60550,N,Severe,4
+CLM_00457,910622,CUST_00457,VEH_0A0E58A2,2015-01-06,Vehicle Theft,Unknown,Minor Damage,Police,NY,Columbus,3553 Texas Ave,20,1,Unknown,0,1,YES,7480,680,680,6120,N,Low,1
+CLM_00458,137675,CUST_00458,VEH_CA1F6A7B,2015-01-01,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,NC,Riverwood,4335 1st St,5,1,Unknown,2,1,YES,79800,13300,6650,59850,Y,High,3
+CLM_00459,343421,CUST_00459,VEH_7DF41890,2015-01-07,Single Vehicle Collision,Side Collision,Total Loss,Other,NC,Hillsdale,9070 Tree Ave,15,1,YES,0,2,Unknown,103560,8630,17260,77670,N,Severe,4
+CLM_00460,413192,CUST_00460,VEH_AF93051E,2015-02-21,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,NY,Hillsdale,3900 Texas St,13,1,YES,2,3,Unknown,79500,15900,7950,55650,N,High,3
+CLM_00461,247801,CUST_00461,VEH_A272C686,2015-02-14,Single Vehicle Collision,Rear Collision,Minor Damage,Other,SC,Riverwood,9657 5th Ave,16,1,NO,2,2,NO,76230,6930,13860,55440,Y,High,3
+CLM_00462,171147,CUST_00462,VEH_D5A6F90C,2015-02-16,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,WV,Northbend,5765 Washington St,0,1,YES,0,2,NO,59520,9920,9920,39680,N,Moderate,2
+CLM_00463,431283,CUST_00463,VEH_B7E88BEA,2015-02-04,Multi-vehicle Collision,Front Collision,Major Damage,Police,SC,Arlington,5997 Embaracadero Drive,10,3,NO,2,1,Unknown,47760,5970,5970,35820,Y,Moderate,2
+CLM_00464,461962,CUST_00464,VEH_19EA3C8D,2015-01-22,Multi-vehicle Collision,Side Collision,Total Loss,Police,NY,Springfield,1738 Solo Lane,14,3,NO,2,0,NO,84590,15380,7690,61520,N,Severe,4
+CLM_00465,149467,CUST_00465,VEH_4E64BA26,2015-02-15,Multi-vehicle Collision,Front Collision,Total Loss,Other,SC,Columbus,2903 Weaver Drive,1,3,YES,2,2,Unknown,61650,6850,6850,47950,N,High,3
+CLM_00466,758740,CUST_00466,VEH_B98762D9,2015-01-07,Single Vehicle Collision,Rear Collision,Major Damage,Police,VA,Springfield,8926 Texas Ridge,16,1,Unknown,2,1,Unknown,81400,8140,8140,65120,N,Severe,4
+CLM_00467,628337,CUST_00467,VEH_2429CFF2,2015-02-23,Multi-vehicle Collision,Side Collision,Major Damage,Fire,SC,Northbend,4231 3rd Ave,2,3,NO,0,1,YES,58410,10620,5310,42480,N,Moderate,2
+CLM_00468,574637,CUST_00468,VEH_0DA24ED2,2015-01-06,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,VA,Springfield,8049 4th St,23,3,Unknown,0,0,Unknown,38610,3510,3510,31590,N,Low,1
+CLM_00469,373600,CUST_00469,VEH_2706109C,2015-02-07,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,WV,Northbrook,6501 5th Drive,19,3,Unknown,2,2,NO,57600,9600,9600,38400,N,Moderate,2
+CLM_00470,930032,CUST_00470,VEH_F4FB97DC,2015-02-14,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,NC,Hillsdale,7909 Andromedia Hwy,23,3,NO,2,2,NO,53190,5910,11820,35460,N,Moderate,2
+CLM_00471,396590,CUST_00471,VEH_8E46E0C6,2015-02-15,Single Vehicle Collision,Front Collision,Major Damage,Other,NY,Riverwood,5865 Sky Lane,10,1,Unknown,2,3,NO,58300,5830,11660,40810,Y,Moderate,2
+CLM_00472,238412,CUST_00472,VEH_0A0E58A2,2015-02-14,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,WV,Springfield,1957 Washington Ave,12,3,YES,1,2,NO,64620,7180,0,57440,N,High,3
+CLM_00473,484321,CUST_00473,VEH_AFDE78F9,2015-02-05,Multi-vehicle Collision,Side Collision,Total Loss,Ambulance,WV,Riverwood,7649 Texas St,15,3,NO,2,0,YES,90480,15080,15080,60320,N,Severe,4
+CLM_00474,795847,CUST_00474,VEH_56D1A647,2015-01-04,Vehicle Theft,Unknown,Trivial Damage,Unknown,SC,Columbus,1992 Britain Drive,3,1,NO,1,0,NO,7080,1180,1180,4720,N,Low,1
+CLM_00475,218456,CUST_00475,VEH_437A6A69,2015-02-20,Parked Car,Unknown,Minor Damage,Police,PA,Springfield,9685 Sky Ridge,19,1,Unknown,2,2,Unknown,6490,590,1180,4720,Y,Low,1
+CLM_00476,792673,CUST_00476,VEH_9DD551F0,2015-02-05,Multi-vehicle Collision,Side Collision,Total Loss,Police,NC,Hillsdale,3457 Texas Lane,16,3,NO,1,1,NO,55900,5590,5590,44720,N,Moderate,2
+CLM_00477,662256,CUST_00477,VEH_EE4BFE69,2015-01-15,Single Vehicle Collision,Rear Collision,Major Damage,Other,SC,Columbus,7693 Cherokee Lane,16,1,NO,0,3,YES,63800,6380,6380,51040,Y,High,3
+CLM_00478,971338,CUST_00478,VEH_A773485C,2015-01-05,Single Vehicle Collision,Side Collision,Total Loss,Police,VA,Northbend,3167 4th Ridge,10,1,Unknown,0,1,YES,58160,7270,7270,43620,Y,Moderate,2
+CLM_00479,714738,CUST_00479,VEH_B712AEBA,2015-01-01,Vehicle Theft,Unknown,Minor Damage,Police,NC,Riverwood,1617 Rock Drive,6,1,NO,1,2,NO,6300,630,1260,4410,Y,Low,1
+CLM_00480,753844,CUST_00480,VEH_DE2CD4EA,2015-01-26,Single Vehicle Collision,Front Collision,Major Damage,Fire,WV,Arlington,7877 3rd Ridge,18,1,NO,2,1,NO,104610,19020,19020,66570,Y,Severe,4
+CLM_00481,976645,CUST_00481,VEH_3A7981F6,2015-02-13,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,SC,Springfield,9325 Lincoln Drive,20,3,NO,0,2,NO,69850,12700,6350,50800,N,High,3
+CLM_00482,918037,CUST_00482,VEH_281B8E3E,2015-01-14,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,PA,Northbrook,5855 Apache St,14,1,NO,0,0,Unknown,62900,12580,6290,44030,N,High,3
+CLM_00483,996253,CUST_00483,VEH_C949F8AE,2015-01-31,Multi-vehicle Collision,Front Collision,Major Damage,Other,WV,Riverwood,1328 Texas Lane,8,3,NO,0,3,Unknown,59670,6630,6630,46410,Y,Moderate,2
+CLM_00484,373731,CUST_00484,VEH_E2D9B088,2015-01-22,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,NY,Springfield,4567 Pine Ave,17,2,YES,2,0,Unknown,81500,16300,8150,57050,N,Severe,4
+CLM_00485,836272,CUST_00485,VEH_7A3D3F0D,2015-01-30,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,NC,Springfield,7575 Pine St,9,1,NO,2,0,Unknown,50000,15000,5000,30000,N,Moderate,2
+CLM_00486,167231,CUST_00486,VEH_16DEC2AB,2015-02-17,Single Vehicle Collision,Front Collision,Total Loss,Other,NY,Springfield,2850 Washington St,0,1,Unknown,2,1,Unknown,48290,8780,8780,30730,N,Moderate,2
+CLM_00487,743330,CUST_00487,VEH_F0DA56E4,2015-02-20,Single Vehicle Collision,Rear Collision,Total Loss,Fire,VA,Riverwood,9169 Cherokee Hwy,2,1,NO,0,0,Unknown,59070,5370,5370,48330,N,Moderate,2
+CLM_00488,807369,CUST_00488,VEH_A1B550F9,2015-02-04,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Springfield,6443 Washington Ridge,23,3,Unknown,0,0,NO,63300,12660,6330,44310,N,High,3
+CLM_00489,735307,CUST_00489,VEH_2491953F,2015-02-23,Single Vehicle Collision,Side Collision,Total Loss,Other,SC,Northbend,6751 5th Hwy,8,1,NO,0,3,YES,65780,11960,11960,41860,N,High,3
+CLM_00490,789208,CUST_00490,VEH_7FCF9C8C,2015-02-08,Multi-vehicle Collision,Front Collision,Total Loss,Ambulance,NY,Columbus,2289 Weaver Ridge,6,3,NO,0,2,Unknown,75400,11600,11600,52200,Y,High,3
+CLM_00491,585324,CUST_00491,VEH_589E3499,2015-02-21,Vehicle Theft,Unknown,Minor Damage,Unknown,WV,Arlington,8306 1st Drive,3,1,YES,1,1,NO,2250,250,250,1750,N,Low,1
+CLM_00492,498759,CUST_00492,VEH_BBFF5031,2015-01-13,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,VA,Northbend,2603 Andromedia Hwy,14,3,YES,1,3,Unknown,54120,4510,9020,40590,N,Moderate,2
+CLM_00493,795004,CUST_00493,VEH_8AC2C600,2015-01-17,Multi-vehicle Collision,Side Collision,Major Damage,Other,NY,Northbrook,6479 Francis Ave,16,3,NO,0,2,NO,69480,11580,11580,46320,N,High,3
+CLM_00494,203250,CUST_00494,VEH_BEC269E6,2015-02-18,Single Vehicle Collision,Rear Collision,Minor Damage,Police,NY,Northbend,6428 Andromedia Lane,12,1,Unknown,1,2,NO,66950,10300,10300,46350,N,High,3
+CLM_00495,430794,CUST_00495,VEH_AE62BF1C,2015-01-14,Multi-vehicle Collision,Rear Collision,Major Damage,Other,OH,Northbrook,9081 Cherokee Hwy,1,3,NO,2,3,Unknown,64100,12820,6410,44870,Y,High,3
+CLM_00496,156636,CUST_00496,VEH_45122C19,2015-01-27,Single Vehicle Collision,Rear Collision,Minor Damage,Other,SC,Springfield,1532 Washington St,19,1,Unknown,0,3,Unknown,80280,13380,13380,53520,N,Severe,4
+CLM_00497,284143,CUST_00497,VEH_026C933E,2015-02-12,Vehicle Theft,Unknown,Trivial Damage,Police,NY,Northbend,4625 MLK Drive,7,1,Unknown,1,2,NO,4680,520,0,4160,N,Low,1
+CLM_00498,740518,CUST_00498,VEH_DABA9426,2015-01-17,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,NY,Springfield,1529 Elm Ridge,6,4,Unknown,1,1,NO,39720,6620,6620,26480,N,Low,1
+CLM_00499,445289,CUST_00499,VEH_6297EA4D,2015-01-13,Single Vehicle Collision,Front Collision,Major Damage,Police,NY,Arlington,2086 Francis Drive,11,1,Unknown,0,0,Unknown,63580,5780,5780,52020,Y,High,3
+CLM_00500,599262,CUST_00500,VEH_3E31CBDC,2015-01-21,Single Vehicle Collision,Side Collision,Minor Damage,Other,NC,Northbend,9066 Best Ridge,2,1,YES,1,1,YES,73370,13340,6670,53360,N,High,3
+CLM_00501,357949,CUST_00501,VEH_1760E0F0,2015-01-01,Single Vehicle Collision,Side Collision,Minor Damage,Police,SC,Northbrook,7178 Best Drive,15,1,Unknown,2,3,YES,86790,7890,23670,55230,N,Severe,4
+CLM_00502,493161,CUST_00502,VEH_82249365,2015-02-18,Single Vehicle Collision,Side Collision,Major Damage,Police,WV,Columbus,9821 Francis Ave,0,1,NO,0,2,Unknown,49800,9960,4980,34860,N,Moderate,2
+CLM_00503,320251,CUST_00503,VEH_4A037BFA,2015-02-04,Single Vehicle Collision,Side Collision,Major Damage,Other,WV,Hillsdale,7061 Cherokee Drive,12,1,YES,1,1,NO,77440,7040,14080,56320,N,High,3
+CLM_00504,231127,CUST_00504,VEH_1BA874E7,2015-01-09,Single Vehicle Collision,Front Collision,Total Loss,Other,SC,Springfield,1325 1st Lane,1,1,Unknown,1,0,Unknown,42900,8580,0,34320,N,Moderate,2
+CLM_00505,766193,CUST_00505,VEH_284982A2,2015-02-14,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,VA,Hillsdale,3769 Sky St,16,2,YES,1,0,NO,53820,11960,5980,35880,Y,Moderate,2
+CLM_00506,555374,CUST_00506,VEH_6E16B2EC,2015-01-03,Single Vehicle Collision,Rear Collision,Minor Damage,Police,WV,Hillsdale,8489 Pine Hwy,2,1,NO,2,1,NO,57330,12740,6370,38220,N,Moderate,2
+CLM_00507,491484,CUST_00507,VEH_0DCF6B28,2015-02-04,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Riverwood,6329 Apache Ave,13,3,NO,2,1,Unknown,53370,5930,5930,41510,N,Moderate,2
+CLM_00508,925128,CUST_00508,VEH_E2DA80BE,2015-01-30,Single Vehicle Collision,Front Collision,Minor Damage,Police,NY,Northbrook,9293 Pine Lane,0,1,NO,2,2,YES,62920,9680,14520,38720,N,High,3
+CLM_00509,265093,CUST_00509,VEH_1760E0F0,2015-02-20,Multi-vehicle Collision,Front Collision,Total Loss,Fire,NY,Arlington,9224 Sky Drive,0,3,Unknown,0,1,NO,61600,6160,12320,43120,N,High,3
+CLM_00510,267808,CUST_00510,VEH_836F0346,2015-01-07,Multi-vehicle Collision,Rear Collision,Total Loss,Police,NY,Northbend,8862 Maple Ridge,16,3,YES,2,0,NO,74160,6180,12360,55620,N,High,3
+CLM_00511,116735,CUST_00511,VEH_1D80FA37,2015-01-31,Single Vehicle Collision,Rear Collision,Total Loss,Police,WV,Arlington,3492 Flute Lane,8,1,NO,2,0,Unknown,80100,8900,8900,62300,N,Severe,4
+CLM_00512,963680,CUST_00512,VEH_34294169,2015-02-17,Parked Car,Unknown,Trivial Damage,Police,NY,Hillsdale,6484 Tree Drive,9,1,Unknown,2,3,NO,6560,820,820,4920,N,Low,1
+CLM_00513,445694,CUST_00513,VEH_D6E575E5,2015-01-24,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,WV,Northbend,4554 Sky Ave,11,1,Unknown,2,1,YES,58800,11760,5880,41160,N,Moderate,2
+CLM_00514,215534,CUST_00514,VEH_64D95F65,2015-02-02,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,PA,Northbrook,5201 Texas Hwy,6,3,Unknown,0,2,NO,53730,11940,5970,35820,Y,Moderate,2
+CLM_00515,232854,CUST_00515,VEH_09AE44FB,2015-01-09,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,NY,Arlington,3982 Weaver Lane,18,1,NO,0,0,NO,60600,5050,10100,45450,N,High,3
+CLM_00516,168260,CUST_00516,VEH_494A6FBA,2015-02-28,Single Vehicle Collision,Side Collision,Total Loss,Other,NY,Northbrook,3660 Andromedia Hwy,11,1,Unknown,0,3,YES,35750,6500,3250,26000,N,Low,1
+CLM_00517,538955,CUST_00517,VEH_C8F0F943,2015-01-17,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,WV,Arlington,7135 Flute Lane,17,1,Unknown,1,2,YES,42840,3570,7140,32130,N,Moderate,2
+CLM_00518,243226,CUST_00518,VEH_B8F8EE6E,2015-02-09,Multi-vehicle Collision,Front Collision,Major Damage,Fire,SC,Springfield,4414 Solo Drive,21,3,Unknown,1,0,NO,87960,14660,14660,58640,Y,Severe,4
+CLM_00519,246435,CUST_00519,VEH_0740888F,2015-01-14,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,SC,Hillsdale,2920 5th Ave,0,3,NO,1,0,NO,47800,4780,4780,38240,N,Moderate,2
+CLM_00520,582480,CUST_00520,VEH_7744AEEB,2015-02-02,Vehicle Theft,Unknown,Trivial Damage,Police,NY,Northbrook,2986 MLK Drive,9,1,NO,0,1,Unknown,3840,640,640,2560,N,Low,1
+CLM_00521,345539,CUST_00521,VEH_9525ABAD,2015-02-17,Single Vehicle Collision,Front Collision,Total Loss,Fire,NY,Riverwood,1580 Maple Lane,1,1,NO,0,2,Unknown,77000,14000,7000,56000,N,High,3
+CLM_00522,924318,CUST_00522,VEH_9D496E3E,2015-01-25,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,WV,Springfield,3706 Texas Hwy,22,1,YES,1,3,Unknown,88110,16020,16020,56070,N,Severe,4
+CLM_00523,726880,CUST_00523,VEH_89D6AEE9,2015-02-13,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,SC,Northbend,9109 Britain Drive,20,4,NO,0,2,YES,47740,4340,4340,39060,N,Moderate,2
+CLM_00524,190588,CUST_00524,VEH_FC3269FD,2015-02-20,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,SC,Northbend,2290 4th Ave,9,3,YES,2,1,YES,58960,5360,10720,42880,N,Moderate,2
+CLM_00525,246705,CUST_00525,VEH_D63E4C52,2015-01-08,Parked Car,Unknown,Minor Damage,Police,NC,Northbrook,4232 Britain Ridge,5,1,NO,1,2,Unknown,2160,480,240,1440,N,Low,1
+CLM_00526,619589,CUST_00526,VEH_CAF6ABF2,2015-02-28,Vehicle Theft,Unknown,Trivial Damage,Police,SC,Riverwood,6677 Andromedia Drive,12,1,YES,1,1,Unknown,6890,530,1060,5300,N,Low,1
+CLM_00527,164988,CUST_00527,VEH_FDE4D839,2015-02-12,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,VA,Springfield,5868 Sky Hwy,6,3,NO,2,0,YES,78870,7170,14340,57360,N,High,3
+CLM_00528,729534,CUST_00528,VEH_643316F6,2015-01-06,Vehicle Theft,Unknown,Trivial Damage,Police,SC,Columbus,3053 Lincoln Drive,8,1,NO,1,1,NO,2700,300,300,2100,N,Low,1
+CLM_00529,505014,CUST_00529,VEH_2DD1A3C6,2015-02-15,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,WV,Riverwood,7041 Tree Ridge,14,1,Unknown,0,1,NO,75960,6330,6330,63300,N,High,3
+CLM_00530,920826,CUST_00530,VEH_1727C750,2015-01-20,Single Vehicle Collision,Front Collision,Major Damage,Police,WV,Northbrook,7223 Embaracadero St,10,1,YES,1,3,Unknown,75570,6870,13740,54960,Y,High,3
+CLM_00531,534982,CUST_00531,VEH_BEA0F181,2015-01-03,Single Vehicle Collision,Front Collision,Minor Damage,Police,SC,Columbus,8081 Flute Ridge,12,1,Unknown,2,3,YES,90240,15040,15040,60160,N,Severe,4
+CLM_00532,110408,CUST_00532,VEH_51B7E689,2015-01-26,Single Vehicle Collision,Front Collision,Major Damage,Ambulance,SC,Springfield,8618 Texas Lane,12,1,Unknown,0,0,NO,80960,14720,7360,58880,N,Severe,4
+CLM_00533,283052,CUST_00533,VEH_AE0BB099,2015-01-25,Multi-vehicle Collision,Front Collision,Total Loss,Other,VA,Riverwood,3508 Washington St,12,3,NO,1,3,YES,79080,6590,13180,59310,N,High,3
+CLM_00534,840806,CUST_00534,VEH_620B2A02,2015-01-18,Vehicle Theft,Unknown,Minor Damage,Unknown,SC,Columbus,2193 4th Ridge,13,1,NO,0,3,NO,6820,1240,620,4960,N,Low,1
+CLM_00535,382394,CUST_00535,VEH_1A2E91E5,2015-01-12,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,WV,Northbend,8897 Sky St,17,3,NO,1,2,YES,62590,5690,11380,45520,N,High,3
+CLM_00536,876699,CUST_00536,VEH_E2DA80BE,2015-01-15,Single Vehicle Collision,Side Collision,Major Damage,Other,NY,Arlington,9611 Pine Ridge,14,1,NO,1,0,YES,52400,6550,6550,39300,Y,Moderate,2
+CLM_00537,871432,CUST_00537,VEH_AF6B0DF2,2015-01-10,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,WV,Arlington,7825 1st Ridge,3,3,Unknown,1,3,YES,63580,5780,11560,46240,N,High,3
+CLM_00538,379882,CUST_00538,VEH_336B0E90,2015-01-23,Multi-vehicle Collision,Side Collision,Minor Damage,Police,NY,Riverwood,3039 Oak Hwy,18,3,YES,2,1,NO,61400,6140,6140,49120,N,High,3
+CLM_00539,852002,CUST_00539,VEH_96D20BEF,2015-02-21,Parked Car,Unknown,Minor Damage,Unknown,VA,Northbend,8204 Pine Lane,5,1,YES,1,3,NO,4700,940,470,3290,Y,Low,1
+CLM_00540,372891,CUST_00540,VEH_ECA4E3A7,2015-02-17,Single Vehicle Collision,Front Collision,Total Loss,Fire,SC,Riverwood,9787 Andromedia Ave,19,1,NO,0,2,YES,74140,13480,13480,47180,N,High,3
+CLM_00541,689034,CUST_00541,VEH_7C713157,2015-01-06,Single Vehicle Collision,Front Collision,Major Damage,Other,VA,Hillsdale,9633 Rock Hwy,0,1,Unknown,2,2,NO,83160,6930,13860,62370,N,Severe,4
+CLM_00542,743092,CUST_00542,VEH_9D9790BD,2015-02-18,Parked Car,Unknown,Trivial Damage,Police,NC,Arlington,6303 1st Drive,22,1,Unknown,0,2,YES,10790,1660,830,8300,N,Low,1
+CLM_00543,599174,CUST_00543,VEH_E10F1559,2015-02-17,Multi-vehicle Collision,Rear Collision,Major Damage,Police,NC,Arlington,2014 Rock Ave,21,3,YES,1,3,NO,48070,8740,8740,30590,N,Moderate,2
+CLM_00544,421092,CUST_00544,VEH_9B98B9DB,2015-01-24,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,SC,Northbrook,8983 Tree St,4,3,YES,0,0,YES,51030,5670,11340,34020,N,Moderate,2
+CLM_00545,349658,CUST_00545,VEH_1BE34D9A,2015-01-21,Single Vehicle Collision,Front Collision,Minor Damage,Fire,VA,Arlington,6260 5th Lane,10,1,YES,0,1,Unknown,43280,0,5410,37870,Y,Moderate,2
+CLM_00546,811042,CUST_00546,VEH_C3F6032D,2015-02-03,Single Vehicle Collision,Front Collision,Major Damage,Fire,SC,Hillsdale,2725 Britain Ridge,5,1,Unknown,1,3,NO,76400,15280,7640,53480,N,High,3
+CLM_00547,505316,CUST_00547,VEH_3C2417F5,2015-01-07,Single Vehicle Collision,Side Collision,Total Loss,Ambulance,VA,Hillsdale,3089 Oak Ridge,13,1,Unknown,0,2,Unknown,75460,13720,13720,48020,N,High,3
+CLM_00548,116645,CUST_00548,VEH_9D04EA07,2015-02-02,Multi-vehicle Collision,Side Collision,Major Damage,Other,OH,Northbrook,6206 3rd Ridge,18,3,YES,2,1,YES,69000,13800,6900,48300,Y,High,3
+CLM_00549,950880,CUST_00549,VEH_CF809D22,2015-01-13,Vehicle Theft,Unknown,Minor Damage,Police,VA,Springfield,7240 5th Ridge,6,1,Unknown,1,2,NO,8640,1440,720,6480,N,Low,1
+CLM_00550,788502,CUST_00550,VEH_3D9A0E13,2015-02-28,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,SC,Arlington,8100 3rd Ave,0,3,Unknown,2,1,Unknown,67210,12220,12220,42770,N,High,3
+CLM_00551,627486,CUST_00551,VEH_B1A190C9,2015-01-16,Multi-vehicle Collision,Side Collision,Total Loss,Ambulance,NC,Arlington,3282 4th Lane,5,3,Unknown,0,3,NO,42500,4250,4250,34000,N,Moderate,2
+CLM_00552,498842,CUST_00552,VEH_D152A35C,2015-02-01,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,SC,Arlington,3227 Maple Ave,8,1,YES,0,1,NO,86400,14400,7200,64800,N,Severe,4
+CLM_00553,550294,CUST_00553,VEH_6C138B50,2015-01-30,Vehicle Theft,Unknown,Minor Damage,Police,SC,Hillsdale,4264 Lincoln Ridge,5,1,YES,2,2,Unknown,4620,840,840,2940,Y,Low,1
+CLM_00554,328387,CUST_00554,VEH_18B7C868,2015-02-16,Parked Car,Unknown,Trivial Damage,Police,NC,Springfield,2215 Best Ave,9,1,YES,2,2,NO,6930,630,1260,5040,N,Low,1
+CLM_00555,540152,CUST_00555,VEH_3E31CBDC,2015-01-07,Multi-vehicle Collision,Side Collision,Minor Damage,Other,SC,Northbend,5363 Weaver Lane,10,3,YES,1,2,YES,41700,8340,8340,25020,N,Moderate,2
+CLM_00556,385932,CUST_00556,VEH_843609F3,2015-01-10,Single Vehicle Collision,Rear Collision,Major Damage,Other,NY,Northbrook,2397 Cherokee Ave,16,1,YES,2,1,NO,77330,14060,14060,49210,Y,High,3
+CLM_00557,618682,CUST_00557,VEH_1497ABE3,2015-01-31,Vehicle Theft,Unknown,Trivial Damage,Police,WV,Arlington,9794 Embaracadero St,8,1,Unknown,2,3,YES,4950,900,450,3600,N,Low,1
+CLM_00558,550930,CUST_00558,VEH_6702D56E,2015-02-13,Vehicle Theft,Unknown,Minor Damage,Police,NC,Northbrook,1810 Elm Hwy,5,1,NO,0,2,YES,5160,860,860,3440,N,Low,1
+CLM_00559,998192,CUST_00559,VEH_B7439781,2015-02-22,Multi-vehicle Collision,Side Collision,Total Loss,Fire,WV,Riverwood,9603 Texas Lane,11,3,NO,2,1,Unknown,24570,2730,2730,19110,Y,Low,1
+CLM_00560,663938,CUST_00560,VEH_437A6A69,2015-01-08,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,WV,Arlington,5650 Sky Drive,15,3,Unknown,1,0,Unknown,53680,4880,9760,39040,N,Moderate,2
+CLM_00561,756870,CUST_00561,VEH_43327AC1,2015-02-04,Multi-vehicle Collision,Side Collision,Total Loss,Police,WV,Columbus,9633 MLK Lane,23,3,YES,1,1,YES,42900,3900,3900,35100,N,Moderate,2
+CLM_00562,337158,CUST_00562,VEH_B4169C5E,2015-02-04,Single Vehicle Collision,Front Collision,Minor Damage,Fire,NY,Arlington,4981 Flute Hwy,23,1,NO,0,0,NO,84100,16820,8410,58870,Y,Severe,4
+CLM_00563,919875,CUST_00563,VEH_48B63298,2015-02-26,Single Vehicle Collision,Front Collision,Total Loss,Fire,NY,Northbrook,9078 Francis Ridge,23,1,Unknown,1,3,Unknown,61560,6840,6840,47880,N,High,3
+CLM_00564,315631,CUST_00564,VEH_1210A282,2015-01-08,Single Vehicle Collision,Rear Collision,Minor Damage,Police,NY,Hillsdale,1381 Francis Ave,10,1,YES,0,0,Unknown,44240,5530,5530,33180,N,Moderate,2
+CLM_00565,113464,CUST_00565,VEH_7318F451,2015-02-15,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,VA,Columbus,6435 Texas Ave,12,4,Unknown,2,3,YES,57700,11540,5770,40390,N,Moderate,2
+CLM_00566,556415,CUST_00566,VEH_728EE98E,2015-01-14,Single Vehicle Collision,Side Collision,Minor Damage,Other,WV,Springfield,1248 MLK Ridge,4,1,NO,2,2,YES,108030,16620,16620,74790,N,Severe,4
+CLM_00567,250249,CUST_00567,VEH_52810D7C,2015-01-12,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,SC,Riverwood,3323 1st Lane,16,1,NO,2,0,YES,54300,10860,5430,38010,N,Moderate,2
+CLM_00568,403776,CUST_00568,VEH_EF387E5B,2015-01-18,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,SC,Columbus,6971 Best Ridge,18,3,Unknown,1,2,Unknown,32280,5380,5380,21520,Y,Low,1
+CLM_00569,396002,CUST_00569,VEH_563BBB6C,2015-01-15,Multi-vehicle Collision,Rear Collision,Total Loss,Other,WV,Riverwood,7488 Lincoln Lane,15,3,YES,1,1,NO,84600,16920,8460,59220,N,Severe,4
+CLM_00570,976908,CUST_00570,VEH_6B1861A6,2015-02-24,Single Vehicle Collision,Front Collision,Total Loss,Other,SC,Springfield,9007 Francis Hwy,8,1,NO,1,3,YES,69700,6970,6970,55760,N,High,3
+CLM_00571,509489,CUST_00571,VEH_09FD6931,2015-02-07,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,WV,Springfield,1491 Francis Ridge,4,3,NO,0,1,NO,36400,3640,7280,25480,N,Low,1
+CLM_00572,485295,CUST_00572,VEH_0209F113,2015-02-22,Multi-vehicle Collision,Side Collision,Minor Damage,Police,SC,Northbrook,3659 Oak Lane,20,3,NO,0,2,YES,37520,4690,4690,28140,N,Low,1
+CLM_00573,361829,CUST_00573,VEH_AE62BF1C,2015-01-19,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,NY,Northbend,4176 Britain Hwy,1,3,NO,2,3,Unknown,79090,14380,14380,50330,N,High,3
+CLM_00574,603632,CUST_00574,VEH_2491953F,2015-02-28,Single Vehicle Collision,Rear Collision,Major Damage,Other,NY,Springfield,5189 Francis Drive,19,1,NO,0,2,YES,67770,7530,15060,45180,Y,High,3
+CLM_00575,783494,CUST_00575,VEH_C8F0F943,2015-02-04,Single Vehicle Collision,Side Collision,Total Loss,Other,OH,Northbend,6515 Oak Lane,11,1,NO,1,0,NO,47400,9480,4740,33180,Y,Moderate,2
+CLM_00576,439049,CUST_00576,VEH_1B948A4F,2015-02-17,Single Vehicle Collision,Front Collision,Total Loss,Other,SC,Northbend,7168 Andromedia Ridge,13,1,YES,0,2,Unknown,71100,7110,14220,49770,N,High,3
+CLM_00577,502634,CUST_00577,VEH_F368D3EE,2015-02-17,Single Vehicle Collision,Front Collision,Minor Damage,Police,NY,Springfield,7954 Tree Ridge,2,1,Unknown,2,2,NO,69400,13880,6940,48580,N,High,3
+CLM_00578,378588,CUST_00578,VEH_7D85EE72,2015-01-17,Multi-vehicle Collision,Rear Collision,Major Damage,Other,SC,Northbrook,1956 Apache St,9,3,YES,2,1,Unknown,55000,5000,10000,40000,Y,Moderate,2
+CLM_00579,641934,CUST_00579,VEH_9F86F235,2015-02-12,Single Vehicle Collision,Side Collision,Major Damage,Fire,NY,Springfield,5499 Flute Ridge,23,1,Unknown,2,3,NO,64200,6420,19260,38520,Y,High,3
+CLM_00580,113516,CUST_00580,VEH_2D90BF0F,2015-01-04,Single Vehicle Collision,Front Collision,Total Loss,Other,NC,Riverwood,3311 2nd Drive,16,1,NO,2,0,YES,67320,12240,12240,42840,N,High,3
+CLM_00581,425631,CUST_00581,VEH_F9F60BF2,2015-02-21,Multi-vehicle Collision,Side Collision,Major Damage,Other,NC,Arlington,7609 Rock St,21,4,YES,2,0,Unknown,76120,6920,13840,55360,N,High,3
+CLM_00582,542245,CUST_00582,VEH_EF387E5B,2015-01-23,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,SC,Hillsdale,4652 Flute Drive,21,2,YES,2,1,NO,85020,13080,13080,58860,N,Severe,4
+CLM_00583,512894,CUST_00583,VEH_352DC6A4,2015-02-12,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,NY,Northbrook,6853 Sky Hwy,3,3,NO,0,1,Unknown,68090,12380,12380,43330,N,High,3
+CLM_00584,633090,CUST_00584,VEH_5C419F94,2015-01-23,Parked Car,Unknown,Trivial Damage,Police,WV,Arlington,7780 Flute Lane,4,1,Unknown,1,2,NO,6030,670,670,4690,N,Low,1
+CLM_00585,464234,CUST_00585,VEH_7E1AF6C1,2015-02-10,Vehicle Theft,Unknown,Minor Damage,Unknown,OH,Springfield,1687 3rd Lane,17,1,Unknown,1,3,NO,5100,1020,510,3570,N,Low,1
+CLM_00586,290162,CUST_00586,VEH_54A57C37,2015-01-10,Vehicle Theft,Unknown,Trivial Damage,Police,WV,Springfield,6378 Britain Ave,7,1,YES,1,3,YES,4590,510,510,3570,N,Low,1
+CLM_00587,638155,CUST_00587,VEH_2E8FC335,2015-02-12,Multi-vehicle Collision,Front Collision,Major Damage,Other,SC,Columbus,1306 Andromedia St,14,2,Unknown,1,2,NO,72400,7240,14480,50680,Y,High,3
+CLM_00588,911429,CUST_00588,VEH_A6E1F589,2015-02-21,Single Vehicle Collision,Front Collision,Major Damage,Fire,NY,Northbrook,3664 Francis Ridge,13,1,NO,2,3,NO,70900,14180,7090,49630,N,High,3
+CLM_00589,106186,CUST_00589,VEH_FC34DECD,2015-01-18,Multi-vehicle Collision,Side Collision,Total Loss,Other,WV,Springfield,5985 Lincoln Lane,23,2,Unknown,2,3,YES,65100,6510,6510,52080,N,High,3
+CLM_00590,311783,CUST_00590,VEH_1B723F19,2015-02-28,Multi-vehicle Collision,Side Collision,Total Loss,Ambulance,PA,Hillsdale,3706 4th Hwy,23,3,Unknown,2,1,YES,64260,0,14280,49980,N,High,3
+CLM_00591,528385,CUST_00591,VEH_73DF3835,2015-01-19,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,WV,Arlington,6603 Francis Hwy,16,1,Unknown,2,1,Unknown,79970,7270,21810,50890,Y,High,3
+CLM_00592,228403,CUST_00592,VEH_E217F005,2015-01-11,Single Vehicle Collision,Rear Collision,Total Loss,Police,SC,Northbrook,7069 4th Hwy,17,1,NO,2,0,Unknown,56610,6290,6290,44030,N,Moderate,2
+CLM_00593,209177,CUST_00593,VEH_BFF87233,2015-02-11,Single Vehicle Collision,Side Collision,Major Damage,Fire,VA,Northbrook,5093 Flute Lane,9,1,YES,1,1,Unknown,84590,7690,7690,69210,Y,Severe,4
+CLM_00594,497929,CUST_00594,VEH_6CEBE286,2015-01-09,Multi-vehicle Collision,Side Collision,Major Damage,Fire,SC,Hillsdale,5894 Flute Drive,13,3,NO,2,1,YES,66780,7420,14840,44520,N,High,3
+CLM_00595,735844,CUST_00595,VEH_AD8CB073,2015-01-20,Single Vehicle Collision,Rear Collision,Major Damage,Police,NC,Springfield,8459 Apache Ave,13,1,YES,1,2,YES,58500,0,6500,52000,N,Moderate,2
+CLM_00596,710741,CUST_00596,VEH_5A170D0F,2015-02-26,Parked Car,Unknown,Trivial Damage,Police,WV,Columbus,7447 Lincoln Ridge,3,1,Unknown,2,0,NO,5000,500,500,4000,N,Low,1
+CLM_00597,276804,CUST_00597,VEH_CD0E2D28,2015-02-02,Parked Car,Unknown,Trivial Damage,Police,PA,Springfield,1821 Andromedia Ridge,3,1,Unknown,2,1,Unknown,5000,500,1000,3500,Y,Low,1
+CLM_00598,507545,CUST_00598,VEH_DE48969F,2015-01-04,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,NY,Columbus,6859 Flute Ridge,16,3,Unknown,1,3,YES,54450,6050,12100,36300,N,Moderate,2
+CLM_00599,485642,CUST_00599,VEH_A7E38F5C,2015-02-19,Multi-vehicle Collision,Front Collision,Major Damage,Police,WV,Northbrook,4175 Elm Ridge,12,3,NO,1,3,Unknown,61920,6880,6880,48160,N,High,3
+CLM_00600,796375,CUST_00600,VEH_5C419F94,2015-01-12,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,VA,Hillsdale,5007 Oak St,4,1,Unknown,1,2,NO,43700,4370,4370,34960,Y,Moderate,2
+CLM_00601,171183,CUST_00601,VEH_E8E7E3FF,2015-01-24,Single Vehicle Collision,Front Collision,Minor Damage,Other,NC,Riverwood,5790 Flute Ridge,3,1,Unknown,2,0,Unknown,64080,7120,7120,49840,N,High,3
+CLM_00602,110084,CUST_00602,VEH_D1C28CA0,2015-02-17,Single Vehicle Collision,Rear Collision,Total Loss,Other,SC,Hillsdale,8704 Britain Lane,0,1,NO,2,1,Unknown,55000,10000,10000,35000,Y,Moderate,2
+CLM_00603,714784,CUST_00603,VEH_E554E68A,2015-01-13,Vehicle Theft,Unknown,Trivial Damage,Police,WV,Columbus,7816 MLK Lane,19,1,NO,2,3,Unknown,4400,0,550,3850,N,Low,1
+CLM_00604,143924,CUST_00604,VEH_B0EA1AA0,2015-02-28,Multi-vehicle Collision,Side Collision,Minor Damage,Police,SC,Hillsdale,3618 Maple Lane,15,2,Unknown,0,1,YES,71640,5970,11940,53730,N,High,3
+CLM_00605,996850,CUST_00605,VEH_CC0963E4,2015-01-03,Single Vehicle Collision,Rear Collision,Minor Damage,Other,NY,Arlington,7705 Lincoln Drive,6,1,NO,1,0,NO,61740,6860,6860,48020,N,High,3
+CLM_00606,284834,CUST_00606,VEH_DC6CC044,2015-02-05,Single Vehicle Collision,Side Collision,Total Loss,Ambulance,SC,Springfield,8602 Washington Ridge,3,1,Unknown,0,3,Unknown,57500,5750,5750,46000,N,Moderate,2
+CLM_00607,830878,CUST_00607,VEH_5A3BBF81,2015-01-01,Parked Car,Unknown,Minor Damage,Police,NY,Springfield,2832 Andromedia Lane,17,1,YES,0,0,Unknown,8700,870,1740,6090,N,Low,1
+CLM_00608,270208,CUST_00608,VEH_F4FB97DC,2015-01-06,Multi-vehicle Collision,Front Collision,Total Loss,Police,VA,Riverwood,9760 4th Hwy,4,4,NO,2,1,Unknown,77100,15420,7710,53970,N,High,3
+CLM_00609,407958,CUST_00609,VEH_66C49ECC,2015-02-03,Single Vehicle Collision,Front Collision,Minor Damage,Police,NY,Springfield,2509 Rock Drive,14,1,NO,2,0,YES,59400,6600,6600,46200,N,Moderate,2
+CLM_00610,832300,CUST_00610,VEH_4E733DBD,2015-02-12,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,NY,Northbrook,2063 Weaver St,3,3,NO,1,0,NO,54890,9980,4990,39920,N,Moderate,2
+CLM_00611,927205,CUST_00611,VEH_A80BEE58,2015-02-16,Multi-vehicle Collision,Front Collision,Minor Damage,Other,WV,Columbus,3818 Texas Ridge,4,3,Unknown,2,1,Unknown,74030,6730,13460,53840,N,High,3
+CLM_00612,655356,CUST_00612,VEH_ED217115,2015-02-25,Single Vehicle Collision,Rear Collision,Total Loss,Other,NY,Columbus,3929 Elm Ave,13,1,Unknown,1,2,YES,61490,11180,11180,39130,N,High,3
+CLM_00613,831053,CUST_00613,VEH_877CDF7F,2015-01-21,Multi-vehicle Collision,Front Collision,Minor Damage,Police,SC,Northbrook,9911 Britain Lane,23,3,NO,0,2,YES,79560,6630,13260,59670,N,High,3
+CLM_00614,432740,CUST_00614,VEH_27BAE0E8,2015-01-28,Parked Car,Unknown,Minor Damage,Police,NY,Northbend,3246 Britain Ridge,3,1,Unknown,0,1,NO,4900,490,490,3920,N,Low,1
+CLM_00615,893853,CUST_00615,VEH_3822FC4F,2015-02-27,Multi-vehicle Collision,Side Collision,Total Loss,Other,WV,Springfield,2696 Cherokee Ridge,0,3,Unknown,1,0,NO,77770,14140,14140,49490,N,High,3
+CLM_00616,594988,CUST_00616,VEH_6C83CE6D,2015-02-10,Multi-vehicle Collision,Side Collision,Major Damage,Fire,SC,Columbus,5249 4th Ave,14,2,Unknown,2,2,Unknown,74700,7470,14940,52290,Y,High,3
+CLM_00617,979544,CUST_00617,VEH_C7E61D1B,2015-01-18,Multi-vehicle Collision,Front Collision,Minor Damage,Police,NY,Arlington,4721 Cherokee Hwy,14,2,NO,2,2,Unknown,40600,4060,4060,32480,N,Moderate,2
+CLM_00618,191891,CUST_00618,VEH_851FA44D,2015-01-13,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,SC,Springfield,8212 Flute Ridge,22,1,Unknown,1,0,Unknown,45270,10060,10060,25150,N,Moderate,2
+CLM_00619,831479,CUST_00619,VEH_0EAE6290,2015-01-31,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,NY,Springfield,3592 MLK Ridge,17,3,NO,0,3,Unknown,47080,4280,8560,34240,N,Moderate,2
+CLM_00620,714346,CUST_00620,VEH_635EE5C3,2015-01-15,Single Vehicle Collision,Side Collision,Minor Damage,Police,SC,Hillsdale,6494 4th Ave,14,1,Unknown,0,0,NO,40700,4070,4070,32560,Y,Moderate,2
+CLM_00621,326289,CUST_00621,VEH_A03F4DDF,2015-02-13,Single Vehicle Collision,Side Collision,Minor Damage,Police,NY,Riverwood,6608 Apache Lane,2,1,Unknown,2,1,YES,34650,6300,3150,25200,N,Low,1
+CLM_00622,944537,CUST_00622,VEH_B8467DF4,2015-02-13,Parked Car,Unknown,Trivial Damage,Police,WV,Riverwood,1553 Lincoln St,4,1,Unknown,2,0,Unknown,3200,400,400,2400,N,Low,1
+CLM_00623,779156,CUST_00623,VEH_9D43698F,2015-01-03,Single Vehicle Collision,Rear Collision,Major Damage,Fire,VA,Hillsdale,7628 4th Lane,2,1,Unknown,1,1,NO,78980,7180,14360,57440,Y,High,3
+CLM_00624,856153,CUST_00624,VEH_7212332A,2015-01-13,Parked Car,Unknown,Minor Damage,Unknown,SC,Riverwood,3028 5th St,10,1,YES,1,0,NO,6160,560,1120,4480,N,Low,1
+CLM_00625,473338,CUST_00625,VEH_5D981555,2015-02-14,Single Vehicle Collision,Front Collision,Major Damage,Ambulance,NC,Northbrook,8949 Rock Hwy,11,1,YES,1,1,NO,85250,15500,7750,62000,N,Severe,4
+CLM_00626,521694,CUST_00626,VEH_2625D3F4,2015-01-20,Multi-vehicle Collision,Side Collision,Major Damage,Fire,SC,Springfield,9751 Tree St,1,4,YES,1,2,NO,72840,12140,6070,54630,N,High,3
+CLM_00627,136520,CUST_00627,VEH_27BAE0E8,2015-01-18,Parked Car,Unknown,Trivial Damage,Police,WV,Northbend,4702 Texas Drive,20,1,Unknown,0,2,NO,6050,1100,1100,3850,N,Low,1
+CLM_00628,730819,CUST_00628,VEH_2A1B50DD,2015-01-03,Single Vehicle Collision,Front Collision,Major Damage,Fire,SC,Riverwood,2757 4th Hwy,10,1,NO,2,3,YES,87890,15980,7990,63920,Y,Severe,4
+CLM_00629,912665,CUST_00629,VEH_E4A9D90C,2015-03-01,Multi-vehicle Collision,Side Collision,Total Loss,Other,NY,Northbrook,6678 Weaver Drive,20,2,Unknown,0,2,YES,60500,11000,5500,44000,Y,High,3
+CLM_00630,469966,CUST_00630,VEH_5CF2BF12,2015-01-01,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,NY,Columbus,8667 Weaver Lane,10,3,Unknown,2,1,NO,88220,16040,16040,56140,N,Severe,4
+CLM_00631,952300,CUST_00631,VEH_F3382573,2015-01-29,Multi-vehicle Collision,Rear Collision,Total Loss,Other,SC,Springfield,4931 Maple Drive,2,2,NO,1,2,NO,53680,9760,4880,39040,N,Moderate,2
+CLM_00632,322609,CUST_00632,VEH_281B8E3E,2015-01-10,Single Vehicle Collision,Front Collision,Minor Damage,Fire,VA,Springfield,3808 5th Ave,19,1,NO,0,2,NO,53800,5380,5380,43040,N,Moderate,2
+CLM_00633,890280,CUST_00633,VEH_2C582381,2015-01-29,Single Vehicle Collision,Rear Collision,Major Damage,Police,NY,Columbus,1725 Solo Lane,10,1,YES,1,2,NO,54360,4530,9060,40770,Y,Moderate,2
+CLM_00634,431583,CUST_00634,VEH_946DFB79,2015-02-20,Single Vehicle Collision,Side Collision,Major Damage,Police,WV,Arlington,8097 Maple Lane,14,1,YES,0,3,YES,54340,9880,4940,39520,N,Moderate,2
+CLM_00635,155912,CUST_00635,VEH_167C2580,2015-01-21,Parked Car,Unknown,Trivial Damage,Unknown,SC,Columbus,3320 5th Hwy,5,1,Unknown,0,2,YES,2860,520,260,2080,Y,Low,1
+CLM_00636,110143,CUST_00636,VEH_103A67B7,2015-01-18,Vehicle Theft,Unknown,Minor Damage,Police,WV,Hillsdale,9573 2nd Ave,8,1,YES,2,1,YES,5490,0,1220,4270,N,Low,1
+CLM_00637,808544,CUST_00637,VEH_66879DA2,2015-01-09,Vehicle Theft,Unknown,Trivial Damage,Police,WV,Northbend,8336 1st Ridge,4,1,NO,0,2,Unknown,7370,670,1340,5360,N,Low,1
+CLM_00638,409074,CUST_00638,VEH_2CF2CDE3,2015-01-13,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,NC,Columbus,3998 4th Hwy,4,3,Unknown,1,0,NO,50800,5080,5080,40640,Y,Moderate,2
+CLM_00639,824728,CUST_00639,VEH_1C0299E7,2015-02-13,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,VA,Northbrook,3966 Oak Hwy,20,2,Unknown,1,1,Unknown,41520,5190,5190,31140,N,Moderate,2
+CLM_00640,606037,CUST_00640,VEH_E63DD729,2015-01-08,Single Vehicle Collision,Side Collision,Total Loss,Police,NY,Riverwood,7601 Andromedia Lane,18,1,Unknown,2,3,YES,89650,8150,16300,65200,N,Severe,4
+CLM_00641,636843,CUST_00641,VEH_AB788498,2015-02-17,Multi-vehicle Collision,Rear Collision,Total Loss,Police,NY,Hillsdale,5160 2nd Hwy,0,3,NO,0,3,NO,39690,0,0,39690,N,Low,1
+CLM_00642,111874,CUST_00642,VEH_B0D30E29,2015-01-15,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,SC,Springfield,3288 Tree Lane,1,1,Unknown,2,0,NO,62260,5660,5660,50940,N,High,3
+CLM_00643,439844,CUST_00643,VEH_9FDB1E2A,2015-01-24,Single Vehicle Collision,Side Collision,Major Damage,Police,NC,Hillsdale,5874 1st Hwy,17,1,NO,0,1,YES,51920,9440,4720,37760,Y,Moderate,2
+CLM_00644,463513,CUST_00644,VEH_71F16187,2015-02-28,Single Vehicle Collision,Front Collision,Minor Damage,Other,NY,Riverwood,6467 Best Ave,23,1,Unknown,2,2,Unknown,53460,9720,4860,38880,N,Moderate,2
+CLM_00645,577858,CUST_00645,VEH_37D6C613,2015-02-16,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,SC,Arlington,6309 5th Ave,4,3,YES,2,1,YES,57100,5710,5710,45680,N,Moderate,2
+CLM_00646,607351,CUST_00646,VEH_5E85EBCB,2015-02-09,Multi-vehicle Collision,Front Collision,Total Loss,Ambulance,NY,Springfield,8212 Rock Ave,0,3,NO,2,3,Unknown,77440,14080,7040,56320,N,High,3
+CLM_00647,682754,CUST_00647,VEH_C3F6032D,2015-01-24,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,NY,Riverwood,4107 MLK Ridge,11,1,NO,1,2,NO,68300,6830,13660,47810,N,High,3
+CLM_00648,757352,CUST_00648,VEH_DC5B0FF9,2015-02-11,Parked Car,Unknown,Trivial Damage,Unknown,NY,Arlington,4558 3rd Hwy,4,1,Unknown,0,2,Unknown,5060,460,920,3680,N,Low,1
+CLM_00649,307469,CUST_00649,VEH_0DA16D5D,2015-01-27,Multi-vehicle Collision,Side Collision,Total Loss,Ambulance,WV,Columbus,1762 Maple Hwy,0,3,Unknown,0,2,Unknown,59400,6600,13200,39600,Y,Moderate,2
+CLM_00650,526296,CUST_00650,VEH_2DB9F90B,2015-01-19,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,NY,Springfield,5532 Francis Lane,2,3,NO,0,2,Unknown,69930,0,15540,54390,Y,High,3
+CLM_00651,658816,CUST_00651,VEH_8D0A8A45,2015-02-20,Multi-vehicle Collision,Front Collision,Minor Damage,Police,NY,Springfield,6158 Sky Ridge,11,3,YES,1,1,NO,77700,7770,15540,54390,N,High,3
+CLM_00652,913337,CUST_00652,VEH_D3C658D5,2015-01-10,Multi-vehicle Collision,Front Collision,Major Damage,Other,SC,Northbend,9214 Elm Ridge,23,3,NO,2,1,Unknown,68750,12500,12500,43750,Y,High,3
+CLM_00653,488464,CUST_00653,VEH_C34D2BAC,2015-02-21,Multi-vehicle Collision,Side Collision,Minor Damage,Police,NY,Riverwood,1833 Solo Ave,17,3,NO,1,3,YES,91080,16560,16560,57960,N,Severe,4
+CLM_00654,480094,CUST_00654,VEH_5050850F,2015-02-01,Single Vehicle Collision,Side Collision,Minor Damage,Other,WV,Columbus,1953 Sky Lane,22,1,NO,1,3,YES,48360,4030,8060,36270,N,Moderate,2
+CLM_00655,263108,CUST_00655,VEH_BB0B2C1B,2015-02-25,Single Vehicle Collision,Side Collision,Major Damage,Other,WV,Hillsdale,6834 1st Drive,18,1,YES,1,1,YES,95000,9500,9500,76000,N,Severe,4
+CLM_00656,298412,CUST_00656,VEH_B3D2F510,2015-02-24,Vehicle Theft,Unknown,Trivial Damage,Police,SC,Arlington,9562 4th Ridge,8,1,Unknown,1,3,NO,3900,780,390,2730,N,Low,1
+CLM_00657,261905,CUST_00657,VEH_2DD1A3C6,2015-02-21,Multi-vehicle Collision,Front Collision,Minor Damage,Other,NC,Riverwood,4835 Britain Ridge,15,3,Unknown,0,3,NO,59400,11880,5940,41580,Y,Moderate,2
+CLM_00658,674485,CUST_00658,VEH_7045B473,2015-01-08,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,NC,Springfield,8548 Cherokee Ridge,20,1,Unknown,2,0,Unknown,60210,6690,6690,46830,N,High,3
+CLM_00659,223404,CUST_00659,VEH_414FDE88,2015-01-10,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,SC,Columbus,2352 MLK Drive,4,1,Unknown,0,3,YES,43600,8720,4360,30520,N,Moderate,2
+CLM_00660,991480,CUST_00660,VEH_8AF1E55E,2015-02-14,Multi-vehicle Collision,Front Collision,Total Loss,Police,SC,Northbrook,9734 2nd Ridge,10,3,NO,0,0,NO,62800,6280,12560,43960,N,High,3
+CLM_00661,804219,CUST_00661,VEH_C59BC507,2015-02-26,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,VA,Springfield,3122 Apache Drive,10,1,YES,1,3,Unknown,59500,11900,5950,41650,N,Moderate,2
+CLM_00662,483088,CUST_00662,VEH_14E44AFC,2015-01-30,Multi-vehicle Collision,Front Collision,Total Loss,Police,WV,Northbend,9816 Britain St,22,3,YES,1,0,Unknown,53460,5940,5940,41580,N,Moderate,2
+CLM_00663,100804,CUST_00663,VEH_103A67B7,2015-01-07,Multi-vehicle Collision,Side Collision,Total Loss,Ambulance,NY,Northbend,8214 Flute St,15,3,NO,0,1,NO,41690,7580,7580,26530,N,Moderate,2
+CLM_00664,941807,CUST_00664,VEH_129D41C2,2015-02-27,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,NY,Arlington,6259 Lincoln Hwy,13,1,Unknown,0,1,YES,63100,6310,12620,44170,N,High,3
+CLM_00665,593466,CUST_00665,VEH_F2AC48AC,2015-02-13,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,WV,Arlington,4492 Andromedia Ave,23,1,NO,2,1,Unknown,62880,5240,10480,47160,Y,High,3
+CLM_00666,437442,CUST_00666,VEH_4BB3556F,2015-02-02,Multi-vehicle Collision,Side Collision,Major Damage,Fire,NY,Northbend,6179 3rd Ridge,18,3,Unknown,2,2,YES,75400,17400,11600,46400,Y,High,3
+CLM_00667,942106,CUST_00667,VEH_0F359545,2015-02-27,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,SC,Arlington,3799 Embaracadero Drive,7,1,YES,1,1,NO,46200,4200,8400,33600,N,Moderate,2
+CLM_00668,794951,CUST_00668,VEH_27BAE0E8,2015-02-02,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,VA,Hillsdale,5071 1st Lane,21,1,NO,2,2,YES,58500,5850,5850,46800,N,Moderate,2
+CLM_00669,182450,CUST_00669,VEH_2D4CB6D1,2015-01-17,Multi-vehicle Collision,Rear Collision,Major Damage,Other,SC,Columbus,6574 4th Drive,15,3,NO,1,3,NO,66240,11040,11040,44160,N,High,3
+CLM_00670,730973,CUST_00670,VEH_1E291A0C,2015-01-12,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,PA,Hillsdale,2711 Britain Ave,17,3,Unknown,1,3,Unknown,65440,8180,8180,49080,N,High,3
+CLM_00671,687755,CUST_00671,VEH_A433FFB5,2015-01-20,Single Vehicle Collision,Front Collision,Minor Damage,Fire,SC,Hillsdale,4214 MLK Ridge,2,1,NO,0,3,Unknown,64200,10700,10700,42800,N,High,3
+CLM_00672,757644,CUST_00672,VEH_19CE1962,2015-02-05,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,WV,Northbend,7976 Britain Drive,1,3,YES,1,0,NO,32320,4040,4040,24240,N,Low,1
+CLM_00673,998865,CUST_00673,VEH_16410BC6,2015-01-20,Single Vehicle Collision,Rear Collision,Major Damage,Police,SC,Northbend,4995 Weaver Ridge,3,1,Unknown,0,1,Unknown,33480,3720,3720,26040,N,Low,1
+CLM_00674,944953,CUST_00674,VEH_0CCBFC47,2015-02-24,Vehicle Theft,Unknown,Trivial Damage,Unknown,VA,Northbend,1515 Embaracadero St,0,1,NO,1,1,YES,4320,480,960,2880,N,Low,1
+CLM_00675,386429,CUST_00675,VEH_8D0A8A45,2015-02-21,Vehicle Theft,Unknown,Trivial Damage,Police,SC,Hillsdale,2968 Andromedia Ave,4,1,NO,0,2,Unknown,4200,840,420,2940,N,Low,1
+CLM_00676,108270,CUST_00676,VEH_0EAE6290,2015-02-11,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,NY,Arlington,9236 2nd Hwy,11,3,YES,2,0,NO,57970,10540,5270,42160,N,Moderate,2
+CLM_00677,205134,CUST_00677,VEH_A7E38F5C,2015-01-24,Parked Car,Unknown,Trivial Damage,Unknown,NY,Arlington,9639 Britain Ridge,4,1,YES,1,2,Unknown,4320,0,960,3360,N,Low,1
+CLM_00678,749325,CUST_00678,VEH_B381B3F6,2015-01-06,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,SC,Columbus,9422 Washington Ridge,11,3,Unknown,0,2,Unknown,69300,13860,6930,48510,N,High,3
+CLM_00679,774303,CUST_00679,VEH_D26EA102,2015-01-15,Multi-vehicle Collision,Side Collision,Minor Damage,Police,NC,Riverwood,1213 4th Lane,4,3,NO,2,2,NO,32480,4060,4060,24360,N,Low,1
+CLM_00680,698470,CUST_00680,VEH_F7FF6DDE,2015-02-22,Single Vehicle Collision,Front Collision,Total Loss,Police,NY,Hillsdale,3872 5th Drive,20,1,Unknown,2,2,YES,60480,6720,6720,47040,N,High,3
+CLM_00681,719989,CUST_00681,VEH_E8F1112E,2015-01-21,Parked Car,Unknown,Trivial Damage,Police,NC,Springfield,9397 5th Hwy,22,1,YES,0,0,NO,2640,440,440,1760,N,Low,1
+CLM_00682,309323,CUST_00682,VEH_FA93C201,2015-02-03,Parked Car,Unknown,Trivial Damage,Police,SC,Northbend,8876 1st St,4,1,NO,0,3,NO,6050,550,1100,4400,N,Low,1
+CLM_00683,444035,CUST_00683,VEH_B0D30E29,2015-02-16,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,NC,Hillsdale,3397 5th Ave,21,4,NO,0,0,NO,42700,4270,4270,34160,Y,Moderate,2
+CLM_00684,431478,CUST_00684,VEH_48946F7E,2015-02-07,Single Vehicle Collision,Front Collision,Major Damage,Ambulance,SC,Hillsdale,3263 Pine Ridge,20,1,YES,1,3,NO,40260,3660,7320,29280,Y,Moderate,2
+CLM_00685,797634,CUST_00685,VEH_C05B9ED4,2015-01-14,Single Vehicle Collision,Rear Collision,Major Damage,Fire,NY,Columbus,8639 5th Hwy,7,1,NO,2,0,Unknown,50000,5000,10000,35000,N,Moderate,2
+CLM_00686,284836,CUST_00686,VEH_EE4BFE69,2015-02-02,Parked Car,Unknown,Trivial Damage,Unknown,NY,Riverwood,5743 4th Ridge,4,1,NO,0,1,NO,3840,640,320,2880,N,Low,1
+CLM_00687,238196,CUST_00687,VEH_103A67B7,2015-02-06,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,WV,Springfield,3555 Francis Ridge,17,3,Unknown,0,2,Unknown,95900,13700,20550,61650,N,Severe,4
+CLM_00688,885789,CUST_00688,VEH_3C2417F5,2015-01-15,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,WV,Northbend,4939 Oak Lane,20,3,YES,1,3,YES,56160,6240,12480,37440,N,Moderate,2
+CLM_00689,287436,CUST_00689,VEH_1185A67D,2015-02-24,Single Vehicle Collision,Side Collision,Major Damage,Police,SC,Riverwood,3100 Best St,10,1,NO,2,3,Unknown,63030,5730,11460,45840,N,High,3
+CLM_00690,496067,CUST_00690,VEH_85CC9EDA,2015-01-07,Single Vehicle Collision,Front Collision,Minor Damage,Police,NY,Riverwood,3029 5th Ave,8,1,YES,2,2,NO,63470,5770,11540,46160,N,High,3
+CLM_00691,206004,CUST_00691,VEH_B1222206,2015-02-04,Single Vehicle Collision,Front Collision,Major Damage,Police,WV,Columbus,8941 Solo Ridge,6,1,Unknown,0,2,NO,44440,8080,4040,32320,Y,Moderate,2
+CLM_00692,153027,CUST_00692,VEH_3400C598,2015-02-04,Parked Car,Unknown,Minor Damage,Police,WV,Northbrook,4447 Francis Hwy,4,1,YES,1,1,NO,6600,1200,1200,4200,N,Low,1
+CLM_00693,469426,CUST_00693,VEH_5809C0B9,2015-01-25,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,WV,Northbrook,7701 Tree St,17,3,NO,2,0,YES,77200,9650,9650,57900,N,High,3
+CLM_00694,654974,CUST_00694,VEH_7A7BF4AD,2015-02-25,Multi-vehicle Collision,Rear Collision,Total Loss,Other,WV,Springfield,4653 Pine St,15,3,Unknown,0,0,YES,57000,0,11400,45600,N,Moderate,2
+CLM_00695,943425,CUST_00695,VEH_196D6C8A,2015-02-27,Vehicle Theft,Unknown,Trivial Damage,Police,WV,Riverwood,8742 4th St,9,1,NO,2,1,NO,2700,300,300,2100,N,Low,1
+CLM_00696,641845,CUST_00696,VEH_E9F3118F,2015-02-11,Single Vehicle Collision,Rear Collision,Total Loss,Police,WV,Hillsdale,7316 Texas Ave,17,1,Unknown,2,1,YES,47300,4300,8600,34400,N,Moderate,2
+CLM_00697,794534,CUST_00697,VEH_818C0CE0,2015-01-04,Single Vehicle Collision,Rear Collision,Major Damage,Other,VA,Arlington,2950 MLK Ave,13,1,Unknown,2,3,Unknown,55110,5010,10020,40080,N,Moderate,2
+CLM_00698,357808,CUST_00698,VEH_836F0346,2015-01-26,Vehicle Theft,Unknown,Trivial Damage,Police,SC,Springfield,8233 Tree Drive,5,1,YES,1,0,NO,4320,480,480,3360,N,Low,1
+CLM_00699,536052,CUST_00699,VEH_176B2529,2015-03-01,Multi-vehicle Collision,Front Collision,Total Loss,Police,VA,Arlington,4642 Rock Ridge,23,3,YES,2,2,Unknown,68760,11460,5730,51570,Y,High,3
+CLM_00700,873384,CUST_00700,VEH_E0E52521,2015-02-06,Multi-vehicle Collision,Front Collision,Major Damage,Other,WV,Arlington,7733 Britain Lane,1,2,NO,2,1,Unknown,74400,14880,7440,52080,Y,High,3
+CLM_00701,790225,CUST_00701,VEH_4577DA5F,2015-02-09,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,NY,Hillsdale,2753 Cherokee Ave,17,4,NO,2,1,NO,35300,3530,3530,28240,Y,Low,1
+CLM_00702,587498,CUST_00702,VEH_635EE5C3,2015-02-05,Parked Car,Unknown,Minor Damage,Unknown,NY,Springfield,3995 Lincoln Hwy,3,1,YES,1,3,Unknown,2640,480,480,1680,N,Low,1
+CLM_00703,639027,CUST_00703,VEH_3D162B50,2015-01-03,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,SC,Columbus,4095 MLK St,17,3,Unknown,1,1,NO,60190,4630,9260,46300,Y,High,3
+CLM_00704,217899,CUST_00704,VEH_BEC269E6,2015-02-24,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,NY,Northbend,5782 Rock Drive,23,3,YES,1,3,NO,41580,3780,7560,30240,Y,Moderate,2
+CLM_00705,589094,CUST_00705,VEH_AF93051E,2015-01-14,Single Vehicle Collision,Side Collision,Minor Damage,Ambulance,NY,Columbus,2900 Sky Drive,13,1,YES,0,0,NO,58500,11700,0,46800,Y,Moderate,2
+CLM_00706,458829,CUST_00706,VEH_EF767602,2015-01-08,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,SC,Riverwood,1515 Pine Lane,17,1,YES,2,3,YES,79320,13220,6610,59490,N,High,3
+CLM_00707,626208,CUST_00707,VEH_D8BAE553,2015-02-14,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,NY,Arlington,4876 Washington Drive,2,1,YES,0,2,Unknown,82610,7510,7510,67590,Y,Severe,4
+CLM_00708,315041,CUST_00708,VEH_1053E443,2015-01-23,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,SC,Hillsdale,5779 2nd Lane,23,3,NO,1,3,Unknown,78600,13100,19650,45850,Y,High,3
+CLM_00709,283267,CUST_00709,VEH_0914320C,2015-01-05,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,SC,Columbus,6706 Francis Drive,17,1,NO,1,2,Unknown,51390,5710,5710,39970,Y,Moderate,2
+CLM_00710,442494,CUST_00710,VEH_6FDEB720,2015-02-19,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,NC,Springfield,6384 5th Ridge,3,1,NO,1,0,NO,70200,7020,7020,56160,Y,High,3
+CLM_00711,159243,CUST_00711,VEH_264C121B,2015-02-07,Parked Car,Unknown,Minor Damage,Unknown,SC,Riverwood,3006 Lincoln Ridge,16,1,NO,2,1,NO,4900,490,1470,2940,N,Low,1
+CLM_00712,669800,CUST_00712,VEH_E58EE7CB,2015-02-07,Multi-vehicle Collision,Side Collision,Major Damage,Other,PA,Hillsdale,5352 Lincoln Drive,13,3,Unknown,1,3,NO,66480,5540,11080,49860,Y,High,3
+CLM_00713,520179,CUST_00713,VEH_2429CFF2,2015-01-20,Single Vehicle Collision,Rear Collision,Major Damage,Fire,NC,Riverwood,6110 Rock Ridge,8,1,NO,2,1,NO,50380,4580,9160,36640,Y,Moderate,2
+CLM_00714,607974,CUST_00714,VEH_558A0DBB,2015-02-18,Single Vehicle Collision,Front Collision,Major Damage,Fire,SC,Columbus,7797 Tree Ridge,23,1,YES,0,2,Unknown,64350,9900,9900,44550,N,High,3
+CLM_00715,465065,CUST_00715,VEH_C8F0F943,2015-01-11,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,NC,Springfield,4910 1st Lane,15,3,YES,2,3,YES,55400,5540,11080,38780,Y,Moderate,2
+CLM_00716,369941,CUST_00716,VEH_73B7AC64,2015-01-22,Single Vehicle Collision,Front Collision,Total Loss,Other,NY,Columbus,8766 Lincoln Lane,3,1,NO,2,2,YES,49900,4990,9980,34930,N,Moderate,2
+CLM_00717,447226,CUST_00717,VEH_129D41C2,2015-02-23,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,WV,Northbrook,6399 Oak Drive,4,3,NO,0,3,YES,74880,12480,12480,49920,N,High,3
+CLM_00718,831668,CUST_00718,VEH_4E683737,2015-01-15,Single Vehicle Collision,Front Collision,Minor Damage,Other,NY,Northbend,3127 Flute St,8,1,YES,0,0,YES,105820,16280,16280,73260,N,Severe,4
+CLM_00719,922937,CUST_00719,VEH_34294169,2015-02-20,Vehicle Theft,Unknown,Trivial Damage,Police,PA,Northbend,8920 Best Ave,21,1,NO,1,0,YES,7150,1300,650,5200,N,Low,1
+CLM_00720,640474,CUST_00720,VEH_1053E443,2015-01-19,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,SC,Northbrook,7314 Tree Drive,23,1,YES,0,0,NO,55800,11160,11160,33480,N,Moderate,2
+CLM_00721,153298,CUST_00721,VEH_FE6FC21F,2015-01-10,Parked Car,Unknown,Trivial Damage,Unknown,NY,Riverwood,8872 Oak Ridge,8,1,Unknown,1,3,YES,5830,1060,1060,3710,N,Low,1
+CLM_00722,334749,CUST_00722,VEH_1424A99E,2015-01-16,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,WV,Riverwood,5022 1st St,21,1,YES,2,1,NO,85900,17180,17180,51540,Y,Severe,4
+CLM_00723,221283,CUST_00723,VEH_E2DA80BE,2015-02-12,Parked Car,Unknown,Minor Damage,Police,OH,Columbus,3423 Francis Ave,5,1,NO,2,3,NO,7110,790,1580,4740,N,Low,1
+CLM_00724,961496,CUST_00724,VEH_2429CFF2,2015-01-23,Multi-vehicle Collision,Side Collision,Total Loss,Fire,WV,Columbus,9529 4th Drive,12,3,NO,0,0,YES,36960,6720,3360,26880,N,Low,1
+CLM_00725,804751,CUST_00725,VEH_D26EA102,2015-02-13,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,VA,Northbrook,1818 Tree St,7,3,Unknown,2,0,YES,64400,6440,6440,51520,N,High,3
+CLM_00726,369226,CUST_00726,VEH_CAC70E88,2015-01-27,Parked Car,Unknown,Minor Damage,Unknown,NC,Northbend,4431 Rock St,0,1,NO,1,3,YES,1920,480,0,1440,N,Low,1
+CLM_00727,691115,CUST_00727,VEH_B511BF2C,2015-02-14,Single Vehicle Collision,Rear Collision,Major Damage,Police,SC,Northbend,4782 Sky Lane,14,1,YES,0,1,YES,86130,15660,7830,62640,Y,Severe,4
+CLM_00728,713172,CUST_00728,VEH_AED569AA,2015-02-01,Single Vehicle Collision,Side Collision,Major Damage,Fire,VA,Northbrook,7112 Weaver Ave,13,1,Unknown,2,3,Unknown,82170,14940,7470,59760,Y,Severe,4
+CLM_00729,621756,CUST_00729,VEH_088583CA,2015-02-23,Single Vehicle Collision,Front Collision,Major Damage,Fire,WV,Hillsdale,4020 Best Drive,1,1,Unknown,1,0,YES,50300,10060,5030,35210,Y,Moderate,2
+CLM_00730,615116,CUST_00730,VEH_EF95EDB7,2015-01-20,Single Vehicle Collision,Side Collision,Major Damage,Police,SC,Riverwood,2037 5th Drive,23,1,NO,0,0,NO,44200,4420,8840,30940,N,Moderate,2
+CLM_00731,947598,CUST_00731,VEH_C578891D,2015-01-08,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,VA,Northbrook,4699 Texas Ridge,1,1,Unknown,2,2,YES,66660,6060,6060,54540,N,High,3
+CLM_00732,658002,CUST_00732,VEH_DE48969F,2015-02-23,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,SC,Riverwood,1832 Elm Hwy,9,1,YES,2,3,NO,78320,7120,14240,56960,N,High,3
+CLM_00733,374545,CUST_00733,VEH_6044A81C,2015-02-04,Single Vehicle Collision,Rear Collision,Total Loss,Fire,WV,Columbus,5226 Maple St,3,1,Unknown,0,1,NO,105040,16160,16160,72720,N,Severe,4
+CLM_00734,805806,CUST_00734,VEH_176B36C7,2015-02-09,Single Vehicle Collision,Side Collision,Minor Damage,Fire,NY,Hillsdale,3771 4th St,0,1,NO,2,1,Unknown,50700,5070,5070,40560,N,Moderate,2
+CLM_00735,235097,CUST_00735,VEH_264C121B,2015-02-18,Multi-vehicle Collision,Front Collision,Total Loss,Fire,WV,Northbend,8701 5th Lane,13,3,NO,1,1,NO,51210,11380,5690,34140,N,Moderate,2
+CLM_00736,290971,CUST_00736,VEH_3494D0CD,2015-02-10,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,SC,Hillsdale,7574 4th St,18,3,NO,2,1,Unknown,51840,8640,8640,34560,N,Moderate,2
+CLM_00737,180286,CUST_00737,VEH_1A2E91E5,2015-01-20,Multi-vehicle Collision,Front Collision,Total Loss,Ambulance,NC,Riverwood,1989 Solo Lane,17,3,Unknown,2,3,YES,52800,5280,5280,42240,N,Moderate,2
+CLM_00738,662088,CUST_00738,VEH_600D9F48,2015-01-27,Single Vehicle Collision,Front Collision,Minor Damage,Fire,WV,Springfield,6331 MLK Ave,11,1,Unknown,0,0,YES,55200,9200,13800,32200,N,Moderate,2
+CLM_00739,884365,CUST_00739,VEH_F0DA56E4,2015-01-21,Vehicle Theft,Unknown,Minor Damage,Unknown,WV,Riverwood,8453 Elm St,0,1,YES,0,3,NO,9100,1400,1400,6300,N,Low,1
+CLM_00740,178081,CUST_00740,VEH_CC19A66A,2015-02-18,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,WV,Riverwood,1422 Flute Ave,14,3,Unknown,1,3,Unknown,67600,13520,6760,47320,N,High,3
+CLM_00741,507452,CUST_00741,VEH_C82B8C77,2015-02-26,Single Vehicle Collision,Rear Collision,Minor Damage,Other,NC,Columbus,5058 4th Lane,4,1,NO,1,2,NO,40800,6800,6800,27200,N,Moderate,2
+CLM_00742,990624,CUST_00742,VEH_CA1F6A7B,2015-01-29,Multi-vehicle Collision,Side Collision,Major Damage,Other,WV,Springfield,3098 Oak Lane,2,3,NO,2,1,YES,84500,13000,13000,58500,Y,Severe,4
+CLM_00743,892148,CUST_00743,VEH_77254294,2015-02-08,Multi-vehicle Collision,Front Collision,Major Damage,Other,SC,Arlington,9103 MLK Lane,9,3,YES,2,2,YES,71610,13020,6510,52080,Y,High,3
+CLM_00744,398683,CUST_00744,VEH_173B5399,2015-01-19,Multi-vehicle Collision,Rear Collision,Major Damage,Other,SC,Arlington,8624 Francis Ave,21,4,Unknown,0,2,NO,60600,6060,12120,42420,Y,High,3
+CLM_00745,605100,CUST_00745,VEH_6B03CACC,2015-02-08,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,NC,Riverwood,2905 Embaracadero Drive,0,3,NO,2,3,NO,81240,6770,20310,54160,Y,Severe,4
+CLM_00746,143109,CUST_00746,VEH_DC6CC044,2015-01-07,Multi-vehicle Collision,Side Collision,Total Loss,Fire,WV,Springfield,3443 Maple Ridge,17,3,YES,0,3,NO,29300,2930,5860,20510,N,Low,1
+CLM_00747,230223,CUST_00747,VEH_0DA16D5D,2015-02-13,Multi-vehicle Collision,Side Collision,Total Loss,Fire,WV,Northbend,1618 Maple Hwy,21,3,NO,1,1,YES,76450,6950,13900,55600,N,High,3
+CLM_00748,769602,CUST_00748,VEH_0209F113,2015-02-15,Multi-vehicle Collision,Side Collision,Major Damage,Fire,NY,Northbrook,3751 Tree Hwy,20,3,YES,0,3,Unknown,49400,9880,4940,34580,N,Moderate,2
+CLM_00749,420815,CUST_00749,VEH_9819DB25,2015-02-14,Single Vehicle Collision,Side Collision,Total Loss,Ambulance,SC,Northbrook,6848 Elm Hwy,5,1,NO,0,1,Unknown,90530,16460,16460,57610,N,Severe,4
+CLM_00750,973546,CUST_00750,VEH_2C582381,2015-01-31,Vehicle Theft,Unknown,Minor Damage,Police,WV,Northbrook,4237 4th St,7,1,NO,2,1,NO,8030,1460,730,5840,N,Low,1
+CLM_00751,608039,CUST_00751,VEH_F7FF6DDE,2015-01-28,Single Vehicle Collision,Side Collision,Minor Damage,Fire,NY,Columbus,6581 Rock Ridge,6,1,NO,0,0,YES,63900,6390,6390,51120,N,High,3
+CLM_00752,250162,CUST_00752,VEH_167C2580,2015-03-01,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,NC,Northbend,7236 Apache Lane,2,4,YES,0,2,NO,38640,4830,4830,28980,N,Low,1
+CLM_00753,786432,CUST_00753,VEH_821DAE5A,2015-01-10,Multi-vehicle Collision,Rear Collision,Total Loss,Other,NY,Columbus,3846 4th Hwy,19,3,Unknown,1,1,YES,41490,9220,4610,27660,N,Moderate,2
+CLM_00754,445195,CUST_00754,VEH_763D93DC,2015-02-25,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,VA,Springfield,5028 Maple Ridge,21,3,YES,2,0,Unknown,79090,14380,7190,57520,N,High,3
+CLM_00755,938634,CUST_00755,VEH_66C49ECC,2015-01-30,Multi-vehicle Collision,Side Collision,Major Damage,Police,WV,Springfield,7426 Rock Drive,3,3,Unknown,0,0,Unknown,87900,17580,8790,61530,N,Severe,4
+CLM_00756,482495,CUST_00756,VEH_04C4DBE5,2015-02-06,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,WV,Columbus,5771 Best St,22,1,Unknown,2,3,YES,53400,5340,5340,42720,N,Moderate,2
+CLM_00757,796005,CUST_00757,VEH_AF93051E,2015-02-08,Single Vehicle Collision,Rear Collision,Total Loss,Fire,SC,Springfield,9818 Cherokee Ave,22,1,YES,2,3,NO,52030,9460,9460,33110,N,Moderate,2
+CLM_00758,910604,CUST_00758,VEH_DE297744,2015-01-13,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,VA,Arlington,7819 2nd Ave,16,1,NO,0,2,NO,82060,14920,7460,59680,N,Severe,4
+CLM_00759,327488,CUST_00759,VEH_9F6DC3B3,2015-01-18,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,NY,Northbrook,1331 Elm Ridge,0,1,Unknown,0,3,Unknown,48360,8060,8060,32240,N,Moderate,2
+CLM_00760,715202,CUST_00760,VEH_9F6DC3B3,2015-03-01,Multi-vehicle Collision,Side Collision,Minor Damage,Other,NY,Hillsdale,9240 Britain Ave,1,3,Unknown,2,1,Unknown,52290,5810,11620,34860,N,Moderate,2
+CLM_00761,648852,CUST_00761,VEH_3ED1118E,2015-02-02,Multi-vehicle Collision,Rear Collision,Major Damage,Police,SC,Arlington,6668 Andromedia Ridge,19,3,YES,0,3,Unknown,68200,12400,12400,43400,Y,High,3
+CLM_00762,516959,CUST_00762,VEH_264C121B,2015-01-20,Multi-vehicle Collision,Rear Collision,Major Damage,Other,NY,Columbus,5276 2nd Lane,0,3,Unknown,2,1,NO,60750,13500,6750,40500,Y,High,3
+CLM_00763,984456,CUST_00763,VEH_2706109C,2015-01-24,Multi-vehicle Collision,Front Collision,Major Damage,Fire,SC,Arlington,2889 Weaver St,2,3,Unknown,0,2,YES,65560,11920,11920,41720,Y,High,3
+CLM_00764,801331,CUST_00764,VEH_AE0BB099,2015-01-04,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Arlington,1879 4th Lane,5,3,YES,1,3,NO,70290,12780,12780,44730,N,High,3
+CLM_00765,786103,CUST_00765,VEH_C3F6032D,2015-01-17,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,SC,Columbus,5499 Elm Hwy,6,1,Unknown,2,0,YES,45000,5000,5000,35000,N,Moderate,2
+CLM_00766,684193,CUST_00766,VEH_6FB92335,2015-02-04,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,VA,Riverwood,8822 Sky St,21,3,YES,2,1,Unknown,61800,12360,6180,43260,N,High,3
+CLM_00767,247505,CUST_00767,VEH_0EF8E582,2015-02-14,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,NY,Columbus,4254 Best Ridge,11,3,YES,0,0,NO,64570,5870,11740,46960,N,High,3
+CLM_00768,259792,CUST_00768,VEH_AFD5DEDC,2015-01-07,Single Vehicle Collision,Rear Collision,Minor Damage,Other,VA,Springfield,5812 Weaver Ave,3,1,YES,2,0,YES,70500,7050,14100,49350,N,High,3
+CLM_00769,185124,CUST_00769,VEH_BB792678,2015-02-02,Multi-vehicle Collision,Side Collision,Total Loss,Police,SC,Northbrook,7155 Apache Drive,4,3,Unknown,2,1,YES,57900,17370,5790,34740,N,Moderate,2
+CLM_00770,760700,CUST_00770,VEH_7C713157,2015-01-12,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,WV,Northbrook,1376 Pine St,2,3,NO,1,0,NO,57860,5260,10520,42080,N,Moderate,2
+CLM_00771,362407,CUST_00771,VEH_AED569AA,2015-01-01,Single Vehicle Collision,Side Collision,Minor Damage,Fire,VA,Northbrook,3340 3rd Hwy,22,1,Unknown,1,1,NO,37800,8400,4200,25200,N,Low,1
+CLM_00772,389525,CUST_00772,VEH_BFF87233,2015-02-22,Single Vehicle Collision,Front Collision,Total Loss,Ambulance,NY,Northbend,3097 4th Drive,8,1,Unknown,1,3,YES,63300,6330,6330,50640,N,High,3
+CLM_00773,179538,CUST_00773,VEH_26CC36E3,2015-01-16,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,WV,Northbrook,1916 Elm St,14,3,YES,0,1,YES,44200,8840,4420,30940,N,Moderate,2
+CLM_00774,265437,CUST_00774,VEH_5E339718,2015-01-28,Multi-vehicle Collision,Side Collision,Minor Damage,Police,WV,Arlington,8917 Cherokee Lane,14,4,NO,1,0,YES,31680,3520,3520,24640,N,Low,1
+CLM_00775,266247,CUST_00775,VEH_4E683737,2015-01-23,Parked Car,Unknown,Trivial Damage,Police,WV,Northbrook,8492 Weaver Hwy,5,1,YES,1,2,Unknown,100,10,20,70,N,Low,1
+CLM_00776,921851,CUST_00776,VEH_877CDF7F,2015-02-25,Single Vehicle Collision,Front Collision,Minor Damage,Fire,WV,Columbus,3753 Francis Lane,18,1,NO,2,1,NO,56340,6260,6260,43820,N,Moderate,2
+CLM_00777,488724,CUST_00777,VEH_0A0E58A2,2015-02-11,Multi-vehicle Collision,Rear Collision,Total Loss,Police,NC,Springfield,4545 4th Ridge,20,3,Unknown,0,0,YES,69740,6340,6340,57060,N,High,3
+CLM_00778,192524,CUST_00778,VEH_34294169,2015-01-03,Multi-vehicle Collision,Front Collision,Total Loss,Police,WV,Springfield,2272 Embaracadero Drive,0,3,YES,2,2,YES,60480,5040,15120,40320,N,High,3
+CLM_00779,338070,CUST_00779,VEH_4A037BFA,2015-01-30,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NC,Hillsdale,5341 5th Ave,1,3,Unknown,2,1,NO,80880,6740,13480,60660,N,Severe,4
+CLM_00780,865607,CUST_00780,VEH_B511BF2C,2015-01-18,Single Vehicle Collision,Front Collision,Total Loss,Fire,WV,Hillsdale,7745 Washington Ridge,10,1,Unknown,1,2,YES,49390,8980,4490,35920,N,Moderate,2
+CLM_00781,963285,CUST_00781,VEH_6C138B50,2015-01-04,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,NC,Riverwood,1275 4th Ridge,12,1,NO,0,3,Unknown,69360,11560,11560,46240,N,High,3
+CLM_00782,728491,CUST_00782,VEH_8DCE69F9,2015-01-20,Vehicle Theft,Unknown,Minor Damage,Unknown,NY,Springfield,4857 Weaver St,6,1,NO,0,1,Unknown,3740,680,680,2380,N,Low,1
+CLM_00783,553436,CUST_00783,VEH_592133F8,2015-02-12,Parked Car,Unknown,Trivial Damage,Unknown,NY,Hillsdale,8211 Sky Hwy,1,1,NO,0,1,NO,5060,460,920,3680,N,Low,1
+CLM_00784,440616,CUST_00784,VEH_0B7534ED,2015-02-19,Multi-vehicle Collision,Front Collision,Total Loss,Police,WV,Columbus,8617 Best Ave,21,3,NO,0,0,YES,35860,3260,6520,26080,Y,Low,1
+CLM_00785,463237,CUST_00785,VEH_48B63298,2015-02-21,Multi-vehicle Collision,Front Collision,Major Damage,Ambulance,NY,Columbus,9856 Apache St,3,3,YES,2,1,Unknown,50050,7700,3850,38500,Y,Moderate,2
+CLM_00786,753452,CUST_00786,VEH_8C45A08B,2015-02-02,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,NY,Northbend,1951 Best Ave,14,4,YES,0,0,NO,59070,10740,5370,42960,N,Moderate,2
+CLM_00787,920554,CUST_00787,VEH_96D20BEF,2015-02-01,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,SC,Riverwood,1824 5th Lane,19,3,NO,1,2,Unknown,28440,3160,3160,22120,N,Low,1
+CLM_00788,594783,CUST_00788,VEH_600D9F48,2015-01-08,Single Vehicle Collision,Front Collision,Major Damage,Fire,OH,Springfield,7393 Washington St,7,1,YES,2,1,YES,45540,8280,8280,28980,Y,Moderate,2
+CLM_00789,725330,CUST_00789,VEH_4F55B6BB,2015-01-16,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,VA,Arlington,1386 Britain St,0,1,Unknown,0,0,YES,38700,7740,3870,27090,N,Low,1
+CLM_00790,607259,CUST_00790,VEH_ECB72031,2015-02-20,Parked Car,Unknown,Trivial Damage,Unknown,SC,Northbrook,7928 Maple Ridge,6,1,YES,2,1,YES,5830,1060,530,4240,N,Low,1
+CLM_00791,979336,CUST_00791,VEH_C16C74D1,2015-01-30,Single Vehicle Collision,Rear Collision,Total Loss,Other,NY,Northbend,1546 Cherokee Ave,0,1,YES,0,2,Unknown,57240,4770,9540,42930,Y,Moderate,2
+CLM_00792,865201,CUST_00792,VEH_30180FF6,2015-01-19,Multi-vehicle Collision,Rear Collision,Total Loss,Police,VA,Riverwood,2003 2nd Hwy,9,3,YES,0,3,NO,46200,4200,8400,33600,N,Moderate,2
+CLM_00793,140977,CUST_00793,VEH_06EDF3C0,2015-02-25,Single Vehicle Collision,Side Collision,Total Loss,Ambulance,NY,Columbus,9418 5th Hwy,23,1,YES,0,1,NO,57700,5770,5770,46160,N,Moderate,2
+CLM_00794,787351,CUST_00794,VEH_E42F38CF,2015-01-24,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,WV,Northbrook,8770 1st Lane,13,3,NO,2,0,NO,56160,4680,9360,42120,N,Moderate,2
+CLM_00795,272330,CUST_00795,VEH_38D1A370,2015-01-16,Multi-vehicle Collision,Side Collision,Total Loss,Fire,WV,Columbus,1087 Flute Drive,0,3,Unknown,0,3,YES,44400,5550,5550,33300,N,Moderate,2
+CLM_00796,728025,CUST_00796,VEH_821DAE5A,2015-01-12,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,NY,Hillsdale,2217 Tree Lane,7,1,Unknown,2,3,Unknown,92730,16860,8430,67440,Y,Severe,4
+CLM_00797,804608,CUST_00797,VEH_D08CED69,2015-01-04,Single Vehicle Collision,Side Collision,Minor Damage,Fire,NC,Northbrook,6741 Oak Ridge,23,1,YES,0,1,YES,30700,3070,6140,21490,N,Low,1
+CLM_00798,718829,CUST_00798,VEH_E82D9AC2,2015-02-02,Single Vehicle Collision,Side Collision,Major Damage,Fire,NY,Northbrook,2123 MLK Ridge,7,1,NO,2,0,Unknown,56600,11320,5660,39620,N,Moderate,2
+CLM_00799,482404,CUST_00799,VEH_B40F8848,2015-02-01,Parked Car,Unknown,Trivial Damage,Unknown,VA,Hillsdale,4390 4th Drive,20,1,YES,0,1,Unknown,3960,660,660,2640,N,Low,1
+CLM_00800,331170,CUST_00800,VEH_026C933E,2015-02-14,Single Vehicle Collision,Rear Collision,Minor Damage,Police,SC,Arlington,1437 3rd Lane,22,1,YES,0,3,Unknown,34800,3480,6960,24360,N,Low,1
+CLM_00801,753056,CUST_00801,VEH_095A4CC7,2015-02-08,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,NY,Riverwood,1186 Rock St,10,3,Unknown,2,0,YES,79500,7950,7950,63600,N,High,3
+CLM_00802,910365,CUST_00802,VEH_9C577D92,2015-01-22,Single Vehicle Collision,Front Collision,Total Loss,Police,NY,Arlington,4394 Oak St,10,1,Unknown,2,2,NO,56000,5600,5600,44800,N,Moderate,2
+CLM_00803,379268,CUST_00803,VEH_843609F3,2015-01-14,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,NC,Arlington,8368 Cherokee Ave,17,1,YES,1,0,YES,73260,16280,0,56980,Y,High,3
+CLM_00804,362843,CUST_00804,VEH_19DF1078,2015-02-03,Parked Car,Unknown,Trivial Damage,Unknown,WV,Arlington,4905 Best Lane,3,1,YES,2,3,YES,4950,900,450,3600,N,Low,1
+CLM_00805,135400,CUST_00805,VEH_3E31CBDC,2015-01-20,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,WV,Hillsdale,3618 Sky Ave,10,1,NO,0,1,NO,48000,4800,9600,33600,N,Moderate,2
+CLM_00806,798579,CUST_00806,VEH_FDBA8FA3,2015-01-01,Single Vehicle Collision,Side Collision,Major Damage,Fire,SC,Arlington,5459 MLK Ave,1,1,YES,0,1,YES,52200,10440,5220,36540,N,Moderate,2
+CLM_00807,250833,CUST_00807,VEH_83F1BDB3,2015-02-02,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,NY,Springfield,1371 Texas Lane,1,3,NO,2,3,Unknown,73800,12300,12300,49200,N,High,3
+CLM_00808,824116,CUST_00808,VEH_1C7EA504,2015-01-23,Single Vehicle Collision,Side Collision,Total Loss,Fire,NC,Northbend,2654 Embaracadero St,7,1,Unknown,1,2,NO,78200,15640,7820,54740,N,High,3
+CLM_00809,322613,CUST_00809,VEH_16D6C8E1,2015-01-26,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,VA,Northbend,2123 Texas Ave,19,1,Unknown,2,3,NO,55200,13800,9200,32200,Y,Moderate,2
+CLM_00810,871305,CUST_00810,VEH_4E4C255D,2015-01-02,Multi-vehicle Collision,Side Collision,Total Loss,Other,NY,Northbend,4538 Flute Hwy,3,3,NO,0,2,YES,57060,6340,6340,44380,N,Moderate,2
+CLM_00811,488037,CUST_00811,VEH_D302EC16,2015-02-25,Vehicle Theft,Unknown,Minor Damage,Unknown,WV,Arlington,4434 Weaver St,3,1,NO,0,3,YES,4680,520,520,3640,N,Low,1
+CLM_00812,485813,CUST_00812,VEH_E2DA80BE,2015-01-15,Single Vehicle Collision,Front Collision,Minor Damage,Ambulance,VA,Hillsdale,2798 1st Ave,23,1,NO,2,0,YES,53100,5310,5310,42480,Y,Moderate,2
+CLM_00813,886473,CUST_00813,VEH_C3324357,2015-02-09,Vehicle Theft,Unknown,Minor Damage,Unknown,WV,Springfield,2809 Francis Lane,7,1,Unknown,1,2,NO,3520,640,320,2560,N,Low,1
+CLM_00814,907113,CUST_00814,VEH_AA91E66E,2015-01-16,Multi-vehicle Collision,Front Collision,Total Loss,Ambulance,VA,Riverwood,7281 Oak St,0,3,NO,0,1,YES,72900,14580,14580,43740,N,High,3
+CLM_00815,833321,CUST_00815,VEH_A19A4A0B,2015-02-01,Single Vehicle Collision,Rear Collision,Total Loss,Police,SC,Arlington,9878 Washington Ave,10,1,Unknown,0,1,NO,70700,7070,14140,49490,N,High,3
+CLM_00816,521592,CUST_00816,VEH_1A2E91E5,2015-02-10,Multi-vehicle Collision,Side Collision,Minor Damage,Other,SC,Columbus,2537 5th Ave,4,4,Unknown,0,0,Unknown,60170,5470,10940,43760,N,High,3
+CLM_00817,254837,CUST_00817,VEH_A6B2670B,2015-01-03,Single Vehicle Collision,Rear Collision,Major Damage,Other,SC,Columbus,8493 Apache Drive,16,1,Unknown,1,1,Unknown,74800,13600,6800,54400,Y,High,3
+CLM_00818,634499,CUST_00818,VEH_9C577D92,2015-01-01,Vehicle Theft,Unknown,Trivial Damage,Police,WV,Northbend,2878 Britain Hwy,3,1,YES,2,0,Unknown,4100,820,410,2870,N,Low,1
+CLM_00819,574707,CUST_00819,VEH_6C138B50,2015-02-23,Single Vehicle Collision,Side Collision,Minor Damage,Other,SC,Columbus,2862 Tree Ridge,5,1,YES,0,3,Unknown,61490,5590,11180,44720,N,High,3
+CLM_00820,476839,CUST_00820,VEH_F9F60BF2,2015-01-28,Vehicle Theft,Unknown,Trivial Damage,Unknown,VA,Hillsdale,4453 Best Ave,14,1,Unknown,0,0,Unknown,7200,720,1440,5040,N,Low,1
+CLM_00821,149601,CUST_00821,VEH_ECB72031,2015-02-22,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,NY,Arlington,5191 4th St,7,3,Unknown,0,0,Unknown,45100,8200,4100,32800,N,Moderate,2
+CLM_00822,630683,CUST_00822,VEH_89F85C39,2015-01-03,Single Vehicle Collision,Front Collision,Minor Damage,Police,WV,Northbend,1364 Best St,16,1,Unknown,2,3,YES,66660,12120,6060,48480,N,High,3
+CLM_00823,500639,CUST_00823,VEH_11458FCC,2015-01-10,Single Vehicle Collision,Front Collision,Major Damage,Police,NC,Northbrook,8946 2nd Drive,6,1,NO,2,2,YES,76400,15280,7640,53480,Y,High,3
+CLM_00824,352120,CUST_00824,VEH_BB0B2C1B,2015-01-25,Single Vehicle Collision,Rear Collision,Total Loss,Ambulance,PA,Riverwood,3726 MLK Hwy,10,1,YES,1,1,NO,58300,10600,10600,37100,N,Moderate,2
+CLM_00825,569245,CUST_00825,VEH_BE536E45,2015-01-10,Single Vehicle Collision,Front Collision,Total Loss,Police,SC,Riverwood,2820 Britain St,19,1,Unknown,1,1,Unknown,57310,5210,10420,41680,N,Moderate,2
+CLM_00826,907012,CUST_00826,VEH_157BCCE4,2015-01-28,Single Vehicle Collision,Front Collision,Minor Damage,Fire,NY,Arlington,2646 MLK Drive,10,1,Unknown,0,1,Unknown,53100,5900,5900,41300,N,Moderate,2
+CLM_00827,700074,CUST_00827,VEH_EF95EDB7,2015-02-18,Multi-vehicle Collision,Side Collision,Total Loss,Ambulance,WV,Riverwood,6256 Elm St,6,3,NO,1,1,Unknown,74700,14940,7470,52290,N,High,3
+CLM_00828,866805,CUST_00828,VEH_A167F55D,2015-01-24,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,SC,Riverwood,9724 Maple St,12,3,NO,2,2,NO,60500,12100,6050,42350,N,High,3
+CLM_00829,951863,CUST_00829,VEH_851FA44D,2015-01-20,Multi-vehicle Collision,Side Collision,Total Loss,Other,NC,Riverwood,7397 4th Drive,10,3,YES,2,3,NO,84920,7720,15440,61760,Y,Severe,4
+CLM_00830,211578,CUST_00830,VEH_678F7F71,2015-01-10,Single Vehicle Collision,Side Collision,Total Loss,Police,PA,Northbrook,3488 Flute Lane,0,1,NO,2,0,NO,61050,5550,11100,44400,N,High,3
+CLM_00831,357394,CUST_00831,VEH_6870D212,2015-01-07,Multi-vehicle Collision,Rear Collision,Major Damage,Police,NY,Hillsdale,9082 3rd Lane,12,3,YES,2,0,Unknown,69080,12560,6280,50240,Y,High,3
+CLM_00832,863749,CUST_00832,VEH_5C419F94,2015-01-16,Vehicle Theft,Unknown,Minor Damage,Unknown,VA,Arlington,1941 5th Ridge,10,1,YES,1,3,YES,4560,760,380,3420,N,Low,1
+CLM_00833,596914,CUST_00833,VEH_1497ABE3,2015-01-01,Multi-vehicle Collision,Rear Collision,Total Loss,Police,WV,Northbend,5333 MLK Lane,3,4,NO,0,1,Unknown,67800,11300,11300,45200,N,High,3
+CLM_00834,684653,CUST_00834,VEH_F5FA2BF7,2015-01-07,Vehicle Theft,Unknown,Minor Damage,Police,SC,Riverwood,4577 Sky Hwy,21,1,YES,1,1,YES,5600,1120,560,3920,N,Low,1
+CLM_00835,528259,CUST_00835,VEH_82249365,2015-02-17,Vehicle Theft,Unknown,Minor Damage,Unknown,NC,Northbrook,4814 Lincoln Lane,6,1,Unknown,0,2,Unknown,9000,900,1800,6300,N,Low,1
+CLM_00836,797636,CUST_00836,VEH_1A2E91E5,2015-02-26,Single Vehicle Collision,Rear Collision,Total Loss,Police,VA,Northbend,2381 1st Hwy,0,1,NO,0,1,YES,85320,21330,7110,56880,N,Severe,4
+CLM_00837,326180,CUST_00837,VEH_46C0E8D5,2015-01-31,Vehicle Theft,Unknown,Trivial Damage,Unknown,NC,Arlington,6939 3rd Hwy,6,1,NO,0,3,YES,5940,540,1080,4320,Y,Low,1
+CLM_00838,620075,CUST_00838,VEH_E38FDF3E,2015-02-27,Multi-vehicle Collision,Side Collision,Major Damage,Fire,SC,Arlington,5269 Flute Hwy,20,3,YES,1,1,Unknown,51370,9340,4670,37360,Y,Moderate,2
+CLM_00839,965187,CUST_00839,VEH_16410BC6,2015-03-01,Single Vehicle Collision,Rear Collision,Major Damage,Police,SC,Northbrook,7197 2nd Drive,4,1,NO,2,2,YES,51600,10320,5160,36120,N,Moderate,2
+CLM_00840,516182,CUST_00840,VEH_B1DEFA88,2015-02-13,Parked Car,Unknown,Trivial Damage,Unknown,SC,Arlington,1741 Best Ridge,9,1,NO,0,3,Unknown,5400,600,600,4200,N,Low,1
+CLM_00841,728839,CUST_00841,VEH_103A67B7,2015-01-08,Multi-vehicle Collision,Rear Collision,Minor Damage,Fire,SC,Northbrook,9148 4th Hwy,20,3,Unknown,1,0,YES,48870,5430,5430,38010,N,Moderate,2
+CLM_00842,771509,CUST_00842,VEH_E2C46221,2015-02-05,Vehicle Theft,Unknown,Minor Damage,Police,WV,Springfield,4279 Solo Drive,7,1,NO,2,1,Unknown,5590,860,860,3870,N,Low,1
+CLM_00843,264221,CUST_00843,VEH_114CBB23,2015-02-20,Multi-vehicle Collision,Front Collision,Major Damage,Other,NY,Springfield,9177 Texas Ave,18,3,Unknown,0,2,Unknown,54960,6870,0,48090,Y,Moderate,2
+CLM_00844,602704,CUST_00844,VEH_1E291A0C,2015-01-24,Multi-vehicle Collision,Side Collision,Minor Damage,Police,VA,Northbrook,5969 Francis St,0,3,NO,1,3,Unknown,39800,7960,3980,27860,N,Low,1
+CLM_00845,672416,CUST_00845,VEH_0437DA26,2015-01-31,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,SC,Columbus,9942 Tree Ave,11,3,Unknown,0,1,Unknown,56160,6240,6240,43680,Y,Moderate,2
+CLM_00846,545506,CUST_00846,VEH_589E3499,2015-01-23,Single Vehicle Collision,Side Collision,Total Loss,Fire,VA,Hillsdale,5474 Weaver Hwy,13,1,NO,0,3,Unknown,52700,5270,10540,36890,N,Moderate,2
+CLM_00847,777533,CUST_00847,VEH_0209F113,2015-01-11,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,NY,Riverwood,1102 Apache Hwy,19,3,YES,1,3,Unknown,68580,7620,7620,53340,N,High,3
+CLM_00848,953334,CUST_00848,VEH_AF6B0DF2,2015-02-20,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,NY,Springfield,9214 Texas Drive,23,1,YES,1,2,YES,90860,12980,19470,58410,Y,Severe,4
+CLM_00849,369781,CUST_00849,VEH_2C943A36,2015-02-24,Parked Car,Unknown,Trivial Damage,Police,NC,Northbend,8991 Texas Hwy,23,1,NO,0,3,NO,5700,570,570,4560,N,Low,1
+CLM_00850,990998,CUST_00850,VEH_232A5D3E,2015-01-19,Multi-vehicle Collision,Side Collision,Total Loss,Police,NY,Hillsdale,9580 MLK Ave,19,3,YES,2,0,YES,94930,8630,8630,77670,N,Severe,4
+CLM_00851,982678,CUST_00851,VEH_D3C658D5,2015-01-08,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,SC,Northbend,5868 Best Drive,19,1,NO,1,2,NO,46800,4680,9360,32760,Y,Moderate,2
+CLM_00852,646069,CUST_00852,VEH_A0980041,2015-03-01,Multi-vehicle Collision,Side Collision,Total Loss,Fire,NY,Northbend,5318 5th Ave,17,3,NO,2,3,NO,56320,7040,7040,42240,N,Moderate,2
+CLM_00853,331683,CUST_00853,VEH_D507C070,2015-01-21,Single Vehicle Collision,Front Collision,Minor Damage,Fire,WV,Hillsdale,7502 Rock Lane,18,1,NO,1,3,YES,83490,7590,15180,60720,N,Severe,4
+CLM_00854,364055,CUST_00854,VEH_8FBD9E83,2015-02-28,Multi-vehicle Collision,Side Collision,Total Loss,Police,WV,Northbrook,4627 Elm Ridge,17,3,NO,2,2,Unknown,57900,5790,5790,46320,N,Moderate,2
+CLM_00855,521854,CUST_00855,VEH_1D80FA37,2015-01-26,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,SC,Springfield,5584 Britain Lane,11,3,Unknown,1,3,YES,49410,5490,5490,38430,N,Moderate,2
+CLM_00856,737252,CUST_00856,VEH_3C1388FB,2015-01-31,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,WV,Northbend,7002 Oak Hwy,22,3,Unknown,0,1,NO,66200,6620,6620,52960,N,High,3
+CLM_00857,344480,CUST_00857,VEH_DB61944E,2015-02-20,Single Vehicle Collision,Front Collision,Minor Damage,Fire,NY,Columbus,4780 Best Drive,7,1,NO,0,1,NO,64080,10680,10680,42720,N,High,3
+CLM_00858,898519,CUST_00858,VEH_3822FC4F,2015-02-17,Multi-vehicle Collision,Side Collision,Minor Damage,Other,SC,Northbrook,8995 1st Ave,17,3,Unknown,2,3,YES,42500,8500,4250,29750,N,Moderate,2
+CLM_00859,957816,CUST_00859,VEH_F5FA2BF7,2015-02-02,Multi-vehicle Collision,Side Collision,Total Loss,Other,SC,Columbus,5586 2nd St,16,3,NO,2,3,Unknown,48950,8900,4450,35600,N,Moderate,2
+CLM_00860,175960,CUST_00860,VEH_026C933E,2015-02-06,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,NY,Northbend,1589 Best Ave,13,3,NO,1,2,YES,58850,10700,10700,37450,N,Moderate,2
+CLM_00861,489618,CUST_00861,VEH_1A2E91E5,2015-02-11,Multi-vehicle Collision,Side Collision,Minor Damage,Other,NY,Northbrook,1880 Weaver Drive,17,3,YES,0,2,YES,82400,8240,8240,65920,N,Severe,4
+CLM_00862,717044,CUST_00862,VEH_77A4812E,2015-01-25,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,WV,Springfield,7295 Tree Hwy,3,1,YES,2,0,Unknown,54240,6780,6780,40680,N,Moderate,2
+CLM_00863,101421,CUST_00863,VEH_04C4DBE5,2015-02-23,Multi-vehicle Collision,Front Collision,Minor Damage,Other,SC,Arlington,8832 Pine Drive,15,3,Unknown,0,2,Unknown,74200,7420,7420,59360,N,High,3
+CLM_00864,793948,CUST_00864,VEH_E554E68A,2015-01-29,Single Vehicle Collision,Front Collision,Total Loss,Fire,WV,Hillsdale,1620 Oak Ave,16,1,YES,2,1,Unknown,47430,5270,5270,36890,N,Moderate,2
+CLM_00865,737483,CUST_00865,VEH_5A170D0F,2015-01-02,Single Vehicle Collision,Rear Collision,Major Damage,Fire,SC,Hillsdale,3847 Elm Hwy,18,1,Unknown,1,3,YES,68200,13640,6820,47740,Y,High,3
+CLM_00866,695117,CUST_00866,VEH_E92DEAE0,2015-02-06,Single Vehicle Collision,Front Collision,Minor Damage,Fire,NY,Hillsdale,3177 MLK Ridge,18,1,NO,1,0,NO,63900,7100,7100,49700,N,High,3
+CLM_00867,167466,CUST_00867,VEH_C9E25C4A,2015-02-14,Multi-vehicle Collision,Rear Collision,Total Loss,Ambulance,NY,Riverwood,3929 Oak Drive,22,2,NO,0,3,YES,59300,11860,5930,41510,N,Moderate,2
+CLM_00868,664732,CUST_00868,VEH_A9F36E9E,2015-02-04,Multi-vehicle Collision,Front Collision,Minor Damage,Other,SC,Springfield,1469 Lincoln Drive,15,3,NO,1,2,YES,66900,6690,13380,46830,Y,High,3
+CLM_00869,143038,CUST_00869,VEH_06AF20BD,2015-02-12,Multi-vehicle Collision,Rear Collision,Major Damage,Police,OH,Arlington,9719 4th Lane,16,3,YES,1,3,Unknown,40810,3710,7420,29680,Y,Moderate,2
+CLM_00870,979963,CUST_00870,VEH_9501A55D,2015-02-12,Single Vehicle Collision,Front Collision,Total Loss,Fire,NY,Riverwood,3196 Cherokee St,18,1,Unknown,1,0,Unknown,75400,15080,7540,52780,N,High,3
+CLM_00871,467841,CUST_00871,VEH_5F4EF89A,2015-01-28,Parked Car,Unknown,Minor Damage,Unknown,WV,Northbend,8492 Andromedia Ridge,8,1,NO,2,0,YES,4200,420,840,2940,N,Low,1
+CLM_00872,219028,CUST_00872,VEH_BB0B2C1B,2015-01-10,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,NY,Hillsdale,1353 Washington St,23,3,YES,0,0,YES,52650,5850,5850,40950,Y,Moderate,2
+CLM_00873,130156,CUST_00873,VEH_563BBB6C,2015-01-19,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,WV,Hillsdale,6731 Andromedia Hwy,18,1,Unknown,0,2,YES,42240,7680,7680,26880,N,Moderate,2
+CLM_00874,762951,CUST_00874,VEH_FEAC4ADA,2015-01-19,Single Vehicle Collision,Side Collision,Minor Damage,Other,NC,Riverwood,5769 Texas Lane,10,1,YES,1,0,YES,59490,6610,6610,46270,N,Moderate,2
+CLM_00875,376879,CUST_00875,VEH_3853356F,2015-01-28,Single Vehicle Collision,Side Collision,Major Damage,Ambulance,SC,Arlington,2849 Pine Drive,12,1,NO,0,2,NO,44200,4420,4420,35360,Y,Moderate,2
+CLM_00876,599031,CUST_00876,VEH_C6D7846C,2015-02-16,Vehicle Theft,Unknown,Trivial Damage,Police,WV,Springfield,2577 Texas Ridge,5,1,YES,1,2,Unknown,7700,770,1540,5390,N,Low,1
+CLM_00877,676255,CUST_00877,VEH_BE6DD11A,2015-01-08,Multi-vehicle Collision,Front Collision,Total Loss,Other,NY,Northbend,3841 Washington Lane,21,3,Unknown,2,3,Unknown,61440,10240,10240,40960,N,High,3
+CLM_00878,985446,CUST_00878,VEH_D942A331,2015-01-24,Multi-vehicle Collision,Rear Collision,Major Damage,Fire,SC,Columbus,8125 Texas Ridge,17,3,YES,1,3,NO,54400,5440,10880,38080,Y,Moderate,2
+CLM_00879,884180,CUST_00879,VEH_836F0346,2015-02-18,Single Vehicle Collision,Front Collision,Total Loss,Other,NC,Arlington,4826 5th St,4,1,YES,2,1,Unknown,58560,9760,9760,39040,N,Moderate,2
+CLM_00880,571462,CUST_00880,VEH_19CE1962,2015-01-21,Single Vehicle Collision,Front Collision,Major Damage,Fire,VA,Northbrook,1578 5th Lane,11,1,NO,1,1,NO,67300,6730,6730,53840,Y,High,3
+CLM_00881,815883,CUST_00881,VEH_ED217115,2015-01-08,Single Vehicle Collision,Rear Collision,Major Damage,Fire,VA,Hillsdale,6440 Rock Lane,18,1,Unknown,1,3,YES,36740,3340,6680,26720,Y,Low,1
+CLM_00882,258265,CUST_00882,VEH_BCF894B8,2015-02-02,Single Vehicle Collision,Rear Collision,Total Loss,Police,NY,Northbrook,5806 Embaracadero St,12,1,Unknown,0,0,NO,85690,15580,15580,54530,N,Severe,4
+CLM_00883,569714,CUST_00883,VEH_BB792678,2015-03-01,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,WV,Riverwood,1472 4th Drive,18,3,YES,0,3,NO,34160,0,4270,29890,Y,Low,1
+CLM_00884,180008,CUST_00884,VEH_B98762D9,2015-02-04,Single Vehicle Collision,Front Collision,Minor Damage,Fire,WV,Hillsdale,5839 Weaver Lane,16,1,NO,2,2,Unknown,61320,10220,10220,40880,N,High,3
+CLM_00885,633375,CUST_00885,VEH_822B8BEA,2015-02-27,Multi-vehicle Collision,Rear Collision,Total Loss,Police,NC,Columbus,7630 Rock Drive,19,3,YES,0,0,Unknown,79680,13280,13280,53120,N,High,3
+CLM_00886,556538,CUST_00886,VEH_4E683737,2015-02-09,Single Vehicle Collision,Front Collision,Total Loss,Fire,SC,Riverwood,7144 Andromedia St,13,1,NO,1,0,YES,61740,6860,6860,48020,N,High,3
+CLM_00887,669501,CUST_00887,VEH_F6D7A0B1,2015-02-19,Parked Car,Unknown,Minor Damage,Unknown,VA,Arlington,9988 Rock Ridge,4,1,NO,0,0,NO,6400,640,640,5120,N,Low,1
+CLM_00888,963761,CUST_00888,VEH_A464CC1A,2015-01-12,Single Vehicle Collision,Rear Collision,Major Damage,Fire,SC,Northbrook,7544 Washington Ave,8,1,YES,1,2,YES,60600,12120,6060,42420,N,High,3
+CLM_00889,753005,CUST_00889,VEH_0914320C,2015-02-07,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,VA,Hillsdale,7201 Washington Ave,19,3,NO,2,0,NO,56320,10240,5120,40960,N,Moderate,2
+CLM_00890,454758,CUST_00890,VEH_66F30D7F,2015-01-13,Single Vehicle Collision,Side Collision,Total Loss,Ambulance,NC,Northbend,8805 Cherokee Drive,18,1,YES,2,0,NO,52250,9500,4750,38000,N,Moderate,2
+CLM_00891,698589,CUST_00891,VEH_B7439781,2015-01-18,Multi-vehicle Collision,Rear Collision,Total Loss,Other,SC,Arlington,3275 Pine St,9,2,Unknown,0,3,Unknown,53900,5390,10780,37730,N,Moderate,2
+CLM_00892,330119,CUST_00892,VEH_0EF8E582,2015-01-15,Vehicle Theft,Unknown,Trivial Damage,Unknown,WV,Columbus,7785 Lincoln Lane,6,1,Unknown,2,1,NO,2640,220,440,1980,N,Low,1
+CLM_00893,164464,CUST_00893,VEH_16410BC6,2015-02-23,Vehicle Theft,Unknown,Minor Damage,Unknown,NC,Arlington,4994 Lincoln Drive,8,1,YES,0,0,Unknown,8970,1380,1380,6210,N,Low,1
+CLM_00894,927354,CUST_00894,VEH_EF06D24C,2015-02-17,Parked Car,Unknown,Minor Damage,Unknown,NY,Springfield,1298 Maple Hwy,6,1,Unknown,1,3,Unknown,6000,1000,1000,4000,N,Low,1
+CLM_00895,231508,CUST_00895,VEH_EE4BFE69,2015-02-17,Multi-vehicle Collision,Front Collision,Major Damage,Fire,WV,Northbend,2644 MLK Drive,23,3,Unknown,0,3,Unknown,55200,11040,5520,38640,Y,Moderate,2
+CLM_00896,272910,CUST_00896,VEH_A47B0AC8,2015-01-18,Parked Car,Unknown,Trivial Damage,Unknown,SC,Riverwood,5630 1st Drive,13,1,NO,0,3,YES,7260,660,1320,5280,N,Low,1
+CLM_00897,305758,CUST_00897,VEH_0209F113,2015-01-17,Multi-vehicle Collision,Front Collision,Minor Damage,Police,NY,Springfield,6137 MLK St,3,3,NO,2,0,Unknown,64680,11760,11760,41160,N,High,3
+CLM_00898,950542,CUST_00898,VEH_B1DEFA88,2015-02-25,Single Vehicle Collision,Rear Collision,Major Damage,Police,WV,Northbrook,5383 Maple Drive,23,1,NO,0,1,NO,59200,0,11840,47360,N,Moderate,2
+CLM_00899,291544,CUST_00899,VEH_EE4BFE69,2015-01-06,Vehicle Theft,Unknown,Minor Damage,Unknown,NC,Arlington,4460 4th Lane,8,1,YES,1,3,Unknown,4700,470,940,3290,N,Low,1
+CLM_00900,388616,CUST_00900,VEH_F582D279,2015-02-26,Single Vehicle Collision,Side Collision,Total Loss,Other,NY,Columbus,8524 Pine Lane,23,1,YES,0,3,NO,69400,6940,6940,55520,N,High,3
+CLM_00901,577992,CUST_00901,VEH_31663403,2015-02-11,Single Vehicle Collision,Side Collision,Total Loss,Police,NY,Northbrook,8456 1st Ave,23,1,YES,0,0,NO,40500,4050,4050,32400,N,Moderate,2
+CLM_00902,342830,CUST_00902,VEH_44D377B1,2015-02-13,Multi-vehicle Collision,Side Collision,Minor Damage,Fire,SC,Riverwood,3639 Flute Hwy,9,3,NO,2,1,NO,60000,5000,10000,45000,N,High,3
+CLM_00903,491170,CUST_00903,VEH_F4FB97DC,2015-01-10,Single Vehicle Collision,Side Collision,Minor Damage,Other,WV,Riverwood,7900 Sky Hwy,22,1,YES,2,3,NO,67320,11220,11220,44880,N,High,3
+CLM_00904,175553,CUST_00904,VEH_AF5109E2,2015-01-24,Multi-vehicle Collision,Side Collision,Total Loss,Other,VA,Riverwood,7835 Cherokee Hwy,22,3,YES,2,1,YES,75690,8410,8410,58870,N,High,3
+CLM_00905,439341,CUST_00905,VEH_69674509,2015-02-15,Multi-vehicle Collision,Side Collision,Major Damage,Fire,VA,Northbend,1030 Pine Lane,15,3,NO,1,2,Unknown,64300,6430,6430,51440,Y,High,3
+CLM_00906,221186,CUST_00906,VEH_8A136C39,2015-01-09,Multi-vehicle Collision,Rear Collision,Major Damage,Police,SC,Columbus,9278 Francis Ridge,16,3,NO,2,0,YES,64400,6440,6440,51520,N,High,3
+CLM_00907,868031,CUST_00907,VEH_ADDE75EB,2015-01-31,Multi-vehicle Collision,Front Collision,Minor Damage,Fire,WV,Northbend,6604 Apache Drive,17,3,Unknown,1,2,Unknown,97080,16180,16180,64720,N,Severe,4
+CLM_00908,844117,CUST_00908,VEH_FBD82448,2015-02-04,Vehicle Theft,Unknown,Minor Damage,Police,WV,Northbrook,2311 4th St,3,1,YES,1,0,Unknown,5500,500,500,4500,N,Low,1
+CLM_00909,744557,CUST_00909,VEH_0209F113,2015-01-30,Multi-vehicle Collision,Rear Collision,Total Loss,Other,SC,Northbend,9523 Solo Hwy,10,3,Unknown,0,2,NO,30700,3070,6140,21490,N,Low,1
+CLM_00910,159536,CUST_00910,VEH_73D49E51,2015-02-27,Single Vehicle Collision,Side Collision,Minor Damage,Police,PA,Springfield,3171 Andromedia Lane,9,1,NO,1,2,YES,33480,3720,3720,26040,N,Low,1
+CLM_00911,727109,CUST_00911,VEH_0EF8E582,2015-02-05,Multi-vehicle Collision,Front Collision,Total Loss,Police,WV,Northbend,2492 Lincoln Lane,13,2,Unknown,0,1,YES,65430,14540,7270,43620,N,High,3
+CLM_00912,155604,CUST_00912,VEH_176B36C7,2015-01-30,Multi-vehicle Collision,Rear Collision,Major Damage,Police,NC,Northbend,4477 5th Ave,15,3,YES,2,1,YES,42680,3880,7760,31040,Y,Moderate,2
+CLM_00913,608443,CUST_00913,VEH_9501A55D,2015-01-03,Single Vehicle Collision,Side Collision,Minor Damage,Fire,WV,Springfield,6724 Andromedia St,23,1,Unknown,1,1,NO,87780,7980,7980,71820,N,Severe,4
+CLM_00914,117862,CUST_00914,VEH_E36F6476,2015-03-01,Multi-vehicle Collision,Front Collision,Major Damage,Fire,NY,Riverwood,7495 Washington Ave,2,4,YES,0,2,YES,72800,14560,14560,43680,N,High,3
+CLM_00915,991553,CUST_00915,VEH_BA43668E,2015-02-13,Single Vehicle Collision,Rear Collision,Major Damage,Fire,SC,Hillsdale,4291 Sky Hwy,14,1,YES,2,0,Unknown,71190,0,7910,63280,Y,High,3
+CLM_00916,727443,CUST_00916,VEH_2FB7B4CF,2015-02-25,Vehicle Theft,Unknown,Trivial Damage,Unknown,NY,Hillsdale,5650 Rock Ave,7,1,Unknown,1,1,YES,3600,400,400,2800,N,Low,1
+CLM_00917,378587,CUST_00917,VEH_17351391,2015-01-23,Single Vehicle Collision,Side Collision,Major Damage,Other,NY,Columbus,6888 Elm Ridge,23,1,NO,1,3,NO,62640,10440,10440,41760,N,High,3
+CLM_00918,420948,CUST_00918,VEH_D16530EB,2015-02-19,Multi-vehicle Collision,Front Collision,Minor Damage,Ambulance,NY,Northbrook,2352 Sky Drive,7,3,YES,2,1,Unknown,69630,12660,6330,50640,N,High,3
+CLM_00919,457188,CUST_00919,VEH_0DA16D5D,2015-02-08,Multi-vehicle Collision,Rear Collision,Minor Damage,Police,NY,Hillsdale,5280 Pine Ave,8,3,YES,1,0,Unknown,76010,13820,6910,55280,Y,High,3
+CLM_00920,118236,CUST_00920,VEH_51B7E689,2015-02-04,Single Vehicle Collision,Rear Collision,Total Loss,Other,WV,Northbrook,6638 Tree Drive,17,1,NO,1,0,YES,44220,8040,4020,32160,N,Moderate,2
+CLM_00921,987524,CUST_00921,VEH_EFD2FC7A,2015-02-22,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,NY,Northbrook,5678 Lincoln Drive,10,3,NO,0,3,NO,57200,5200,10400,41600,N,Moderate,2
+CLM_00922,490596,CUST_00922,VEH_58C672FE,2015-01-14,Vehicle Theft,Unknown,Minor Damage,Police,WV,Columbus,4496 Pine Lane,9,1,NO,0,3,NO,3080,560,560,1960,N,Low,1
+CLM_00923,524215,CUST_00923,VEH_9F92BAEE,2015-01-06,Single Vehicle Collision,Rear Collision,Total Loss,Other,SC,Hillsdale,8845 5th Ave,2,1,YES,1,0,YES,75790,13780,6890,55120,N,High,3
+CLM_00924,913464,CUST_00924,VEH_9BC0E53B,2015-01-19,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,WV,Riverwood,9317 Apache Ave,18,3,NO,0,1,NO,32670,5940,2970,23760,N,Low,1
+CLM_00925,398484,CUST_00925,VEH_0209F113,2015-01-24,Vehicle Theft,Unknown,Minor Damage,Police,VA,Arlington,8638 3rd Ave,4,1,Unknown,2,3,NO,3870,430,860,2580,N,Low,1
+CLM_00926,752504,CUST_00926,VEH_AED07902,2015-01-27,Single Vehicle Collision,Front Collision,Total Loss,Fire,NY,Columbus,3061 Francis Hwy,12,1,Unknown,0,3,YES,91520,8320,16640,66560,Y,Severe,4
+CLM_00927,449263,CUST_00927,VEH_C9E25C4A,2015-01-13,Single Vehicle Collision,Front Collision,Major Damage,Other,NY,Northbrook,1173 Andromedia Ave,15,1,YES,1,3,YES,74690,6790,13580,54320,Y,High,3
+CLM_00928,844007,CUST_00928,VEH_A1B194DA,2015-01-15,Vehicle Theft,Unknown,Trivial Damage,Police,VA,Springfield,6068 2nd St,9,1,YES,1,3,Unknown,4620,420,840,3360,N,Low,1
+CLM_00929,686522,CUST_00929,VEH_A2612911,2015-02-04,Single Vehicle Collision,Side Collision,Major Damage,Police,SC,Arlington,7937 Weaver Ridge,6,1,YES,0,0,NO,55000,10000,10000,35000,Y,Moderate,2
+CLM_00930,670142,CUST_00930,VEH_7D85EE72,2015-01-04,Multi-vehicle Collision,Rear Collision,Major Damage,Police,SC,Springfield,2823 Weaver Lane,11,4,YES,0,2,NO,59400,13200,6600,39600,Y,Moderate,2
+CLM_00931,607687,CUST_00931,VEH_501E8C8B,2015-01-14,Multi-vehicle Collision,Side Collision,Total Loss,Fire,PA,Columbus,1809 Sky St,13,3,NO,1,1,Unknown,55260,6140,0,49120,N,Moderate,2
+CLM_00932,967713,CUST_00932,VEH_1BE34D9A,2015-01-27,Multi-vehicle Collision,Side Collision,Minor Damage,Other,NC,Springfield,9352 Washington Ave,4,3,Unknown,2,1,YES,51400,5140,10280,35980,N,Moderate,2
+CLM_00933,291902,CUST_00933,VEH_32C5AFC7,2015-02-12,Multi-vehicle Collision,Side Collision,Minor Damage,Ambulance,NY,Columbus,2697 Oak Drive,20,3,YES,1,3,Unknown,48780,5420,10840,32520,N,Moderate,2
+CLM_00934,149839,CUST_00934,VEH_52810D7C,2015-02-03,Multi-vehicle Collision,Rear Collision,Major Damage,Ambulance,VA,Riverwood,1110 4th Drive,0,3,NO,1,3,Unknown,52380,5820,5820,40740,N,Moderate,2
+CLM_00935,840225,CUST_00935,VEH_400A5273,2015-01-26,Multi-vehicle Collision,Side Collision,Total Loss,Other,WV,Hillsdale,7535 5th Lane,18,4,Unknown,2,3,YES,74360,13520,13520,47320,Y,High,3
+CLM_00936,643226,CUST_00936,VEH_1760E0F0,2015-01-09,Single Vehicle Collision,Front Collision,Minor Damage,Police,NY,Northbrook,9043 Maple Hwy,6,1,Unknown,1,0,Unknown,53400,5340,5340,42720,N,Moderate,2
+CLM_00937,535879,CUST_00937,VEH_4624C76C,2015-02-17,Single Vehicle Collision,Front Collision,Total Loss,Police,VA,Hillsdale,3777 Maple Ave,23,1,Unknown,2,2,YES,71800,14360,14360,43080,N,High,3
+CLM_00938,746630,CUST_00938,VEH_5AAA0869,2015-01-16,Single Vehicle Collision,Front Collision,Major Damage,Other,NY,Northbrook,5608 Solo St,4,1,Unknown,0,0,Unknown,68240,8530,0,59710,Y,High,3
+CLM_00939,598308,CUST_00939,VEH_53009EDD,2015-01-12,Multi-vehicle Collision,Rear Collision,Major Damage,Other,SC,Arlington,6981 Weaver St,21,3,Unknown,1,0,Unknown,61050,11100,11100,38850,Y,High,3
+CLM_00940,720356,CUST_00940,VEH_394B999C,2015-01-03,Parked Car,Unknown,Minor Damage,Unknown,NY,Springfield,4369 Maple Lane,7,1,Unknown,1,1,YES,5590,860,860,3870,N,Low,1
+CLM_00941,724752,CUST_00941,VEH_CA1502C8,2015-01-22,Multi-vehicle Collision,Side Collision,Major Damage,Fire,NY,Columbus,6931 Elm St,19,3,Unknown,0,0,Unknown,46860,8520,8520,29820,N,Moderate,2
+CLM_00942,148498,CUST_00942,VEH_CA1502C8,2015-01-13,Parked Car,Unknown,Minor Damage,Unknown,SC,Arlington,7583 Washington Ave,5,1,NO,1,3,NO,4290,780,780,2730,N,Low,1
+CLM_00943,110122,CUST_00943,VEH_1D80FA37,2015-01-31,Multi-vehicle Collision,Front Collision,Minor Damage,Police,NC,Arlington,7552 3rd St,22,3,YES,0,0,NO,78500,15700,7850,54950,N,High,3
+CLM_00944,281388,CUST_00944,VEH_3400C598,2015-02-04,Single Vehicle Collision,Side Collision,Total Loss,Police,SC,Northbrook,1654 Pine St,12,1,YES,1,3,YES,70830,7870,7870,55090,N,High,3
+CLM_00945,728600,CUST_00945,VEH_EF95EDB7,2015-01-20,Multi-vehicle Collision,Front Collision,Total Loss,Police,SC,Springfield,6058 Andromedia Hwy,19,3,NO,0,2,NO,68040,15120,7560,45360,N,High,3
+CLM_00946,231548,CUST_00946,VEH_0F359545,2015-02-07,Single Vehicle Collision,Side Collision,Major Damage,Fire,WV,Hillsdale,6536 MLK Hwy,10,1,Unknown,2,0,Unknown,63600,5300,10600,47700,Y,High,3
+CLM_00947,531160,CUST_00947,VEH_30180FF6,2015-02-05,Single Vehicle Collision,Side Collision,Minor Damage,Other,WV,Columbus,8198 Embaracadero Lane,7,1,NO,0,3,Unknown,43560,4840,4840,33880,N,Moderate,2
+CLM_00948,889003,CUST_00948,VEH_E70AE54A,2015-01-02,Single Vehicle Collision,Front Collision,Total Loss,Police,WV,Hillsdale,3447 Solo Ave,17,1,NO,1,1,NO,60840,13520,6760,40560,N,High,3
+CLM_00949,193213,CUST_00949,VEH_B381B3F6,2015-02-08,Multi-vehicle Collision,Side Collision,Total Loss,Police,WV,Arlington,1806 Weaver Ridge,0,3,Unknown,2,3,YES,68160,11360,11360,45440,N,High,3
+CLM_00950,557218,CUST_00950,VEH_946DFB79,2015-01-13,Parked Car,Unknown,Minor Damage,Unknown,SC,Arlington,7930 Texas Ave,9,1,NO,1,0,NO,5170,940,470,3760,N,Low,1
+CLM_00951,125591,CUST_00951,VEH_9A4248CC,2015-01-16,Single Vehicle Collision,Side Collision,Total Loss,Ambulance,NC,Riverwood,7082 Oak Ridge,21,1,Unknown,0,3,Unknown,57700,5770,5770,46160,N,Moderate,2
+CLM_00952,227244,CUST_00952,VEH_70ABBB28,2015-01-30,Multi-vehicle Collision,Front Collision,Total Loss,Other,VA,Northbend,6357 Texas Lane,22,3,NO,0,2,NO,89520,14920,14920,59680,N,Severe,4
+CLM_00953,791425,CUST_00953,VEH_FFC98131,2015-02-26,Vehicle Theft,Unknown,Minor Damage,Unknown,WV,Hillsdale,9322 Rock Hwy,3,1,NO,1,0,YES,4620,420,840,3360,N,Low,1
+CLM_00954,354455,CUST_00954,VEH_2FD7A2C5,2015-01-27,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,WV,Northbrook,6684 Solo Lane,16,1,YES,0,3,Unknown,45180,5020,5020,35140,N,Moderate,2
+CLM_00955,601042,CUST_00955,VEH_7045B473,2015-01-28,Single Vehicle Collision,Side Collision,Total Loss,Other,NY,Riverwood,4885 Oak Lane,14,1,YES,0,0,NO,45100,9020,4510,31570,N,Moderate,2
+CLM_00956,433663,CUST_00956,VEH_06EDF3C0,2015-02-23,Multi-vehicle Collision,Side Collision,Total Loss,Police,SC,Springfield,7846 Andromedia Drive,21,3,YES,0,3,YES,83160,15120,15120,52920,N,Severe,4
+CLM_00957,471938,CUST_00957,VEH_AED569AA,2015-01-18,Single Vehicle Collision,Rear Collision,Minor Damage,Police,WV,Columbus,3915 Embaracadero St,19,1,NO,2,1,NO,86130,15660,15660,54810,N,Severe,4
+CLM_00958,564654,CUST_00958,VEH_0DA16D5D,2015-02-15,Multi-vehicle Collision,Front Collision,Major Damage,Fire,NC,Hillsdale,4242 Rock Lane,13,3,NO,1,3,NO,48000,9600,4800,33600,N,Moderate,2
+CLM_00959,645723,CUST_00959,VEH_A47B0AC8,2015-02-04,Vehicle Theft,Unknown,Minor Damage,Police,VA,Hillsdale,7405 Oak St,21,1,NO,0,0,YES,3300,600,600,2100,N,Low,1
+CLM_00960,573572,CUST_00960,VEH_DB61944E,2015-01-12,Multi-vehicle Collision,Rear Collision,Minor Damage,Ambulance,NY,Northbend,9633 4th St,11,3,NO,1,2,YES,57200,11440,5720,40040,N,Moderate,2
+CLM_00961,437960,CUST_00961,VEH_4B1E18C7,2015-01-02,Vehicle Theft,Unknown,Trivial Damage,Police,VA,Columbus,3492 Britain St,16,1,Unknown,2,0,Unknown,7590,1380,690,5520,N,Low,1
+CLM_00962,649800,CUST_00962,VEH_164F9D2E,2015-01-27,Single Vehicle Collision,Rear Collision,Total Loss,Police,VA,Arlington,7973 4th St,9,1,NO,0,2,Unknown,80080,12320,12320,55440,N,Severe,4
+CLM_00963,544225,CUST_00963,VEH_E2283693,2015-02-09,Vehicle Theft,Unknown,Minor Damage,Police,WV,Riverwood,3952 Andromedia Lane,8,1,NO,0,0,YES,4800,960,480,3360,N,Low,1
+CLM_00964,390256,CUST_00964,VEH_D1C28CA0,2015-02-06,Vehicle Theft,Unknown,Minor Damage,Police,WV,Springfield,6702 Andromedia St,7,1,Unknown,2,1,YES,3900,390,780,2730,Y,Low,1
+CLM_00965,488597,CUST_00965,VEH_32F77947,2015-01-03,Single Vehicle Collision,Front Collision,Minor Damage,Other,SC,Arlington,5455 Oak Hwy,12,1,Unknown,0,0,NO,90400,9040,9040,72320,N,Severe,4
+CLM_00966,133889,CUST_00966,VEH_6E16B2EC,2015-01-12,Multi-vehicle Collision,Rear Collision,Minor Damage,Other,NC,Columbus,2253 Maple Ave,21,3,YES,0,0,Unknown,62900,6290,12580,44030,N,High,3
+CLM_00967,931901,CUST_00967,VEH_1C0299E7,2015-01-22,Single Vehicle Collision,Rear Collision,Major Damage,Police,NC,Arlington,7897 Lincoln St,4,1,YES,1,2,NO,54200,5420,10840,37940,Y,Moderate,2
+CLM_00968,769475,CUST_00968,VEH_EA472298,2015-01-03,Multi-vehicle Collision,Side Collision,Major Damage,Police,NY,Northbend,8811 Maple Hwy,18,3,NO,2,2,YES,51800,5180,10360,36260,N,Moderate,2
+CLM_00969,844062,CUST_00969,VEH_4B1E18C7,2015-02-23,Vehicle Theft,Unknown,Trivial Damage,Police,SC,Northbend,8167 Apache Ave,7,1,Unknown,2,3,Unknown,6600,600,1200,4800,N,Low,1
+CLM_00970,844129,CUST_00970,VEH_E53FC272,2015-01-22,Single Vehicle Collision,Side Collision,Total Loss,Fire,SC,Northbrook,5475 Rock Lane,13,1,YES,2,0,YES,74140,13480,6740,53920,N,High,3
+CLM_00971,732169,CUST_00971,VEH_7AC41D9B,2015-02-13,Single Vehicle Collision,Front Collision,Total Loss,Fire,VA,Northbend,8215 Flute Drive,0,1,NO,2,1,Unknown,67800,13560,6780,47460,N,High,3
+CLM_00972,221854,CUST_00972,VEH_7318F451,2015-02-08,Single Vehicle Collision,Rear Collision,Major Damage,Fire,NY,Northbend,1320 Flute Lane,22,1,Unknown,1,1,YES,55400,5540,11080,38780,Y,Moderate,2
+CLM_00973,776950,CUST_00973,VEH_9B98B9DB,2015-01-09,Single Vehicle Collision,Rear Collision,Major Damage,Ambulance,SC,Columbus,1229 5th Ave,15,1,YES,2,3,Unknown,49100,9820,4910,34370,Y,Moderate,2
+CLM_00974,291006,CUST_00974,VEH_2429CFF2,2015-02-08,Multi-vehicle Collision,Side Collision,Major Damage,Police,SC,Riverwood,3884 Pine Lane,3,3,NO,2,1,Unknown,98280,15120,7560,75600,Y,Severe,4
+CLM_00975,845751,CUST_00975,VEH_E84B265E,2015-01-10,Multi-vehicle Collision,Rear Collision,Total Loss,Fire,VA,Northbend,7108 Tree St,18,2,YES,0,2,Unknown,66550,6050,12100,48400,N,High,3
+CLM_00976,889764,CUST_00976,VEH_A64EA4C3,2015-01-26,Multi-vehicle Collision,Side Collision,Major Damage,Fire,WV,Arlington,8014 Embaracadero Drive,17,3,Unknown,2,2,Unknown,70400,14080,7040,49280,N,High,3
+CLM_00977,929306,CUST_00977,VEH_D7CD7D97,2015-02-21,Multi-vehicle Collision,Side Collision,Major Damage,Ambulance,WV,Springfield,4937 Flute Drive,18,3,Unknown,1,1,NO,53280,4440,8880,39960,Y,Moderate,2
+CLM_00978,515457,CUST_00978,VEH_F2A4F73D,2015-01-23,Single Vehicle Collision,Front Collision,Total Loss,Other,NY,Columbus,2889 Francis St,11,1,Unknown,2,3,YES,84590,15380,15380,53830,N,Severe,4
+CLM_00979,556270,CUST_00979,VEH_FC1DB300,2015-02-05,Single Vehicle Collision,Rear Collision,Total Loss,Other,NY,Columbus,7504 Flute Drive,17,1,NO,0,2,YES,54560,9920,9920,34720,N,Moderate,2
+CLM_00980,908935,CUST_00980,VEH_A9F36E9E,2015-02-15,Single Vehicle Collision,Rear Collision,Minor Damage,Ambulance,OH,Northbend,7570 Cherokee Drive,12,1,YES,0,2,YES,82170,7470,7470,67230,N,Severe,4
+CLM_00981,525862,CUST_00981,VEH_32C5AFC7,2015-01-08,Multi-vehicle Collision,Front Collision,Total Loss,Police,NY,Northbend,4710 Lincoln Hwy,15,3,Unknown,1,2,NO,61100,6110,12220,42770,N,High,3
+CLM_00982,490514,CUST_00982,VEH_EFD2FC7A,2015-01-01,Multi-vehicle Collision,Front Collision,Minor Damage,Police,NY,Arlington,7511 1st Ave,0,3,Unknown,0,3,YES,51900,5190,10380,36330,Y,Moderate,2
+CLM_00983,774895,CUST_00983,VEH_966C569F,2015-02-26,Parked Car,Unknown,Trivial Damage,Police,SC,Arlington,7042 Maple Ridge,9,1,Unknown,2,1,Unknown,3440,430,430,2580,N,Low,1
+CLM_00984,974522,CUST_00984,VEH_5AAA0869,2015-02-28,Single Vehicle Collision,Side Collision,Total Loss,Ambulance,WV,Springfield,4475 Lincoln Ridge,1,1,YES,2,1,NO,51390,5710,11420,34260,N,Moderate,2
+CLM_00985,669809,CUST_00985,VEH_C34D2BAC,2015-01-13,Single Vehicle Collision,Side Collision,Major Damage,Other,WV,Columbus,9439 MLK St,22,1,Unknown,0,2,Unknown,76900,7690,7690,61520,N,High,3
+CLM_00986,182953,CUST_00986,VEH_B4299E31,2015-02-19,Single Vehicle Collision,Rear Collision,Minor Damage,Other,WV,Riverwood,8269 Sky Hwy,11,1,YES,2,3,Unknown,77000,15400,7700,53900,Y,High,3
+CLM_00987,836349,CUST_00987,VEH_83F994D8,2015-01-13,Single Vehicle Collision,Side Collision,Major Damage,Other,NC,Hillsdale,5663 Oak Lane,10,1,Unknown,0,3,Unknown,60320,9280,9280,41760,Y,High,3
+CLM_00988,591269,CUST_00988,VEH_E16E7FFA,2015-02-17,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,NY,Columbus,4633 5th Lane,5,1,YES,1,1,NO,60700,12140,6070,42490,N,High,3
+CLM_00989,550127,CUST_00989,VEH_BEC269E6,2015-02-15,Multi-vehicle Collision,Rear Collision,Total Loss,Police,SC,Arlington,9682 Cherokee Ridge,3,3,YES,1,2,Unknown,53280,5920,0,47360,N,Moderate,2
+CLM_00990,663190,CUST_00990,VEH_18DDAD84,2015-01-31,Single Vehicle Collision,Rear Collision,Minor Damage,Fire,NY,Northbrook,4755 1st St,18,1,Unknown,2,2,YES,34290,3810,3810,26670,N,Low,1
+CLM_00991,109392,CUST_00991,VEH_B7D88EA2,2015-02-06,Single Vehicle Collision,Rear Collision,Total Loss,Other,WV,Riverwood,5312 Francis Ridge,21,1,NO,0,1,NO,46980,0,5220,41760,N,Moderate,2
+CLM_00992,215278,CUST_00992,VEH_7129B12E,2015-01-23,Multi-vehicle Collision,Front Collision,Major Damage,Fire,OH,Springfield,1705 Weaver St,6,3,YES,1,2,YES,36700,3670,7340,25690,N,Low,1
+CLM_00993,674570,CUST_00993,VEH_4F55B6BB,2015-02-17,Multi-vehicle Collision,Side Collision,Total Loss,Other,OH,Hillsdale,1643 Washington Hwy,20,3,Unknown,0,1,Unknown,60200,6020,6020,48160,N,High,3
+CLM_00994,681486,CUST_00994,VEH_1BE34D9A,2015-01-22,Parked Car,Unknown,Minor Damage,Unknown,SC,Northbend,6516 Solo Drive,6,1,Unknown,1,2,YES,6480,540,1080,4860,N,Low,1
+CLM_00995,941851,CUST_00995,VEH_196D6C8A,2015-02-22,Single Vehicle Collision,Front Collision,Minor Damage,Fire,NC,Northbrook,6045 Andromedia St,20,1,YES,0,1,Unknown,87200,17440,8720,61040,N,Severe,4
+CLM_00996,186934,CUST_00996,VEH_2706109C,2015-01-24,Single Vehicle Collision,Rear Collision,Major Damage,Fire,SC,Northbend,3092 Texas Drive,23,1,YES,2,3,Unknown,108480,18080,18080,72320,N,Severe,4
+CLM_00997,918516,CUST_00997,VEH_9B98B9DB,2015-01-23,Multi-vehicle Collision,Side Collision,Minor Damage,Police,NC,Arlington,7629 5th St,4,3,Unknown,2,3,YES,67500,7500,7500,52500,N,High,3
+CLM_00998,533940,CUST_00998,VEH_A1B194DA,2015-02-26,Single Vehicle Collision,Rear Collision,Major Damage,Other,NY,Arlington,6128 Elm Lane,2,1,Unknown,0,1,YES,46980,5220,5220,36540,N,Moderate,2
+CLM_00999,556080,CUST_00999,VEH_F2AC48AC,2015-02-26,Parked Car,Unknown,Minor Damage,Police,WV,Columbus,1416 Cherokee Ridge,6,1,Unknown,0,3,Unknown,5060,460,920,3680,N,Low,1
